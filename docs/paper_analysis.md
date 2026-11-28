@@ -1,6 +1,6 @@
 # Agent ArXiv Daily - Paper Analysis
 
-## Updated on 2026.11.27
+## Updated on 2026.11.28
 
 This page contains AI-generated analysis of recent papers. The analysis is generated using Claude AI via OpenAI-compatible API.
 
@@ -6572,7 +6572,7 @@ Top 5 Research Trends in Agent-Based Systems<br><br>1. <strong>Reinforcement Lea
 </details>
 
 
-<p align="right">(<a href="#updated-on-20261127">back to top</a>)</p>
+<p align="right">(<a href="#updated-on-20261128">back to top</a>)</p>
 
 ## Large Language Models
 
@@ -13400,7 +13400,7 @@ Top 5 Research Trends in Agent-Based Systems<br><br>1. <strong>Reinforcement Lea
 </details>
 
 
-<p align="right">(<a href="#updated-on-20261127">back to top</a>)</p>
+<p align="right">(<a href="#updated-on-20261128">back to top</a>)</p>
 
 ## Reinforcement Learning
 
@@ -19750,5 +19750,5 @@ Top 5 Research Trends in Agent-Based Systems<br><br>1. <strong>Reinforcement Lea
 </details>
 
 
-<p align="right">(<a href="#updated-on-20261127">back to top</a>)</p>
+<p align="right">(<a href="#updated-on-20261128">back to top</a>)</p>
 
