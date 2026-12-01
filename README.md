@@ -1,5 +1,5 @@
 # Agent Research Papers
-### Automatically Updated on 2026.11.30
+### Automatically Updated on 2026.12.01
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models**|Jingyu Hu et.al.|[2611.40749](http://arxiv.org/abs/2611.40749)|null|
+|**2026-11-30**|**LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics**|Guoyue Xu et.al.|[2611.40568](http://arxiv.org/abs/2611.40568)|null|
+|**2026-11-30**|**Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation**|Yuyang Hu et.al.|[2611.40408](http://arxiv.org/abs/2611.40408)|null|
+|**2026-11-30**|**RECAST: Training-Based Recursive Self-Improvement in VideoLLM**|Weijie Zhu et.al.|[2611.40290](http://arxiv.org/abs/2611.40290)|null|
+|**2026-11-29**|**Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware**|Yida Yang et.al.|[2611.39816](http://arxiv.org/abs/2611.39816)|null|
+|**2026-11-29**|**Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds**|Chang Dong et.al.|[2611.39809](http://arxiv.org/abs/2611.39809)|null|
+|**2026-11-29**|**CineCoder: Training Visual Coding Agents via Agentic RL for Consistent Multi-Shot Video Generation**|Zexuan Yan et.al.|[2611.39699](http://arxiv.org/abs/2611.39699)|null|
+|**2026-11-29**|**How Far Can a Robot Agent Recursively Improve Its Own Harness?**|Zhanjiang Yang et.al.|[2611.39595](http://arxiv.org/abs/2611.39595)|null|
+|**2026-11-29**|**RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory**|Zhikai Wang et.al.|[2611.39306](http://arxiv.org/abs/2611.39306)|null|
+|**2026-11-28**|**Recursively Self-Improving LLM Agents with Causality-Driven Exploration**|Langzhou He et.al.|[2611.39123](http://arxiv.org/abs/2611.39123)|null|
+|**2026-11-28**|**Do Self-Improving Vision-Language Agents Really Learn to See? Diagnosing and Mitigating Evidence Drift**|Ruinan Jin et.al.|[2611.39061](http://arxiv.org/abs/2611.39061)|null|
+|**2026-11-28**|**How to Learn from Videos through Recursive Self-Improvement for Socially Proactive Intelligence?**|Xinyi Che et.al.|[2611.38691](http://arxiv.org/abs/2611.38691)|null|
+|**2026-11-28**|**TeachRSI $^2$ : Learning Structured Visual Relations for Multimodal Agent Self-Improvement**|Ke He et.al.|[2611.38690](http://arxiv.org/abs/2611.38690)|null|
+|**2026-11-28**|**EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents**|Bolong Feng et.al.|[2611.38648](http://arxiv.org/abs/2611.38648)|null|
+|**2026-11-28**|**SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD**| SLAI AI Training Platform Team et.al.|[2611.38571](http://arxiv.org/abs/2611.38571)|null|
+|**2026-11-28**|**From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects**|Qiyu Zhang et.al.|[2611.38501](http://arxiv.org/abs/2611.38501)|null|
+|**2026-11-27**|**RSI-Atlas: From Paper Chains to Verified Research Steps**|Jie Xiao et.al.|[2611.38294](http://arxiv.org/abs/2611.38294)|null|
+|**2026-11-27**|**CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research**|Jun Huo et.al.|[2611.37495](http://arxiv.org/abs/2611.37495)|null|
+|**2026-11-27**|**What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement**|Zhaoxu Liu et.al.|[2611.37168](http://arxiv.org/abs/2611.37168)|null|
+|**2026-11-27**|**Pacemaker: Keeping Training Fed in Long-Horizon Agentic RL via Progress-Driven Training-Rollout Co-Orchestration**|Songyun Qu et.al.|[2611.37166](http://arxiv.org/abs/2611.37166)|null|
 |**2026-11-25**|**When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL**|Haowen Hou et.al.|[2611.34777](http://arxiv.org/abs/2611.34777)|null|
 |**2026-11-25**|**Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?**|Yixuan Duan et.al.|[2611.33836](http://arxiv.org/abs/2611.33836)|null|
 |**2026-11-25**|**OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation**|Cheng Dai et.al.|[2611.32185](http://arxiv.org/abs/2611.32185)|null|
@@ -5671,12 +5691,32 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2024-01-30**|**A mechanism for discovering semantic relationships among agent communication protocols**|Idoia Berges et.al.|[2401.16216](http://arxiv.org/abs/2401.16216)|null|
 |**2024-01-23**|**Semantic Web Technology for Agent Communication Protocols**|Idoia Berges et.al.|[2401.11841](http://arxiv.org/abs/2401.11841)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## Large Language Models
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation**|Jingyu Li et.al.|[2611.41084](http://arxiv.org/abs/2611.41084)|null|
+|**2026-11-30**|**When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection**|Qianyi Chen et.al.|[2611.41071](http://arxiv.org/abs/2611.41071)|null|
+|**2026-11-30**|**Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms**|Omar Yahia et.al.|[2611.41054](http://arxiv.org/abs/2611.41054)|null|
+|**2026-11-30**|**AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays**|Yunfan Cui et.al.|[2611.41045](http://arxiv.org/abs/2611.41045)|null|
+|**2026-11-30**|**Statistical Inference with LLM-Generated Synthetic Survey Data: A Review of Methods, Challenges, and Future Directions**|Yilong Hou et.al.|[2611.41006](http://arxiv.org/abs/2611.41006)|null|
+|**2026-11-30**|**Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline**|Anas H. Alzahrani et.al.|[2611.40996](http://arxiv.org/abs/2611.40996)|null|
+|**2026-11-30**|**Do MLLMs Have Human-Like Spatial Commonsense?**|Xiaofan Lin et.al.|[2611.40964](http://arxiv.org/abs/2611.40964)|null|
+|**2026-11-30**|**LACE: LLM-Anchored Compact Experts for Irregular Time-Series Forecasting**|Shusen Ma et.al.|[2611.40960](http://arxiv.org/abs/2611.40960)|null|
+|**2026-11-30**|**Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory**|Qinglong Zhang et.al.|[2611.40926](http://arxiv.org/abs/2611.40926)|null|
+|**2026-11-30**|**State-Dependent Hybrid Computing for Robust and Efficient LLaMA 3.2-1B Inference Under Noisy Compute Models**|Adeyemi Adeseye et.al.|[2611.40920](http://arxiv.org/abs/2611.40920)|null|
+|**2026-11-30**|**RetrACER: Multi-Session Navigation Memory for Efficient Lifelong Spatio-Temporal Reasoning**|Bokeon Suh et.al.|[2611.40911](http://arxiv.org/abs/2611.40911)|null|
+|**2026-11-30**|**GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs**|Zeyu Zhang et.al.|[2611.40860](http://arxiv.org/abs/2611.40860)|null|
+|**2026-11-30**|**Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input**|Maja Jønck Hjuler et.al.|[2611.40840](http://arxiv.org/abs/2611.40840)|null|
+|**2026-11-30**|**MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation**|Jiwook Kim et.al.|[2611.40814](http://arxiv.org/abs/2611.40814)|null|
+|**2026-11-30**|**Cost-Aware cHBM-Array Accelerator for LLM Decoding**|Daegun Yoon et.al.|[2611.40808](http://arxiv.org/abs/2611.40808)|null|
+|**2026-11-30**|**Same Place, Different Answer: Why LLM Estimates Don't Add Up across Spatial Scales**|Devansh Shah et.al.|[2611.40773](http://arxiv.org/abs/2611.40773)|null|
+|**2026-11-30**|**RoboVerify: A Self-Verification Framework for Agentic Robotics**|Yize Liu et.al.|[2611.40769](http://arxiv.org/abs/2611.40769)|null|
+|**2026-11-30**|**Seeing Is Not Checking: Multimodal Reasoning Models Trust What They Wrote Over What They See**|Hao Lyu et.al.|[2611.40756](http://arxiv.org/abs/2611.40756)|null|
+|**2026-11-30**|**BasketTactics: Benchmarking Possession-Level Tactical Reasoning in Basketball**|Ya Jing et.al.|[2611.40744](http://arxiv.org/abs/2611.40744)|null|
+|**2026-11-30**|**EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?**|Junghye Kim et.al.|[2611.40737](http://arxiv.org/abs/2611.40737)|null|
 |**2026-11-25**|**Diverse Alternative Reasoning Traces for Hard Math Problems**|Lukas Aichberger et.al.|[2611.34928](http://arxiv.org/abs/2611.34928)|null|
 |**2026-11-25**|**A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom**|Joy Bose et.al.|[2611.34868](http://arxiv.org/abs/2611.34868)|null|
 |**2026-11-25**|**Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering**|Masahiro Kato et.al.|[2611.34841](http://arxiv.org/abs/2611.34841)|null|
@@ -11300,12 +11340,32 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2023-09-06**|**Making Large Language Models Better Reasoners with Alignment**|Peiyi Wang et.al.|[2309.02144](http://arxiv.org/abs/2309.02144)|null|
 |**2023-06-27**|**Low-Rank Prune-And-Factorize for Language Model Compression**|Siyu Ren et.al.|[2306.14152](http://arxiv.org/abs/2306.14152)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## Reinforcement Learning
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model**|Tenghui Wang et.al.|[2611.41056](http://arxiv.org/abs/2611.41056)|null|
+|**2026-11-30**|**TAO: Tracking-Aware Optimization for Camera Placement in Urban Scenes**|Wei Geng et.al.|[2611.41029](http://arxiv.org/abs/2611.41029)|null|
+|**2026-11-30**|**Abstractions for Scaling Reinforcement Learning in JAX**|Noah Farr et.al.|[2611.41000](http://arxiv.org/abs/2611.41000)|null|
+|**2026-11-30**|**CORA: Cognitive Representations for Recurrent Episodic Memory in Reinforcement Learning**|Anna Penzkofer et.al.|[2611.40967](http://arxiv.org/abs/2611.40967)|null|
+|**2026-11-30**|**Progress-Aware On-Policy Distillation for Multimodal Agents**|Meng Yang et.al.|[2611.40952](http://arxiv.org/abs/2611.40952)|null|
+|**2026-11-30**|**TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents**|Yang Xu et.al.|[2611.40947](http://arxiv.org/abs/2611.40947)|null|
+|**2026-11-30**|**Latent Space Perturbations Improve Visual Generalization in Reinforcement Learning**|Daniil Zelezetsky et.al.|[2611.40903](http://arxiv.org/abs/2611.40903)|null|
+|**2026-11-30**|**Where Does the Symmetry Break? Retrofitting a Sim-Trained RL Insertion Policy to Tilted Holes**|Yi Huang et.al.|[2611.40898](http://arxiv.org/abs/2611.40898)|null|
+|**2026-11-30**|**GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs**|Zeyu Zhang et.al.|[2611.40860](http://arxiv.org/abs/2611.40860)|null|
+|**2026-11-30**|**CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning**|Qize Yu et.al.|[2611.40817](http://arxiv.org/abs/2611.40817)|null|
+|**2026-11-30**|**MGPO: Mutant Group Policy Optimization for Structure-Diverse Protein Reinforcement Learning**|Han Zhang et.al.|[2611.40761](http://arxiv.org/abs/2611.40761)|null|
+|**2026-11-30**|**Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation**|Zhaoyuan Gu et.al.|[2611.40646](http://arxiv.org/abs/2611.40646)|null|
+|**2026-11-30**|**Lost in Reality: Measuring the Form Gap and Distilling Stronger, More Robust VLMs**|Yutao Fan et.al.|[2611.40644](http://arxiv.org/abs/2611.40644)|null|
+|**2026-11-30**|**VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training**|Hanzhong Guo et.al.|[2611.40610](http://arxiv.org/abs/2611.40610)|null|
+|**2026-11-30**|**Decoupled Visual On-Policy Self-Distillation**|Baoquan Gong et.al.|[2611.40583](http://arxiv.org/abs/2611.40583)|null|
+|**2026-11-30**|**Thinking Deeper, Not Longer: Adaptive Looped Latent Reasoning for Video**|Joungbin An et.al.|[2611.40542](http://arxiv.org/abs/2611.40542)|null|
+|**2026-11-30**|**RAPP3R: Reinforcing Object Relationship for Physically Plausible 3D Reconstruction**|Seungwoo Yoon et.al.|[2611.40500](http://arxiv.org/abs/2611.40500)|null|
+|**2026-11-30**|**Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents**|Xiaohe Bo et.al.|[2611.40462](http://arxiv.org/abs/2611.40462)|null|
+|**2026-11-30**|**Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation**|Yuyang Hu et.al.|[2611.40408](http://arxiv.org/abs/2611.40408)|null|
+|**2026-11-30**|**Visual Evidence Prototype-Guided Policy Optimization for Visual Reasoning**|Wenyi Xiao et.al.|[2611.40402](http://arxiv.org/abs/2611.40402)|null|
 |**2026-11-25**|**DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses**|Meenal Parakh et.al.|[2611.34936](http://arxiv.org/abs/2611.34936)|null|
 |**2026-11-25**|**Attack Policy Selection can Mislead Monitor Evaluators**|Charlie Griffin et.al.|[2611.34934](http://arxiv.org/abs/2611.34934)|null|
 |**2026-11-25**|**Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation**|Shaoteng Liu et.al.|[2611.34907](http://arxiv.org/abs/2611.34907)|null|
@@ -17027,7 +17087,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2019-11-14**|**Accelerating Training in Pommerman with Imitation and Reinforcement Learning**|Hardik Meisheri et.al.|[1911.04947](http://arxiv.org/abs/1911.04947)|null|
 |**2018-11-20**|**Modelling the Dynamic Joint Policy of Teammates with Attention Multi-agent DDPG**|Hangyu Mao et.al.|[1811.07029](http://arxiv.org/abs/1811.07029)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 Notes: 
 

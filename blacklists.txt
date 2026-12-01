@@ -456,3 +456,16 @@ SEAM: A Self-Evolving and Adaptive Probing Framework for Automatic MLLM Hallucin
 Provably Efficient Offline Discounted Reinforcement Learning under Recursive Entropic Risk
 Provably Efficient Concave Utility Reinforcement Learning with Linear Function Approximation
 LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search
+AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays
+Statistical Inference with LLM-Generated Synthetic Survey Data: A Review of Methods, Challenges, and Future Directions
+Do MLLMs Have Human-Like Spatial Commonsense?
+LACE: LLM-Anchored Compact Experts for Irregular Time-Series Forecasting
+Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input
+Same Place, Different Answer: Why LLM Estimates Don't Add Up across Spatial Scales
+Seeing Is Not Checking: Multimodal Reasoning Models Trust What They Wrote Over What They See
+BasketTactics: Benchmarking Possession-Level Tactical Reasoning in Basketball
+EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?
+Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model
+TAO: Tracking-Aware Optimization for Camera Placement in Urban Scenes
+Latent Space Perturbations Improve Visual Generalization in Reinforcement Learning
+RAPP3R: Reinforcing Object Relationship for Physically Plausible 3D Reconstruction
