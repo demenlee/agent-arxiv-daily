@@ -482,3 +482,22 @@ Multilingual Content Production with AI Assistance
 Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks
 What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid
 Escaping Local Minima in T-Count Post-Optimization: Full-Signature TODD Nullspace Walks and Anchored Reed-Muller 4-Cube Search
+LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers
+Grounding consciousness, valence, and pain in the representational dynamics of neural and artificial systems
+PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers
+On the use and limitations of large language models in historical scholarship
+MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs
+PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation
+Emergent Symbols or Reasoning Shortcuts?
+RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs
+Resume optimization with large language models disrupts candidate rankings in recruitment
+The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets
+HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems
+Self-Reinforcing Creativity in Diffusion Generative Models
+RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos
+How and Why to Train Your Control Barrier-Value Function
+StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion
+Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation
+Counterfactual First-Success Injection for Text-to-Image Diffusion RL
+Detection-Aware Beam Scheduling for Multi-Target Tracking in Phased-Array Radar Using Whittle-Index-Initialized Reinforcement Learning
+Z-Twin: From Anatomy Atlas to Physics Simulation of the Human Body - Contracting Soft-Tissue Muscles Produce Functional Movement
