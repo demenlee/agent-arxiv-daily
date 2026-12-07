@@ -3,7 +3,7 @@ layout: default
 ---
 
 # Agent Research Papers
-### Automatically Updated on 2026.12.06
+### Automatically Updated on 2026.12.07
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -53,7 +53,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-11-28**|**How to Learn from Videos through Recursive Self-Improvement for Socially Proactive Intelligence?**|Xinyi Che et.al.|[2611.38691](http://arxiv.org/abs/2611.38691)|null|
 |**2026-11-28**|**TeachRSI $^2$ : Learning Structured Visual Relations for Multimodal Agent Self-Improvement**|Ke He et.al.|[2611.38690](http://arxiv.org/abs/2611.38690)|null|
 |**2026-11-28**|**EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents**|Bolong Feng et.al.|[2611.38648](http://arxiv.org/abs/2611.38648)|null|
-|**2026-11-28**|**SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD**| SLAI AI Training Platform Team et.al.|[2611.38571](http://arxiv.org/abs/2611.38571)|null|
+|**2026-11-28**|**SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD**|SLAI AI Training Platform Team et.al.|[2611.38571](http://arxiv.org/abs/2611.38571)|null|
 |**2026-11-28**|**From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects**|Qiyu Zhang et.al.|[2611.38501](http://arxiv.org/abs/2611.38501)|null|
 |**2026-11-27**|**RSI-Atlas: From Paper Chains to Verified Research Steps**|Jie Xiao et.al.|[2611.38294](http://arxiv.org/abs/2611.38294)|null|
 |**2026-11-27**|**CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research**|Jun Huo et.al.|[2611.37495](http://arxiv.org/abs/2611.37495)|null|

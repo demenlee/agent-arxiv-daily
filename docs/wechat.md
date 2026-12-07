@@ -1,5 +1,5 @@
 # Agent Research Papers
-> Updated on 2026.12.06
+> Updated on 2026.12.07
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -1355,7 +1355,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2025-10-21, **SOCIA-Nabla: Textual Gradient Meets Multi-Agent Orchestration for Automated Simulator Generation**, Yuncheng Hua et.al., Paper: [http://arxiv.org/abs/2510.18551](http://arxiv.org/abs/2510.18551)
 - 2026-07-24, **SMEFT-Pheno-Agent: a natural-language-driven AI agent for machine-learning-assisted Standard Model Effective Field Theory phenomenology**, Yu-Chen Guo et.al., Paper: [http://arxiv.org/abs/2607.22331](http://arxiv.org/abs/2607.22331)
 - 2026-04-13, **SLALOM: Simulation Lifecycle Analysis via Longitudinal Observation Metrics for Social Simulation**, Juhoon Lee et.al., Paper: [http://arxiv.org/abs/2604.11466](http://arxiv.org/abs/2604.11466)
-- 2026-11-28, **SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD**,  SLAI AI Training Platform Team et.al., Paper: [http://arxiv.org/abs/2611.38571](http://arxiv.org/abs/2611.38571)
+- 2026-11-28, **SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD**, SLAI AI Training Platform Team et.al., Paper: [http://arxiv.org/abs/2611.38571](http://arxiv.org/abs/2611.38571)
 - 2026-03-16, **SKILLS: Structured Knowledge Injection for LLM-Driven Telecommunications Operations**, Ivo Brett et.al., Paper: [http://arxiv.org/abs/2603.15372](http://arxiv.org/abs/2603.15372)
 - 2026-04-05, **SKILLFOUNDRY: Building Self-Evolving Agent Skill Libraries from Heterogeneous Scientific Resources**, Shuaike Shen et.al., Paper: [http://arxiv.org/abs/2604.03964](http://arxiv.org/abs/2604.03964)
 - 2026-04-02, **SKILL0: In-Context Agentic Reinforcement Learning for Skill Internalization**, Zhengxi Lu et.al., Paper: [http://arxiv.org/abs/2604.02268](http://arxiv.org/abs/2604.02268)
@@ -5712,7 +5712,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-03-28, **"Elementary, My Dear Watson." Detecting Malicious Skills via Neuro-Symbolic Reasoning across Heterogeneous Artifacts**, Shenao Wang et.al., Paper: [http://arxiv.org/abs/2603.27204](http://arxiv.org/abs/2603.27204)
 - 2026-02-24, **"Are You Sure?": An Empirical Study of Human Perception Vulnerability in LLM-Driven Agentic Systems**, Xinfeng Li et.al., Paper: [http://arxiv.org/abs/2602.21127](http://arxiv.org/abs/2602.21127)
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## Large Language Models
 
@@ -11370,7 +11370,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-02-20, **"How Do I ...?": Procedural Questions Predominate Student-LLM Chatbot Conversations**, Alexandra Neagu et.al., Paper: [http://arxiv.org/abs/2602.18372](http://arxiv.org/abs/2602.18372)
 - 2026-02-24, **"Are You Sure?": An Empirical Study of Human Perception Vulnerability in LLM-Driven Agentic Systems**, Xinfeng Li et.al., Paper: [http://arxiv.org/abs/2602.21127](http://arxiv.org/abs/2602.21127)
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## Reinforcement Learning
 
@@ -17140,7 +17140,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2025-11-25, **$MC^2$ Mixed Integer and Linear Programming**, Nick Polson et.al., Paper: [http://arxiv.org/abs/2511.20575](http://arxiv.org/abs/2511.20575)
 - 2026-04-17, **$G_2$ -structures as Octonion Algebras**, Isak Sundelius et.al., Paper: [http://arxiv.org/abs/2604.15966](http://arxiv.org/abs/2604.15966)
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 Notes: 
 

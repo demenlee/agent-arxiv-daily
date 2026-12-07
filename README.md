@@ -1,5 +1,5 @@
 # Agent Research Papers
-### Automatically Updated on 2026.12.06
+### Automatically Updated on 2026.12.07
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -58,7 +58,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-11-28**|**How to Learn from Videos through Recursive Self-Improvement for Socially Proactive Intelligence?**|Xinyi Che et.al.|[2611.38691](http://arxiv.org/abs/2611.38691)|null|
 |**2026-11-28**|**TeachRSI $^2$ : Learning Structured Visual Relations for Multimodal Agent Self-Improvement**|Ke He et.al.|[2611.38690](http://arxiv.org/abs/2611.38690)|null|
 |**2026-11-28**|**EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents**|Bolong Feng et.al.|[2611.38648](http://arxiv.org/abs/2611.38648)|null|
-|**2026-11-28**|**SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD**| SLAI AI Training Platform Team et.al.|[2611.38571](http://arxiv.org/abs/2611.38571)|null|
+|**2026-11-28**|**SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD**|SLAI AI Training Platform Team et.al.|[2611.38571](http://arxiv.org/abs/2611.38571)|null|
 |**2026-11-28**|**From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects**|Qiyu Zhang et.al.|[2611.38501](http://arxiv.org/abs/2611.38501)|null|
 |**2026-11-27**|**RSI-Atlas: From Paper Chains to Verified Research Steps**|Jie Xiao et.al.|[2611.38294](http://arxiv.org/abs/2611.38294)|null|
 |**2026-11-27**|**CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research**|Jun Huo et.al.|[2611.37495](http://arxiv.org/abs/2611.37495)|null|
@@ -5714,7 +5714,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2024-01-30**|**A mechanism for discovering semantic relationships among agent communication protocols**|Idoia Berges et.al.|[2401.16216](http://arxiv.org/abs/2401.16216)|null|
 |**2024-01-23**|**Semantic Web Technology for Agent Communication Protocols**|Idoia Berges et.al.|[2401.11841](http://arxiv.org/abs/2401.11841)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## Large Language Models
 
@@ -11374,7 +11374,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2023-09-06**|**Making Large Language Models Better Reasoners with Alignment**|Peiyi Wang et.al.|[2309.02144](http://arxiv.org/abs/2309.02144)|null|
 |**2023-06-27**|**Low-Rank Prune-And-Factorize for Language Model Compression**|Siyu Ren et.al.|[2306.14152](http://arxiv.org/abs/2306.14152)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## Reinforcement Learning
 
@@ -17146,7 +17146,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2019-11-14**|**Accelerating Training in Pommerman with Imitation and Reinforcement Learning**|Hardik Meisheri et.al.|[1911.04947](http://arxiv.org/abs/1911.04947)|null|
 |**2018-11-20**|**Modelling the Dynamic Joint Policy of Teammates with Attention Multi-agent DDPG**|Hangyu Mao et.al.|[1811.07029](http://arxiv.org/abs/1811.07029)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 Notes: 
 
