@@ -501,3 +501,16 @@ Beyond Joint Generation: Learning Visual--Action Consistency in World Action Mod
 Counterfactual First-Success Injection for Text-to-Image Diffusion RL
 Detection-Aware Beam Scheduling for Multi-Target Tracking in Phased-Array Radar Using Whittle-Index-Initialized Reinforcement Learning
 Z-Twin: From Anatomy Atlas to Physics Simulation of the Human Body - Contracting Soft-Tissue Muscles Produce Functional Movement
+Diagnosing Cross-Domain Gains in LLM-Enhanced Sequential Recommendation
+TabJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification
+Kestrel: Knowledge Decoupling for LLM Unlearning Evaluation
+Scenarios as Modelling Unit for Grammar-Constrained Model Generation with Large Language Models
+Omni2Vec: From Omni-Modal Language Models to Unified Embeddings
+CRISP: Coarse-to-Fine Refinement with Informative Global Semantic Profiling for Topic Dilution
+An Intention and Interaction-Driven Fast-Slow Decision-Making System for Autonomous Driving Under Human Uncertainty
+HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark
+Multi-Key Multi-Bit LLM Watermark Recovery From Mixed-Source Text
+The Dark Side of AI Creativity: Exploring the values and harms of LLM-generated solutions
+Learning What to Measure: Cost-Aware RL-Guided Readout Selection for Hybrid Quantum Neural Networks
+A Minimax Theory for Strictly Feasible Reinforcement Learning in Factored CMDPs
+THING: Driving Frozen Vision-Based Robot Policies by Active Touch
