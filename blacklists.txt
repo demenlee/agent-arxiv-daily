@@ -514,3 +514,15 @@ The Dark Side of AI Creativity: Exploring the values and harms of LLM-generated 
 Learning What to Measure: Cost-Aware RL-Guided Readout Selection for Hybrid Quantum Neural Networks
 A Minimax Theory for Strictly Feasible Reinforcement Learning in Factored CMDPs
 THING: Driving Frozen Vision-Based Robot Policies by Active Touch
+DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing
+AnyContrast: Representing Anything with General-Purpose Contrastive Supervision
+Detection Is Not Protection: What Public Audits Certify After LLM Reranking
+When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols
+Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact
+One Character at a Time: Frustratingly Simple and Cost-Efficient Black-Box Model Equality Testing
+LLM-OpBench: Efficient Benchmarking and Selection of LLM Operators for Automated Algorithm Design
+Estimating the Energy of LLM Inference Services on Unmeasured GPUs
+SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors
+Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal
+LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction
+ReFuzzRTL: Fuzzing RISC-V RTL with Reinforcement Learning and Mined Assertions
