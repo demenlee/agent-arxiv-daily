@@ -526,3 +526,12 @@ SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vend
 Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal
 LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction
 ReFuzzRTL: Fuzzing RISC-V RTL with Reinforcement Learning and Mined Assertions
+Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection
+A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning
+MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing
+DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation
+A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models
+DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training
+Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training
+Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning
+Sparrow: Resource-Efficient On-Device Learning from Limited Outcome Information
