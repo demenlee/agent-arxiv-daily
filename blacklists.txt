@@ -535,3 +535,20 @@ DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundat
 Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training
 Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning
 Sparrow: Resource-Efficient On-Device Learning from Limited Outcome Information
+SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse
+Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
+Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation
+SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering
+Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning
+Do LLMs Notice Implausible Tabular Values During Prediction?
+Validating the Decision Basis of LLM Resume Screeners
+Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU
+Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention
+LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11
+TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events
+L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning
+Reinforcement Learning for Memory-Aware Equivalence Checking of Quantum Circuits
+Quantum Reinforcement Learning for Time-Efficient Critical Metrology
+Surrogate-Guided Reinforcement Learning for Policy Synthesis in Exoskeleton Assistance
+Recoverability and Intervention Timing When AI Capabilities Outpace Oversight
+The Reset Trap in Reinforcement Learning for Predictive Maintenance
