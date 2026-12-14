@@ -552,3 +552,18 @@ Quantum Reinforcement Learning for Time-Efficient Critical Metrology
 Surrogate-Guided Reinforcement Learning for Policy Synthesis in Exoskeleton Assistance
 Recoverability and Intervention Timing When AI Capabilities Outpace Oversight
 The Reset Trap in Reinforcement Learning for Predictive Maintenance
+ArcheOne-3D: Grounding Any 3D Object in the Wild
+Text Preprocessing for Red Teaming of Large Language Models
+Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification
+Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models
+Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy
+Autonomous Inference-Time Scaling for Multimodal Models
+Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization
+Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials
+DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection
+Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model
+Dynamic Task Offloading in Edge Computing Based on Dependency-Aware Reinforcement Learning
+No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines
+A Meta Framework for Passive Learning
+EmbodiChain: Generative Simulation and Model Learning for Physical AI
+Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations
