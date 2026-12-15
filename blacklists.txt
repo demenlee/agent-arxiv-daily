@@ -567,3 +567,22 @@ No More Half Measures: CT Report Generation Needs Location, Size, and Better Bas
 A Meta Framework for Passive Learning
 EmbodiChain: Generative Simulation and Model Learning for Physical AI
 Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations
+Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs
+BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching
+Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models
+Operator Language Model: a world model of PDEs with the precision of numerical solvers
+Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated
+Fading Fingerprints: The Weakening Authorship Signal in Scientific Writing
+LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages
+FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation
+Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education
+Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries
+QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance
+Cross-Lingual Equity in LLM Phonological Competence: G2P and IPA Comprehension
+BOLT-KV: Rethinking KV Movement in Confidential LLM Serving
+Gradient-Guided Smoothing for LLM Safety Defense
+ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting
+Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning
+Acceptance Bands for Evaluation and Reward Modeling in Legal Drafting
+Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning
+STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams

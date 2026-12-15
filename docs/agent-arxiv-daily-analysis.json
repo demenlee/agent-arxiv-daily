@@ -37526,6 +37526,671 @@
       ],
       "blacklisted": false,
       "blacklist_reason": ""
+    },
+    "2612.22941": {
+      "arxiv_id": "2612.22941",
+      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Manyuan Zhang",
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/manyuan97/spar",
+        "huggingface": "https://huggingface.co/collections/manyuan97/spar",
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了SPAR全生命周期原生机器人控制框架，使用闭环物理设定点数据引擎、Embodied Continual Pre-Training、多任务与VLM协同SFT、多轮Agentic RL及FDPO信用分配和单GPU混合推理引擎，在LIBERO-2000、LIBERO-Plus、LIBERO-Pro、RoboDojo等基准上使9B模型达到99.55%零CoT与99.15% Think LIBERO成功率、89.71% LIBERO-Plus、80.25% LIBERO-Pro、87.46% RoboDojo-2，并在RTX 5090D上实现92.0ms/步的实时控制。",
+      "metadata": {
+        "first_author": "Manyuan Zhang",
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/manyuan97/spar",
+          "huggingface": "https://huggingface.co/collections/manyuan97/spar",
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 9.0,
+      "keyword_reasoning": "论文核心是面向机器人控制的原生VLM/RUA全生命周期训练与部署，涉及大规模预训练、协同SFT、多轮Agentic RL、Chain-of-Thought设计、在线强化学习，以及量化/压缩与低延迟推理；同时系统讨论并对比tool-harnessed与harness-free范式，因此与LLM、Pre-training、Fine-tuning、Agentic、Agent RL、Harness、CoT、Quantization、Online RL等关键词高度相关。其多智能体、ReAct、RSI、RAG、DQN/PPO/SAC、Offline RL、OPD等方向关联较弱。",
+      "matching_keywords": [
+        "Agentic",
+        "Agent RL",
+        "Harness",
+        "Memory",
+        "Skills",
+        "Large Language Model",
+        "LLM",
+        "Pre-training",
+        "Fine-tuning",
+        "Chain of Thought",
+        "Model Compression",
+        "Quantization",
+        "Distillation",
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "Online RL"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22689": {
+      "arxiv_id": "2612.22689",
+      "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/junle-li/RSI-Efficiency",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "本文系统评估递归自我改进（RSI）能否在保持任务质量接近基线的同时降低 Agent 的整轨迹 token 成本：作者将 GEPA-P、ACE、RRSI、AFlow、HarnessMM 五种方法适配到统一的“廉价优先 + 质量下限”选择协议，在 IFBench、ALFWorld、HotpotQA、τ²-Bench、AppWorld 五个基准上用固定模型（qwen3.8-27b）与两次独立搜索种子进行评测，发现 15 个跨种子可比的方法–基准对中仅 3 对在质量持平或提升的前提下降低 token（AFlow 在 HotpotQA 上节省 79.7%、RRSI 在 ALFWorld 上节省 22.7%、GEPA-P 在 τ²-Bench 上节省 1.48%），且节省主要来自减少重复示例输入或缩短 checker 输出而非减少调用次数，但搜索成本摊销显示 RRSI 需数万任务才能回本。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/junle-li/RSI-Efficiency",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 9.0,
+      "keyword_reasoning": "论文的核心研究对象正是 LLM Agent 的 Harness（决定上下文、工具调用时机与终止条件的执行框架），并系统评估 Recursive Self-Improvement / RSI 类方法（GEPA-P、ACE、RRSI、AFlow、HarnessMM）在固定模型权重下对 harness 进行可复用修订以降低整轨迹 token 成本，属于高度相关。论文在 ReAct 式、IRCoT、AdaPlanner 等原生 harness 之上评测，涉及 ReAct 流程；ACE 的 playbook 与 HarnessMM 的 action bank 涉及 Memory / Skills（可复用经验与决策缓存）；HotpotQA 使用 IRCoT 检索流程，属 RAG 范畴；HotpotQA 中间推理句子属于 Chain of Thought。论文不涉及预训练/微调、RL（无强化学习训练或策略梯度）、模型压缩/量化/蒸馏、MoE 等，也不研究真正的多智能体系统（RRSI 的多角色分工是搜索侧的分析/propose/critique 角色，而非多 Agent 协作执行），因此这些关键词匹配度低。",
+      "matching_keywords": [
+        "Harness",
+        "Recursive Self-Improvement",
+        "RSI",
+        "Agentic",
+        "Large Language Model",
+        "LLM",
+        "ReAct",
+        "Memory",
+        "Skills",
+        "RAG",
+        "Chain of Thought"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22670": {
+      "arxiv_id": "2612.22670",
+      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Zhengyan Shi",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Zhengyan Shi": "Scalable Worlds",
+        "Yixuan Su": "Scalable Worlds",
+        "Anqing Zheng": "University of Colorado Boulder",
+        "Billy Porter": "Scalable Worlds",
+        "Jeonghye Kim": "KAIST",
+        "Yao Lu": "University College London",
+        "Hyunwoo Kim": "KAIST; NVIDIA",
+        "Qiang Zhang": "Scalable Worlds",
+        "Xingdi Yuan": "Scalable Worlds"
+      },
+      "urls": {
+        "github": "https://github.com/Scalable-Worlds/rsi-audit",
+        "huggingface": null,
+        "project_page": null,
+        "other": [
+          "https://ghcr.io/scalable-worlds/rsi-audit",
+          "https://docker.io/scalableworlds/rsi-audit"
+        ]
+      },
+      "one_sentence_summary": "提出 RSI-Audit 基准，将 40 个可执行的长程软件工程 RL 环境（2,061 个候选 F2P 测试、119 个经可执行反例证实的“不公平”测试）打包为 Harbor 任务，要求 LLM 智能体输出完整的不公平测试 ID 集合并以精确集合匹配评分，评测 26 个前沿模型后发现最强模型 Claude Fable 5.2 仅达 57.5% Pass@1（单次审计成本约 $111、1.27M 输出 token），Opus 5.5 / Gemini 4 Neon / Gemini 4 Carbon 分别为 45.0% / 45.0% / 43.3%，而 25 个三试次模型中有 12 个在含 ≥3 个不公平测试的任务上跌至 0.0%。",
+      "metadata": {
+        "first_author": "Zhengyan Shi",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Zhengyan Shi": "Scalable Worlds",
+          "Yixuan Su": "Scalable Worlds",
+          "Anqing Zheng": "University of Colorado Boulder",
+          "Billy Porter": "Scalable Worlds",
+          "Jeonghye Kim": "KAIST",
+          "Yao Lu": "University College London",
+          "Hyunwoo Kim": "KAIST; NVIDIA",
+          "Qiang Zhang": "Scalable Worlds",
+          "Xingdi Yuan": "Scalable Worlds"
+        },
+        "resources": {
+          "github": "https://github.com/Scalable-Worlds/rsi-audit",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": [
+            "https://ghcr.io/scalable-worlds/rsi-audit",
+            "https://docker.io/scalableworlds/rsi-audit"
+          ]
+        }
+      },
+      "keyword_relevance_score": 9.0,
+      "keyword_reasoning": "该论文直接以 LLM 智能体（配备 Claude Code、Codex、Antigravity、Grok CLI、Muse Code 等 agent harness）为评测对象，研究其在递归自我改进（RSI）闭环中自主审计 RL 训练环境与评测基准中“不公平测试”的能力，属于典型的 agentic / agent RL 环境质量保障工作。论文核心概念、动机与评测范式都建立在 Large Language Model、Agentic、Harness 与 Recursive Self-Improvement 之上，还涉及推理强度（reasoning effort / output tokens）的思维链式 token 消耗与测试时扩展规律，并以精确集合匹配与 Macro-F1 给出 26 个前沿模型的定量结果。其与 Agent RL、RL 训练奖励污染（reward hacking）直接相关；但不涉及多智能体协作（虽提及 multi-agent workflows 作为未来方向）、不涉及 ReAct 式交互、Memory/Skills 专门设计、Jev、预训练/微调细节、MoE、压缩量化蒸馏、RAG、DQN/PPO/SAC 等具体 RL 算法或 OPD，因此给出 9 分而非满分。",
+      "matching_keywords": [
+        "Agentic",
+        "Harness",
+        "Recursive Self-Improvement",
+        "RSI",
+        "Large Language Model",
+        "LLM",
+        "Reinforcement Learning",
+        "RL",
+        "Agent RL",
+        "Chain of Thought"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22613": {
+      "arxiv_id": "2612.22613",
+      "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Zhenjie Yang",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Zhenjie Yang": "The University of Hong Kong",
+        "Xinqi Wang": "Fudan University",
+        "Xiaosong Jia": "Fudan University"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出 DriveRSI 递归自我改进框架，在单一 Mixture-of-Transformers 世界动作模型中统一策略、模拟器和评估器，通过失败挖掘与联合后训练（Flow-GRPO）迭代优化，在 NAVSIM navtest/navhard 和 HUGSIM 上取得 SOTA，例如 navtest 92.1 PDMS、EPDMS 91.8、navhard 40.1、HUGSIM 45.1。",
+      "metadata": {
+        "first_author": "Zhenjie Yang",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Zhenjie Yang": "The University of Hong Kong",
+          "Xinqi Wang": "Fudan University",
+          "Xiaosong Jia": "Fudan University"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 8.0,
+      "keyword_reasoning": "论文核心是面向自动驾驶世界动作模型的递归自我改进（RSI）框架，直接相关于 Recursive Self-Improvement/RSI；其训练流程包含预训练、后训练/微调，并使用在线强化学习中的 Flow-GRPO 进行策略优化，因此与 Reinforcement Learning、RL、Online RL、Pre-training、Fine-tuning 高度相关。论文虽受 LLM 智能体 RSI 启发，但主体不是 LLM 或 Agentic 系统；使用 Mixture-of-Transformers 而非 Mixture of Experts；不涉及 Multi-Agent、ReAct、Memory、Skills、CoT、RAG、压缩/量化/蒸馏等关键词。GRPO 与 PPO 类策略梯度有关，但论文未以标准 PPO 为核心。",
+      "matching_keywords": [
+        "Recursive Self-Improvement",
+        "RSI",
+        "Reinforcement Learning",
+        "RL",
+        "Pre-training",
+        "Fine-tuning",
+        "Online RL"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22039": {
+      "arxiv_id": "2612.22039",
+      "title": "When to Remember: Working-Set Scheduling for Agentic RL Rollouts",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/Hanchenli/vllm-continuum",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了QwenKeep——一种面向同步Agentic RL Rollout的两阶段working-set调度器，通过decode-first与cache-first阶段的一次性在线切换，并采用KV-cache与recurrent-state双内存预算联合准入及增长预留机制，在Qwen-DeskWork-Bench、SWE-bench、Terminal-Bench和τ²-bench四个基准上（Qwen3.5-397B）相对SGLang Model Gateway分别取得1.76×、3.71×、2.02×和1.08×的端到端加速。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/Hanchenli/vllm-continuum",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 8.0,
+      "keyword_reasoning": "论文核心研究多轮Agentic RL rollout的生成效率，属于Agentic/Agent RL/LLM推理系统方向；重点解决固定批次同步rollout中decode并发与跨轮状态复用（KV-cache与recurrent-state）之间的调度权衡，涉及memory容量约束与记忆保留，因此与Memory、LLM、Agentic、Agent RL高度相关；但论文本质是推理/rollout调度系统工作，不涉及ReAct范式设计、工具技能学习、RSI、预训练/微调算法、MoE、压缩量化蒸馏、RAG或具体RL优化算法（PPO/DQN/SAC等），故未达到9-10。",
+      "matching_keywords": [
+        "Agentic",
+        "Agent RL",
+        "Large Language Model",
+        "LLM",
+        "Reinforcement Learning",
+        "RL",
+        "Memory"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.21970": {
+      "arxiv_id": "2612.21970",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/facebookresearch/ArtRL",
+        "huggingface": null,
+        "project_page": null,
+        "other": [
+          "https://arxiv.org/abs/2612.21970"
+        ]
+      },
+      "one_sentence_summary": "提出了ArtRL（Adaptively Rewriting Tasks Online for Agentic RL）框架：在RL训练中由coding agent依据策略rollout轨迹在线重写失去梯度的任务（trace-guided改写保证实质性、two-level task memory校准难度、decoupled verification保证评分有效、异步plugin使重写不阻塞训练），仅用1,235个清洗后的CalibForge种子任务对Qwen3.5-9B/35B-A3B/122B-A10B做纯RL训练，在Terminal-Bench 2.1上将9B从22.2%提升至40.2%（Fixed-task RL仅31.0%），并迁移到SWE-bench Pro V2、AutomationBench、AIME、HLE及四种未见agent harness，同时显著减少reward hacking。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/facebookresearch/ArtRL",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": [
+            "https://arxiv.org/abs/2612.21970"
+          ]
+        }
+      },
+      "keyword_relevance_score": 9.5,
+      "keyword_reasoning": "论文的核心就是面向LLM智能体的强化学习训练数据/课程在线演化：用coding agent读取策略的rollout轨迹动态重写任务的instruction、environment、verifier与reference solution，使每个任务持续处于策略能力边界附近，从而维持GRPO/PPO类组内优势的学习信号，这直接对应Agentic、Agent RL、Online RL、RL、LLM、Harness（Terminus-2训练与OpenHands/Codex/Claude Code等迁移评测）、Memory（two-level lineage+peer memory）、Skills（长程agent技能而非harness特定习惯）、RSI（明确提出“AI agents build the tasks that train other AI agents，迈向recursive self-improvement”）等关键词。此外该文使用了Mixture-of-Experts模型（Qwen3.5-35B-A3B、122B-A10B），与PPO/GRPO讨论并改用DPPO信任域掩码，也在上下文蒸馏、链式推理长度与SFT对比中涉及Chain of Thought与Distillation，但这些是次要或对照要素；文档中未涉及ReAct、RAG、量化压缩、DQN/SAC、离线RL主干方法。综合判定为高度相关（9.5/10）。",
+      "matching_keywords": [
+        "Agentic",
+        "Agent RL",
+        "Harness",
+        "Memory",
+        "Skills",
+        "Recursive Self-Improvement",
+        "RSI",
+        "Large Language Model",
+        "LLM",
+        "Mixture of Experts",
+        "Chain of Thought",
+        "Distillation",
+        "Reinforcement Learning",
+        "RL",
+        "PPO",
+        "Online RL",
+        "Fine-tuning"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.21771": {
+      "arxiv_id": "2612.21771",
+      "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Xianyang Liu",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Xianyang Liu": "Safe AI and Robot Learning Lab, Shanghai Jiao Tong University; Pegasus",
+        "Shangding Gu": "Safe AI and Robot Learning Lab, Shanghai Jiao Tong University; Pegasus"
+      },
+      "urls": {
+        "github": "https://github.com/SAIL-Research-Lab/RSI-Drift",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出RSI-Drift框架与基准，将Saleor、GitHub、MLflow等真实平台变更改编为三个模拟Web平台上的165个多轮任务，采用配对稳定/静默变更实验协议评估八个LLM智能体，发现静默环境变化后专有模型准确率从91–100%骤降至41–60%，且递归自改进仅对部分模型有效、无人恢复到未变环境水平。",
+      "metadata": {
+        "first_author": "Xianyang Liu",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Xianyang Liu": "Safe AI and Robot Learning Lab, Shanghai Jiao Tong University; Pegasus",
+          "Shangding Gu": "Safe AI and Robot Learning Lab, Shanghai Jiao Tong University; Pegasus"
+        },
+        "resources": {
+          "github": "https://github.com/SAIL-Research-Lab/RSI-Drift",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 9.5,
+      "keyword_reasoning": "论文核心是评估基于LLM的自改进智能体在静默环境变化下是否仍朝正确方向演进，直接涉及Agentic、Harness、Memory、Skills、Recursive Self-Improvement/RSI和LLM，并分析了技能库、笔记记忆与改进流程在环境漂移下的失效；但不涉及多智能体协作、强化学习训练、ReAct、RAG、预训练/微调、CoT、MoE、压缩量化蒸馏等关键词。",
+      "matching_keywords": [
+        "Agentic",
+        "Harness",
+        "Memory",
+        "Skills",
+        "Recursive Self-Improvement",
+        "RSI",
+        "Large Language Model",
+        "LLM"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.21750": {
+      "arxiv_id": "2612.21750",
+      "title": "CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Zhijian Wei",
+      "corresponding_author": "Shuangjia Zheng, Jing Zhou",
+      "author_affiliations": {
+        "Zhijian Wei": "Ant Group; Shanghai Jiao Tong University",
+        "Guoyi Li": "Ant Group",
+        "Xiaoliang Shi": "Shanghai Jiao Tong University",
+        "Changhua Meng": "Ant Group",
+        "Shuangjia Zheng": "Shanghai Jiao Tong University",
+        "Jing Zhou": "Ant Group"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": [
+          "https://arxiv.org/abs/2612.21750"
+        ]
+      },
+      "one_sentence_summary": "提出 CLOVER：一个把子空间约束、范数预算化的静态权重编辑作为核心变更单元、由固定前沿模型 gpt6.2-so1 全自动诊断—提议—按「先登记后封存」闸门(对比父检查点、基座模型廉价变换闭包与范数匹配随机编辑)接纳或回滚的递归自我改进(RSI)框架，用于修复开放式医疗问答中由权威暗示引发的讨好性偏倚，在 AuthQA（源自 HealthBench 与 RubricHub 的 1024 条留出案例）上单次编辑即比 Guard 提示提升 1.74 pp、比范数匹配随机编辑提升 1.96 pp 且零推理开销，多轮回滚—切换组合将三条件综合得分由 31.57 提升至 38.54，同时在全部判官与引导条件下优于同数据后训练并保持通用能力。",
+      "metadata": {
+        "first_author": "Zhijian Wei",
+        "corresponding_author": "Shuangjia Zheng, Jing Zhou",
+        "author_affiliations": {
+          "Zhijian Wei": "Ant Group; Shanghai Jiao Tong University",
+          "Guoyi Li": "Ant Group",
+          "Xiaoliang Shi": "Shanghai Jiao Tong University",
+          "Changhua Meng": "Ant Group",
+          "Shuangjia Zheng": "Shanghai Jiao Tong University",
+          "Jing Zhou": "Ant Group"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": [
+            "https://arxiv.org/abs/2612.21750"
+          ]
+        }
+      },
+      "keyword_relevance_score": 9.0,
+      "keyword_reasoning": "该论文的核心正是面向大语言模型（LLM）的递归自我改进（Recursive Self-Improvement / RSI）：它提出 CLOVER 框架，把「权重编辑」与「LoRA 后训练」等更新族组合进闭环自我改进流程，并通过基于基座模型闭包、父检查点与范数匹配随机编辑的封存闸门解决开放式问答缺乏答案键时的可验证性问题；整个循环由固定前沿模型自主提出并执行更新，带有明显的 Agentic 自主运行特征（register-then-seal 协议、回滚再切换）。技术侧涵盖参数高效 Fine-tuning（LoRA）、子空间约束的模型编辑（输入 SVD 基 + 可训练输出因子）、以及在域内外的开放式医疗问答评测。相较之下，它不使用强化学习（RL/PPO/DQN/SAC 等）、不涉及 ReAct 或多智能体协作、也几乎没有 MoE、RAG、模型压缩/量化、CoT 训练、蒸馏（仅在与事实性蒸馏相关的候选更新中少量提及）等主题，因此匹配度集中在 RSI、LLM、Fine-tuning 与弱相关的 Agentic 上，整体属于高度相关。",
+      "matching_keywords": [
+        "Recursive Self-Improvement",
+        "RSI",
+        "Large Language Model",
+        "LLM",
+        "Fine-tuning",
+        "Agentic"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.21618": {
+      "arxiv_id": "2612.21618",
+      "title": "RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了RSI-ICD框架，利用教师代理修订可执行多代理工作流、审查代理依据临床记录与ICD目录裁定争议代码、验证器比较父子工作流执行轨迹并维护可复用经验记忆，在MIMIC-IV ICD-9/ICD-10和中文住院记录上分别使诊断与手术操作micro-F1均值较初始工作流提升6.53和9.90个百分点。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 9.0,
+      "keyword_reasoning": "论文核心是面向临床编码的多代理工作流递归自我改进：教师代理修订程序与提示，审查代理和验证器基于执行轨迹及临床证据更新经验记忆，模型权重保持固定。这直接对应Multi-Agent、Agentic、Recursive Self-Improvement、RSI、Memory和LLM等关键词；其主要技术不是强化学习训练、微调、量化或标准RAG，因此与RL、Fine-tuning、Distillation等关键词相关性较低。",
+      "matching_keywords": [
+        "Multi-Agent",
+        "Agentic",
+        "Memory",
+        "Recursive Self-Improvement",
+        "RSI",
+        "Large Language Model",
+        "LLM"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.21466": {
+      "arxiv_id": "2612.21466",
+      "title": "MARL-CD: Cooperative Multi-Agent Reinforcement Learning for Causal Discovery",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Yuan",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Yuan": "School of Mathematics and Statistics, Fuzhou University"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出MARL-CD，一个把DAG发现建模为变量级合作多智能体马尔可夫博弈的框架，结合两阶段冲突消解DAG协调、节点分解BIC信用分配、BidirectionalDynamicGCN的CTDE策略、MAPPO训练以及OrdElite/GMM蒸馏，在九类线性、非线性与Sachs真实基准上经过50个随机种子验证，实现100%无环输出并显著降低SHD、提升样本效率，统计上持平或优于CORL-2并击败零样本基础模型与ALIAS。",
+      "metadata": {
+        "first_author": "Yuan",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Yuan": "School of Mathematics and Statistics, Fuzhou University"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 7.0,
+      "keyword_reasoning": "论文核心是协作多智能体强化学习、PPO/MAPPO、在线策略优化、深度强化学习与策略蒸馏，并采用精英档案和经验缓冲区等记忆机制，因此与Multi-Agent、Agent RL、RL、PPO、Online RL、Deep RL、Distillation和Memory等关键词高度相关。但它研究的是因果发现中的多智能体强化学习，并非LLM/Agentic系统，也不涉及ReAct、工具调用、RAG、CoT、MoE、量化压缩或递归自我改进等LLM智能体关键词。",
+      "matching_keywords": [
+        "Multi-Agent",
+        "Agent RL",
+        "Memory",
+        "Distillation",
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO",
+        "Online RL"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.21412": {
+      "arxiv_id": "2612.21412",
+      "title": "ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Haoyuan Xu",
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了 ST-DAG 框架，通过将同一任务的 sibling rollouts 组织为经校验的状态转移 DAG，并结合全状态记录与基于运行时读写跟踪的局部状态记录来复用有状态工具执行，在 BFCLv3 MultiTurn、τ²-Bench、Terminal-Bench、BrowseComp-Plus、SkyRL-SQL、AppWorld 六个 benchmark 上实现相对 No Cache 最高 3.958×、相对 TVCache 最高 1.697× 的工具服务加速，同时保持零工具观测不匹配且 RL reward 无退化。",
+      "metadata": {
+        "first_author": "Haoyuan Xu",
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 9.0,
+      "keyword_reasoning": "论文高度聚焦于 Agentic RL 的 rollout 服务效率，针对 LLM agent 在有状态工具执行中的重复调用提出经校验的状态转移复用系统，并包含在线 GRPO 训练实验、工具观测与 reward 保持性验证。其核心关键词与 Agentic、Agent RL、LLM、Reinforcement Learning、Online RL 等高度匹配；但它不是多智能体协作、ReAct 推理框架、Memory/Skills 机制、RSI、预训练、模型压缩/量化/蒸馏或 RAG 研究，也不提出新的 DQN/PPO/SAC 等 RL 算法，因此不对这些关键词构成主要覆盖。",
+      "matching_keywords": [
+        "Agentic",
+        "Agent RL",
+        "Large Language Model",
+        "LLM",
+        "Reinforcement Learning",
+        "RL",
+        "Online RL"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.21257": {
+      "arxiv_id": "2612.21257",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
+        "huggingface": "https://huggingface.co/InnovatorLab/InnovatorVL-v2",
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了 InnovatorVL-v2 多模态大模型（基于 Qwen3.5-9B-Base 继续预训练），采用递归自改进的数据治理与共识驱动的分数区间筛选、失败引导的证据支撑科学指令合成、基于排序的 MergeMix 数据混合优化以及视觉证据校准强化学习（VEC-RL，基于 OVC 的 token 级信用分配与 GSPO-token）等技术，在 22 个通用/科学/空间多模态基准上于 17 个基准排名第一、在 21/22 个基准上超越 Qwen3.5-9B，类别平均分达到 80.18（通用）、59.71（科学）、61.56（空间）。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
+          "huggingface": "https://huggingface.co/InnovatorLab/InnovatorVL-v2",
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 9.0,
+      "keyword_reasoning": "论文核心是大语言/多模态模型的训练范式，完整覆盖了继续预训练（Pre-training/CPT）、监督微调（Fine-tuning/SFT）与强化学习（RL）三阶段流程，并明确将数据治理流程描述为 recursive self-improvement (RSI) 方法；其 VEC-RL 属于基于可验证结果、由当前策略采样 rollout 的在线式群体策略优化（GSPO-token），因此与 RL、Online RL 高度相关。不匹配的部分主要是 Agentic/多智能体/记忆/技能/量化蒸馏/MoE 等方向：文中并未构建多智能体系统或 ReAct 式智能体框架，也未涉及模型压缩、量化、知识蒸馏或 RAG；'Harness' 仅出现在开源评测框架仓库名中，与智能体 harness 概念无关。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Pre-training",
+        "Fine-tuning",
+        "Reinforcement Learning",
+        "RL",
+        "Online RL",
+        "Recursive Self-Improvement",
+        "RSI"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.20375": {
+      "arxiv_id": "2612.20375",
+      "title": "QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics",
+      "publish_date": "2026-12-13",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/agentscope-ai/QwenPaw-Data",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出QwenPaw-Data 2.0这一可管理与可演化的智能体数据系统，通过本体语义层DataBridge、执行支持框架（Skill-Hub、Host、Self-Judge）以及跨任务RSI改进循环协调业务语义、分析方法与执行证据，在UCB DataAgentBench、BIRD-INTERACT、MIT KramaBench和DAComp-DA上取得领先结果，其中经验复用使KramaBench从68.32提升至76.82。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/agentscope-ai/QwenPaw-Data",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 9.0,
+      "keyword_reasoning": "论文核心是面向企业分析的智能体数据系统（Agentic Data System），重点讨论数据harness、可复用Skills、跨任务Recursive Self-Improvement（RSI）以及基于Large Language Model/LLM的智能体执行与治理；与Agentic、Harness、Skills、RSI、LLM等关键词高度吻合。论文不涉及强化学习训练、微调、量化、蒸馏等模型训练技术，也不以多智能体协作为核心，因此未达到满分。",
+      "matching_keywords": [
+        "Agentic",
+        "Harness",
+        "Memory",
+        "Skills",
+        "Recursive Self-Improvement",
+        "RSI",
+        "Large Language Model",
+        "LLM"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.19648": {
+      "arxiv_id": "2612.19648",
+      "title": "Communication-Aware Hybrid Quantum--Classical Multi-Agent RL for Self-Adaptive Multi-Source Tracking",
+      "publish_date": "2026-12-12",
+      "source_type": "latex",
+      "first_author": "Duong The Do",
+      "corresponding_author": "Duong The Do (D.T. Do)",
+      "author_affiliations": {
+        "Duong The Do": "Arizona State University (asun.edu 邮箱推断)",
+        "Duong Tung Nguyen": "Arizona State University (asun.edu 邮箱推断)"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了 HQ-MAPPO——一个通信感知的混合量子-经典多智能体强化学习框架，将多源跟踪建模为约束合作 Dec-POMDP，结合六比特可变异质特征图（ring-structured RZZ 交互）、硬通信令牌预算执行层与置换不变集 Critic，在自建多源动态传感网络仿真环境（12 传感器训练、零样本迁移至 24 传感器）上，HQ-RZZ 在名义条件下取得 23.22±4.68 的回报与 0.284±0.013 的跟踪 RMSE（优于精确可分离经典替代模型的 13.49±5.77 与 0.296±0.016），并在 ID 压力下保持三个训练种子的方向一致性，但严重 OOD 条件下手设计启发式更稳健。",
+      "metadata": {
+        "first_author": "Duong The Do",
+        "corresponding_author": "Duong The Do (D.T. Do)",
+        "author_affiliations": {
+          "Duong The Do": "Arizona State University (asun.edu 邮箱推断)",
+          "Duong Tung Nguyen": "Arizona State University (asun.edu 邮箱推断)"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 6.0,
+      "keyword_reasoning": "本文核心属于多智能体强化学习（MARL）与分布式传感控制，使用 CTDE 架构、参数共享 actor、置换不变 Deep Sets Critic、PPO 裁剪目标与 GAE，这些与 Multi-Agent、Agent RL、Reinforcement Learning、RL、Deep RL、PPO、Online RL 等关键词高度吻合；同时通过行为克隆热启动加 PPO 微调，触及 Fine-tuning（但非 LLM 微调）。然而论文关注的是物理传感器网络中的约束 Dec-POMDP 与变分量子电路表征机制分析，与 Agentic、ReAct、LLM、Chain of Thought、Mixture of Experts、RAG、Memory/Skills 等大模型智能体类关键词几乎无关；也未涉及量化、蒸馏、模型压缩、Offline RL 或 On-Policy Distillation。因此整体处于中等偏高相关：对经典 MARL/RL 关键词强相关，对大模型智能体生态关键词弱相关。",
+      "matching_keywords": [
+        "Multi-Agent",
+        "Agent RL",
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO",
+        "Online RL",
+        "Fine-tuning"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
     }
   },
   "Large Language Models": {
@@ -81260,6 +81925,841 @@
       ],
       "blacklisted": true,
       "blacklist_reason": "Low relevance score: 4.0"
+    },
+    "2612.22954": {
+      "arxiv_id": "2612.22954",
+      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Wenxuan Hu",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Wenxuan Hu": "Université Paris-Saclay, CentraleSupélec, Gif-sur-Yvette, France",
+        "Zhiguo Zeng": "Université Paris-Saclay, CentraleSupélec, Gif-sur-Yvette, France"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "本文提出了一个面向冻结VLA策略的“几何接口”与测试时运动学重锚定（kinematic re-anchoring）框架：每个回合由上层系统一次性地传递被抓物体与放置目标的身份及其相对演示锚点的偏移量，下层将策略的状态与图像映射回训练坐标系、再把动作经机器人运动学映射回真实空间（并随搬运进度从物体锚点平滑交接至目标锚点），从而在不重新训练、不采集新数据的前提下恢复空间泛化能力，在LIBERO-PRO纯位置偏移（7–28 cm、750个场景）上把冻结的π0.5从335提升到713（真值掩码）与706（可部署感知、无需LLM），在官方O40交换协议上从269提升到至少1151/2000，并在模拟5自由度SO-100机械臂（SmolVLA从26/256提升到235/256）与RPent场景上验证，其可部署配置的最终结果与用132,610条生成轨迹重新训练得到的RageVLA持平或更高（88.3% vs 86.2%），而两调用LLM框架的LLM开销约为逐步规划器的二十分之一。",
+      "metadata": {
+        "first_author": "Wenxuan Hu",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Wenxuan Hu": "Université Paris-Saclay, CentraleSupélec, Gif-sur-Yvette, France",
+          "Zhiguo Zeng": "Université Paris-Saclay, CentraleSupélec, Gif-sur-Yvette, France"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 5.5,
+      "keyword_reasoning": "本文核心是机器人操作领域的VLA（视觉-语言-动作）策略空间泛化方法：在冻结权重的VLA外部加一个测试时几何重锚定包装器，重点在于坐标系变换、运动学映射与图像一致性，而非LLM/Agent方法本身。它与关键词的交集主要在“外围”：论文以双系统架构为主线，System 2 是LLM/VLM/agent规划器，专门与RPent（Harness VLA的开源实现）等agentic harness做同场景的三档对比（无LLM、两次LLM调用、逐步LLM规划器），并讨论了per-task memory对规划器的作用、LLM作为对象选择器与失败诊断器（L0/L1调用）的局限；同时涉及VLA在少量演示上的fine-tuning（以及ECT等re-fine-tuning方法）与“skill由VLA整段执行”的技能划分。但它不涉及多智能体协作、ReAct式推理、强化学习训练（Agent RL/RL/RLHF类方法）、CoT、MoE、量化压缩、蒸馏/RAG等，也基本没有真正的“记忆”机制（记忆只是被对比的harness组件），因此相关性属于中等偏上而非高度相关。",
+      "matching_keywords": [
+        "LLM",
+        "Large Language Model",
+        "Harness",
+        "Agentic",
+        "Fine-tuning",
+        "Memory",
+        "Skills"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5.5"
+    },
+    "2612.22936": {
+      "arxiv_id": "2612.22936",
+      "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/EchO-NN/PRIORA",
+        "huggingface": null,
+        "project_page": null,
+        "other": [
+          "https://arxiv.org/abs/2612.11024",
+          "https://github.com/XPolicyLab/XPolicyLab/pull/278",
+          "https://github.com/XPolicyLab/XPolicyLab/pull/214",
+          "https://github.com/XPolicyLab/XPolicyLab/pull/175",
+          "https://yanming03.github.io/PhysicalRSI/v2/"
+        ]
+      },
+      "one_sentence_summary": "提出了 PRIORA 这一以多模态大语言模型为中心的 Robot-Use-Agent 编排框架（harness），通过共享的末端执行器动作接口将 WALL-OSS 1.0 Lite 等动作基础模型提供的学习动作先验与 GPT-6.3 Astra 的多模态推理、外部工具和技能结合，在 RoboDojo 的 42 个任务上取得 85.28% 的五维平均成功率（PRIORA-RGB 在 34 个非 Open 任务上平均 85.42%）。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/EchO-NN/PRIORA",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": [
+            "https://arxiv.org/abs/2612.11024",
+            "https://github.com/XPolicyLab/XPolicyLab/pull/278",
+            "https://github.com/XPolicyLab/XPolicyLab/pull/214",
+            "https://github.com/XPolicyLab/XPolicyLab/pull/175",
+            "https://yanming03.github.io/PhysicalRSI/v2/"
+          ]
+        }
+      },
+      "keyword_relevance_score": 8.0,
+      "keyword_reasoning": "论文核心就是围绕 MLLM 构建的 agentic robot-use-agent harness，强调工具/技能调用、空间记忆与历史记忆、多轮迭代推理（先审阅、再决定保留/编辑/替换动作），并显式维护工作区文件（workspace.json、history.json、SPATIAL_MEMORY.md）与情景记忆，因此在 Harness、Agentic、Memory、Skills、LLM 等关键词上高度相关。其推理流程带有迭代观察-推理-行动的 agent 循环特征，接近 ReAct 范式但未显式命名；模型权重固定、不做参数更新，属于无训练推理侧集成，因此与 Pre-training、Fine-tuning、RL（PPO/SAC/DQN/Offline/Online RL）、蒸馏、量化、RAG、MoE、Agent RL 等训练类关键词无关；RSI 仅在作为 RoboDojo 排行榜对比维度时被提及（列出哪些基线使用 RSI），PRIORA 本身未提出递归自我改进机制；Multi-Agent 也不涉及（是 MLLM 与动作基础模型的双模型协作，而非多智能体）。",
+      "matching_keywords": [
+        "Agentic",
+        "Harness",
+        "Memory",
+        "Skills",
+        "Large Language Model",
+        "LLM"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22935": {
+      "arxiv_id": "2612.22935",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出 BigRabbit 本地 MoE 推理服务引擎，通过仅用两个工作负载参数（专家流行度偏度 α 与请求内专家复用 β）预测 LRU 专家缓存未命中的解码步长性能模型，证明每 token 解码时间存在唯一且随上下文增长而下降的\"并发峰值\"，并用在线参数学习、基于 CUDA VMM 的统一 GPU 内存池（在请求状态与专家缓存间动态重映射物理块）、主机内存暂停/恢复调度与 prefill 波浪隔离来实现动态定尺寸批处理，在 Qwen3.8-Flash-Next（RTX 4090/5090/A6000 × 三种量化）、Qwen3.6-35B-A3B、GLM-5.3-Flash 及编码智能体、AIME 长推理、WorldBuild Bench 多智能体 3D 场景构建与 ShareGPT 等负载上，取得相对 Strata 最高 1.75× 的解码吞吐、平均仅比离线 LP 调度多 1.4% 解码时间、多智能体构建任务 15.9 分钟完成（最快基线 1.14×）。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 5.0,
+      "keyword_reasoning": "该论文属于 LLM/MoE 推理系统与调度优化方向，核心是消费级 GPU 上的专家卸载（expert offloading）、专家缓存未命中建模、动态批大小控制与 GPU 虚拟内存池管理，与 Mixture of Experts、LLM、Quantization（GGUF UD-IQ2_XXS/UD-IQ3_XXS/UD-IQ4_XS 量化等级）高度直接相关；Multi-Agent 和 Agentic 仅作为应用负载动机与评测场景（编码子智能体、WorldBuild Bench 八智能体 3D 构建）出现，论文本身并不研究智能体算法；Memory 指的是 GPU 显存/专家缓存与主机状态层，而非智能体记忆机制；Skills、ReAct、Agent RL、Chain of Thought、各类 RL/蒸馏、RAG、RSI 等均未涉及。因此对关键词集合总体为中等相关，主要命中 MoE 服务与 LLM 系统类词汇。",
+      "matching_keywords": [
+        "Mixture of Experts",
+        "Large Language Model",
+        "LLM",
+        "Quantization",
+        "Multi-Agent",
+        "Agentic",
+        "Memory"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5.0"
+    },
+    "2612.22854": {
+      "arxiv_id": "2612.22854",
+      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Changhao Pan",
+      "corresponding_author": "Zhou Zhao",
+      "author_affiliations": {
+        "Changhao Pan": "Zhejiang University",
+        "Xueyi Pu": "Zhejiang University",
+        "Yifu Chen": "Zhejiang University",
+        "Ruiqi Li": "Zhejiang University",
+        "Yu Zhang": "Zhejiang University",
+        "Tianxiang Li": "Zhejiang University",
+        "Chun Wang": "Zhejiang University",
+        "Shengpeng Ji": "Zhejiang University",
+        "Zhuan Zhou": "Zhejiang University",
+        "Ke Lei": "Zhejiang University",
+        "Zhou Zhao": "Zhejiang University"
+      },
+      "urls": {
+        "github": "https://github.com/MM-Speech/AudioGram",
+        "huggingface": "https://huggingface.co/datasets/DavidPigeon/AudioGram",
+        "project_page": "https://david-pigeon.github.io/audiogram_proj_page/",
+        "other": [
+          "https://huggingface.co/JaesungHuh/voice-gender-classifier",
+          "https://github.com/csteinmetz1/pyloudnorm"
+        ]
+      },
+      "one_sentence_summary": "提出 AudioGram 跨领域听觉基准，包含语音、通用音频与音乐领域的 12 项任务和 618 个测试样本，通过统一纯文本频谱接口让大语言模型读取数值频谱并编写可执行程序合成声音，在 23 个前沿 LLM 上评测发现 GPT 6.3 Astra 在生成与理解上均领先，并揭示领域相关的读写非对称性以及声学建模与语义恢复之间的持续差距。",
+      "metadata": {
+        "first_author": "Changhao Pan",
+        "corresponding_author": "Zhou Zhao",
+        "author_affiliations": {
+          "Changhao Pan": "Zhejiang University",
+          "Xueyi Pu": "Zhejiang University",
+          "Yifu Chen": "Zhejiang University",
+          "Ruiqi Li": "Zhejiang University",
+          "Yu Zhang": "Zhejiang University",
+          "Tianxiang Li": "Zhejiang University",
+          "Chun Wang": "Zhejiang University",
+          "Shengpeng Ji": "Zhejiang University",
+          "Zhuan Zhou": "Zhejiang University",
+          "Ke Lei": "Zhejiang University",
+          "Zhou Zhao": "Zhejiang University"
+        },
+        "resources": {
+          "github": "https://github.com/MM-Speech/AudioGram",
+          "huggingface": "https://huggingface.co/datasets/DavidPigeon/AudioGram",
+          "project_page": "https://david-pigeon.github.io/audiogram_proj_page/",
+          "other_links": [
+            "https://huggingface.co/JaesungHuh/voice-gender-classifier",
+            "https://github.com/csteinmetz1/pyloudnorm"
+          ]
+        }
+      },
+      "keyword_relevance_score": 4.0,
+      "keyword_reasoning": "该论文核心是评测大语言模型通过纯文本频谱接口进行声音理解与生成的能力，与大语言模型评测直接相关；但论文不涉及多智能体、Agentic 工作流、ReAct、强化学习、记忆、RAG、模型压缩、蒸馏或 MoE 等训练与智能体技术，因此与给定关键词集合仅为部分相关。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 4.0"
+    },
+    "2612.22806": {
+      "arxiv_id": "2612.22806",
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了Operator Language Model (OLM)这一面向PDE的世界模型，借助JEPA联合嵌入预测架构与冻结的Qwen3.5-0.8B语言编码器，将文字描述、稀疏测量或少量示例统一映射到按方程自组织的算子潜空间，并与经典数值求解器构成预测-校正（rOLM）流程，在30类1D–3D PDE家族、1000+条新轨迹及圆柱尾流和活体小鼠脑脊液流等实验数据上，将误差从几个百分点降至10^-11~10^-8量级、耗时仅为前沿LLM智能体的极小一部分。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 4.0,
+      "keyword_reasoning": "该论文的核心是PDE数值求解与科学计算世界模型（JEPA算子潜空间+经典求解器精化），并非LLM/智能体方法论文。与关键词的关联主要来自三个方面：(1) 使用预训练LLM（Qwen3.5-0.8B的前16层，冻结权重）加LoRA适配器与注意力池化编码器，把自然语言题面映射到算子潜空间，属于预训练模型+微调（LoRA）的典型用法；(2) 文中以五个前沿LLM（GPT-6.2 Astra、Claude Fable 5.2等）作为coding agent基线在同等问题上对比token数、时间与误差，涉及Agentic/agent harness的评测，但并未提出任何智能体算法；(3) 文中按空间维度设三个“expert”，但这只是按维度切分的独立模型，并非Mixture of Experts架构。全文不涉及ReAct、Agent RL、Chain of Thought、Memory、Skills、RSI、RAG、强化学习（RL/PPO/SAC/DQN等）、蒸馏/量化/压缩等内容，因此整体相关性为中等偏低。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Fine-tuning",
+        "Pre-training"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 4.0"
+    },
+    "2612.22787": {
+      "arxiv_id": "2612.22787",
+      "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Anonymous authors",
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/dishierweidu/llm-inference-as-a-learning-rule",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "本文提出将 LLM 的推理直接作为训练循环中的更新规则（替代 Adam 等优化器），在三个函数拟合目标（分段线性、周期振荡、平滑）与六个初始化的 25 参数 ReLU 网络上、共 36 条轨迹各执行 1400 次无条件权重更新，仅以标量损失为反馈，结果损失在所有轨迹的所有 100 步区块内持续下降、翻转最后损失变化的符号可使模型反向其下一步、所有超过十倍的损失尖峰均在三次评估内被自我修复，但在相同评估预算下最强数值优化器（BOBYQA、L-BFGS 等）在三个目标上均达到更低损失。",
+      "metadata": {
+        "first_author": "Anonymous authors",
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/dishierweidu/llm-inference-as-a-learning-rule",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 7.0,
+      "keyword_reasoning": "论文核心是让 LLM 充当训练循环中的更新规则，完全基于 LLM 推理读取权重向量与标量损失历史并写出下一组权重，属于 LLM 在优化/agentic 决策场景中的应用。与关键词高度相关的方面包括：Large Language Model / LLM（主控制器 DeepSeek-V4.1-Flash，第二控制器 Qwen3.8-27B）、Chain of Thought（论文显式开关 reasoning 并分析其对步长增长、错误修复的影响，还审查了 216 条推理记录与链式推理的一致性）、Memory（将完整数值评估历史作为可累积的上下文/ledger，Ledger 与 LedgerFive 两种历史条件对比）。它不涉及多智能体、强化学习（DQN/PPO/SAC/Offline RL/Online RL）、RAG、蒸馏、量化、MoE 训练、预训练或微调 LLM 等主题，也不做递归自我改进的模型权重自改，而只是修改被适配的小网络权重，因此相关度集中在 LLM + 推理/思维链 + 上下文记忆这一簇。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Chain of Thought",
+        "Memory"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22758": {
+      "arxiv_id": "2612.22758",
+      "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Zihan Chen",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Zihan Chen": "Stevens Institute of Technology, Hoboken, NJ, USA",
+        "Zhu": "Stevens Institute of Technology, Hoboken, NJ, USA",
+        "Lei Nico Zheng": "University of Massachusetts Boston, Boston, MA, USA"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": [
+          "https://arxiv.org/abs/2612.22758"
+        ]
+      },
+      "one_sentence_summary": "该研究利用公开代码修订历史与WildChat公共对话日志，对2023年4月至2024年9月间7次未公告和2次公告的LLM聊天助手模型替换进行前后周对比及安慰剂周校准，发现模型回复可被分类器明显区分（AUC为0.70至0.88）但用户参与度几乎不变，而用户会对单条拒绝性回复作出明显反应。",
+      "metadata": {
+        "first_author": "Zihan Chen",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Zihan Chen": "Stevens Institute of Technology, Hoboken, NJ, USA",
+          "Zhu": "Stevens Institute of Technology, Hoboken, NJ, USA",
+          "Lei Nico Zheng": "University of Massachusetts Boston, Boston, MA, USA"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": [
+            "https://arxiv.org/abs/2612.22758"
+          ]
+        }
+      },
+      "keyword_relevance_score": 5.0,
+      "keyword_reasoning": "论文核心研究部署中的LLM聊天助手被静默替换后用户是否会察觉以及参与度是否变化，使用WildChat公共对话日志和代码修订历史。它直接涉及Large Language Model/LLM的部署与用户行为，但不涉及多智能体、Agentic、ReAct、Agent RL、记忆、技能、强化学习、预训练、微调、蒸馏、量化、RAG等模型训练或智能体方法关键词。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5.0"
+    },
+    "2612.22741": {
+      "arxiv_id": "2612.22741",
+      "title": "Fading Fingerprints: The Weakening Authorship Signal in Scientific Writing",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Ruping Zhang",
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/Odysseus11111/fading-authorship-signals",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出一个结合词频使用模式、词汇相似性与研究内容语义相似度的层次贝叶斯作者识别模型，并在 ACL、ICLR、ICML、NeurIPS 的 22,485 篇论文摘要上评估，发现 2024–2025 年相比 2019–2022 年十次猜测内的作者识别准确率下降约 10.33 个百分点，但该模型仍优于 CP2D 和池化词频模型等基线。",
+      "metadata": {
+        "first_author": "Ruping Zhang",
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/Odysseus11111/fading-authorship-signals",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 2.0,
+      "keyword_reasoning": "论文核心是科学论文作者归属识别以及 AI 写作辅助时代写作风格信号的减弱，使用贝叶斯模型、词频、语义相似度和神经网络进行作者识别；仅在讨论背景中提及 ChatGPT、LLM 和语言模型对写作风格的影响，并不涉及关键词所指的 Multi-Agent、Agentic、ReAct、Agent RL、RAG、强化学习、模型压缩、预训练或微调等 LLM 技术方法，因此与这些搜索关键词的相关性很低。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 2.0"
+    },
+    "2612.22722": {
+      "arxiv_id": "2612.22722",
+      "title": "LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Aayush Neupane",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Aayush Neupane": "University of Kansas",
+        "Janak Sharma": "University of Kansas"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "本文针对低资源编程语言中LLM“写代码”与“评代码”能力的差异展开实证研究，使用6个开源模型（Qwen3.5系列2B–27B、Granite-4.1-8B、Qwen2.5-Coder-7B）在MultiPL-E的18种语言、HumanEval与MBPP两个基准上以within-problem AUROC对比写作与评判能力，发现最稀缺的OCaml、D、Racket中评判能力下降远小于写作能力（Qwen3.5-9B保留76%的评判技能却仅保留26%的写作准确率），并在编译器过滤后结合模型自评判重排序使准确率提升2–16个百分点（如Qwen3.5-9B从16%提升到38%）。",
+      "metadata": {
+        "first_author": "Aayush Neupane",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Aayush Neupane": "University of Kansas",
+          "Janak Sharma": "University of Kansas"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 4.0,
+      "keyword_reasoning": "论文是一篇关于LLM能力的实证研究，核心是LLM在低资源编程语言中的代码生成与代码评判（可作为验证器/reward signal）能力对比，使用了LLM自评判概率、线性探针分析隐藏状态、以及少量“先推理后作答”的Chain-of-Thought式实验，并讨论了用评判器过滤合成数据、提供强化学习奖励等应用前景。因此与Large Language Model/LLM、Chain of Thought、Skills等关键词中度相关。但论文不涉及多智能体、Agent架构、工具Harness、Memory、真正意义上的强化学习训练（没有RL/PPO/SAC/DQN训练流程）、模型压缩/量化/蒸馏、RAG或预训练/微调方法，故整体相关性中等偏低。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Chain of Thought",
+        "Skills"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 4.0"
+    },
+    "2612.22691": {
+      "arxiv_id": "2612.22691",
+      "title": "FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for Fast 2D Gaussian Image Representation",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Yicui Shi",
+      "corresponding_author": "Guofa Li",
+      "author_affiliations": {
+        "Yicui Shi": "Chongqing University",
+        "Wenxuan Yu": "Chongqing University",
+        "Yuhan Chen": "Chongqing University",
+        "Ying Fang": "Chongqing University",
+        "Zhanhua Zhang": "Geely Automobile Research Institute; Zhejiang University",
+        "Hao Sun": "Guangzhou Automobile Group Co., Ltd.",
+        "Jie Li": "Chongqing University",
+        "Guofa Li": "Chongqing University; Chongqing Metropolitan College of Science and Technology"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出FoldGI框架，将2D Gaussian图像表示的迭代优化折叠为单次全卷积前馈预测与少量学习优化器调用，结合自滚动训练、多步蒸馏和调用次数外推，在DIV2K、Kodak、CLIC2022和Tecnick上以0.11–0.84秒实现最优MS-SSIM/LPIPS及有竞争力的PSNR。",
+      "metadata": {
+        "first_author": "Yicui Shi",
+        "corresponding_author": "Guofa Li",
+        "author_affiliations": {
+          "Yicui Shi": "Chongqing University",
+          "Wenxuan Yu": "Chongqing University",
+          "Yuhan Chen": "Chongqing University",
+          "Ying Fang": "Chongqing University",
+          "Zhanhua Zhang": "Geely Automobile Research Institute; Zhejiang University",
+          "Hao Sun": "Guangzhou Automobile Group Co., Ltd.",
+          "Jie Li": "Chongqing University",
+          "Guofa Li": "Chongqing University; Chongqing Metropolitan College of Science and Technology"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 4.0,
+      "keyword_reasoning": "论文核心是2D Gaussian图像表示与快速重建，属于计算机视觉和图像表示优化，与Multi-Agent、Agentic、ReAct、Agent RL、Memory、Skills、RL、RAG等关键词基本无关；也未实际使用LLM，仅借用LLM长度外推思想处理调用次数外推。其主要与训练技术关键词部分相关：采用多步蒸馏将教师优化器的多步更新压缩进学生单次调用，并在学生自身rollout状态上训练，具有On-Policy Distillation的相似性；同时包含随机长度微调等Fine-tuning过程。因此整体属于部分相关。",
+      "matching_keywords": [
+        "Distillation",
+        "Fine-tuning",
+        "On-Policy Distillation"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 4.0"
+    },
+    "2612.22620": {
+      "arxiv_id": "2612.22620",
+      "title": "Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Wenhan Lyu",
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": [
+          "https://doi.org/10.5281/zenodo.25199743"
+        ]
+      },
+      "one_sentence_summary": "该论文通过两个课堂实验评估了Gemini Guided Learning等商业LLM学习模式在神经网络概念教学中的效果，发现Guided Learning在工作表任务上得分更高（Hedges' g=0.66），但独立后测成绩显著低于教师讲授（13.0个百分点）和General Mode（16.5个百分点），揭示了辅助表现与独立表现的分离。",
+      "metadata": {
+        "first_author": "Wenhan Lyu",
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": [
+            "https://doi.org/10.5281/zenodo.25199743"
+          ]
+        }
+      },
+      "keyword_relevance_score": 4.0,
+      "keyword_reasoning": "论文研究商业LLM产品（Gemini）的学习模式在课堂教育中的效果，属于LLM应用与教育实证研究，直接涉及Large Language Model和LLM关键词；但未涉及Agent、强化学习、模型训练/压缩、推理链（CoT）等技术性主题，因此与所列关键词列表部分相关。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 4.0"
+    },
+    "2612.22550": {
+      "arxiv_id": "2612.22550",
+      "title": "Agentic Controller Design from Quantitative and Natural-Language Feedback",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Davide Risi",
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/my-rice/acta-agentic-control",
+        "huggingface": null,
+        "project_page": null,
+        "other": [
+          "https://github.com/my-rice/acta-agentic-control/tree/master/carla_overtake",
+          "https://github.com/my-rice/acta-agentic-control/tree/nanodrone_tuning/exp01/nanodrone/artifacts/working/paper_videos/"
+        ]
+      },
+      "one_sentence_summary": "论文提出了ACTA（Autonomous Controller Tuning Agent）框架，基于LLM编码智能体在冻结评测管线与硬约束下直接编辑控制器实现，支持标量代价驱动的定量调参和人类自然语言反馈驱动的定性调参，并在灵巧手方块重定向（Orcahand v2/MuJoCo）、CARLA超车（MPC+路径规划器）与四旋翼交叉避障（REN神经网络控制器）三个仿真案例中验证，取得了定量案例以三分之一训练预算（63次训练运行）优于随机搜索和TPE贝叶斯优化、CARLA可根据自然语言得到快/谨慎两种驾驶风格、四旋翼安全成功率从约2%提升至95.1% held-out的结果。",
+      "metadata": {
+        "first_author": "Davide Risi",
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/my-rice/acta-agentic-control",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": [
+            "https://github.com/my-rice/acta-agentic-control/tree/master/carla_overtake",
+            "https://github.com/my-rice/acta-agentic-control/tree/nanodrone_tuning/exp01/nanodrone/artifacts/working/paper_videos/"
+          ]
+        }
+      },
+      "keyword_relevance_score": 7,
+      "keyword_reasoning": "论文核心是“Agentic”的LLM编码智能体框架（ACTA）：由LLM智能体读取自然语言反馈、检查实验记录并直接修改控制器代码/配置，在冻结的评测与约束下迭代提出候选，这直接命中Agentic、LLM、Large Language Model、Agent RL（以智能体循环做实验与决策）等关键词；同时实验记录/搜索日志被回传给智能体，起到外部记忆的作用，与本列表中的Memory概念有一定契合。论文学习型控制器案例使用PPO训练策略，因此与Reinforcement Learning、PPO、Deep RL等关键词部分相关。但它不是ReAct式推理框架研究，也没有ReAct、Chain of Thought、RAG、Mixture of Experts、量化/蒸馏/压缩、离线强化学习、On-Policy Distillation等方法的贡献；多四旋翼案例是多机器人任务但由单一集中式神经网络控制器承担，并非多智能体强化学习算法研究（仅在Related work中提及MARL）。综合来看高度相关于Agentic与LLM智能体方向，中等相关于RL/PPO，故给7分。",
+      "matching_keywords": [
+        "Agentic",
+        "Large Language Model",
+        "LLM",
+        "Agent RL",
+        "Memory",
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22549": {
+      "arxiv_id": "2612.22549",
+      "title": "Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Richard A. Dubniczky",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Richard A. Dubniczky": "Eötvös Loránd University",
+        "Lajos Balkányi": "HUN-REN SZTAKI",
+        "Tamas Bisztray": "HUN-REN SZTAKI",
+        "Norbert Tihanyi": "Technology Innovation Institute"
+      },
+      "urls": {
+        "github": "https://github.com/LLM-GoAsm-Dataset",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出LLM-GoAsm数据集与跨源码/汇编表示的LLM作者归因评估框架，使用XGBoost等传统分类器及Longformer、CodeT5等微调Transformer，在由5个LLM生成的5000个Go程序（1000个任务-修饰组合的源码与三类汇编表示）上进行五分类归因，源码准确率最高达90.21%，汇编最优单模型达60.96%，XGBoost与CodeT5融合达到64.32%。",
+      "metadata": {
+        "first_author": "Richard A. Dubniczky",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Richard A. Dubniczky": "Eötvös Loránd University",
+          "Lajos Balkányi": "HUN-REN SZTAKI",
+          "Tamas Bisztray": "HUN-REN SZTAKI",
+          "Norbert Tihanyi": "Technology Innovation Institute"
+        },
+        "resources": {
+          "github": "https://github.com/LLM-GoAsm-Dataset",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 5,
+      "keyword_reasoning": "本文聚焦LLM生成代码的作者归属与编译后汇编指纹保持问题，使用五类LLM生成Go程序并比较传统分类器与微调Transformer，因此与LLM、Large Language Model和Fine-tuning部分相关；但不涉及多智能体、Agentic、ReAct、强化学习、记忆、技能、RAG、模型压缩、量化、蒸馏等主题，故评为部分相关。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Fine-tuning"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5"
+    },
+    "2612.22527": {
+      "arxiv_id": "2612.22527",
+      "title": "Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "David Blincoe",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "David Blincoe": "Etsy, Inc.",
+        "Oriane Cavrois": "Etsy, Inc.",
+        "Yuqing Zhang": "Etsy, Inc.",
+        "Orson Adams": "Etsy, Inc.",
+        "Susan Liu": "Etsy, Inc.",
+        "Congzhe Su": "Etsy, Inc."
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了一个面向 Etsy 双边市场的端到端语义相关性建模与部署框架，先用 few-shot 提示、Chain-of-Thought 推理与自一致性投票将 LLM 标注器对齐到专家判断（1,792 条人工标注 golden 数据集上 macro-F1 0.730），再用 LLM 标注数据与 rationale 监督微调多模态离线 teacher（macro-F1 0.714，Qwen3-VL-4B），并通过 KL 蒸馏压缩为低延迟三塔 DistilBERT 在线 student（macro-F1 0.691，p90 <25ms），在线 A/B 实验中使有机搜索不相关候选分别下降 7.2%（美国）与 11%（国际）、Ads 首页不相关下降 17%，并带来 Ads CVR +0.67%、整体 GMS +0.45%。",
+      "metadata": {
+        "first_author": "David Blincoe",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "David Blincoe": "Etsy, Inc.",
+          "Oriane Cavrois": "Etsy, Inc.",
+          "Yuqing Zhang": "Etsy, Inc.",
+          "Orson Adams": "Etsy, Inc.",
+          "Susan Liu": "Etsy, Inc.",
+          "Congzhe Su": "Etsy, Inc."
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 7.0,
+      "keyword_reasoning": "论文的核心技术链条与关键词中的 LLM、Fine-tuning、Chain of Thought、Distillation、Model Compression 高度契合：使用 OpenAI o3 推理模型作为标注器，采用 few-shot 提示 + 四步 Chain-of-Thought 推理 + 自一致性投票，微调 Qwen3-VL-4B 作为多模态 teacher，并专门研究了 rationale（推理轨迹）作为辅助监督的效果，最后通过 KL 散度响应式蒸馏将教师知识压缩进轻量 DistilBERT 三塔 student（含离线预计算缓存以压延迟），这属于典型的模型压缩/蒸馏范式。但其目标与应用场景是电商搜索相关性建模而非通用 LLM 智能体研究，论文不涉及多智能体协作、Agentic 工作流、ReAct 循环、工具/记忆/技能管理、递归自我改进，也不使用任何强化学习（DQN/PPO/SAC/离线或在线 RL/OPD）或 RAG 检索增强；此外虽使用预训练 DistilBERT 编码器作为底座，但未涉及预训练方法研究，Mixture of Experts、Quantization、Jev 也未涉及。因此属于部分到较高相关：LLM 应用 + 蒸馏 + CoT 是其主体贡献，但缺少 Agentic/RL 相关要素。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Fine-tuning",
+        "Chain of Thought",
+        "Distillation",
+        "Model Compression",
+        "Pre-training"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22469": {
+      "arxiv_id": "2612.22469",
+      "title": "QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Haji Gul",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Haji Gul": "School of Digital Science, Universiti Brunei Darussalam, Brunei Darussalam",
+        "Piotr Koniusz": "University of New South Wales, Sydney, Australia; CSIRO Data61"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了QuERA神经符号检测框架，将KG-BERT、DistMult-HRS、TransD三种知识图谱嵌入与检索增强的LLM证据验证器（ERA）融合，并通过深度集成与温度缩放实现可靠性校准、以不确定性驱动的选择性路由控制人工复核预算，在FB13和WN11注入10%/20%/40%语义噪声的数据上取得90.7%平均检测准确率（高于TREND的87.1%和KG-BERT的86.4%），同时将Expected Reliability Error从8.7%降至2.3%、AURC减半至0.030，并将人工复核量比flag-all方式减少60–68%。",
+      "metadata": {
+        "first_author": "Haji Gul",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Haji Gul": "School of Digital Science, Universiti Brunei Darussalam, Brunei Darussalam",
+          "Piotr Koniusz": "University of New South Wales, Sydney, Australia; CSIRO Data61"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 5.0,
+      "keyword_reasoning": "该论文属于知识图谱质量保证方向，核心是语义噪声检测与成本感知复核路由。与关键词列表的关联主要来自两方面：(1) 使用大型语言模型（LLM）作为证据验证器，属于LLM在事实核查中的应用；(2) 采用检索增强（retrieval-augmented）方式为每个三元组检索top-k证据段落再让LLM判定，可视为RAG范式在KG验证中的迁移。此外涉及不确定性估计、深度集成与选择性预测等可靠性与校准技术。但论文不涉及多智能体、Agentic工作流、ReAct、Agent RL、Memory/Skills、递归自我改进，也没有强化学习（RL/DQN/PPO/SAC）、蒸馏、量化、混合专家等训练/压缩技术，仅使用监督式MLP集成与温度缩放，故整体相关度中等。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "RAG"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5.0"
+    },
+    "2612.22457": {
+      "arxiv_id": "2612.22457",
+      "title": "Cross-Lingual Equity in LLM Phonological Competence: G2P and IPA Comprehension",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Peida Li",
+      "corresponding_author": "Tao Miao",
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/lichee7/LLM-Multilingual-IPA",
+        "huggingface": "https://huggingface.co/Qwen/Qwen3.5-27B; https://huggingface.co/Qwen/Qwen3.8-27B; https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B; https://huggingface.co/zai-org/GLM-5.3-Flash; https://huggingface.co/models?author=charsiu&search=g2p_multilingual",
+        "project_page": null,
+        "other": [
+          "https://docs.qwencloud.com/models/qwen3-8-max",
+          "https://docs.z.ai/guides/vlm/glm-5.3-flash",
+          "https://developers.openai.com/api/docs/guides/batch",
+          "https://developers.openai.com/api/docs/models"
+        ]
+      },
+      "one_sentence_summary": "该论文系统评估了9个LLM（Qwen、GLM、GPT系列，含7个核心模型与CharsiuG2P专家基线）在108种语言WikiPron词表的宽式IPA音素转换（G2P）任务与60种语言Belebele配对正字法/IPA阅读理解任务上的跨语言语音能力，通过PER/WER、ECE、AUROC、Acc@90、Low–High资源分层差距及Shapley方差分解等指标，发现各模型对语言难度的排序高度一致（Kendall's W=0.910）、低资源语言PER显著更高且语言family解释的方差份额最大，全IPA渲染使6个模型准确率下降2.2–32.0个百分点并与G2P PER强相关（Spearman ρ=0.764），而置信度≥90%的样本精确匹配率仅39.9%、5-shot示例能在全部7个模型中缩小PER的Low–High绝对差距但无法消除鸿沟。",
+      "metadata": {
+        "first_author": "Peida Li",
+        "corresponding_author": "Tao Miao",
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/lichee7/LLM-Multilingual-IPA",
+          "huggingface": "https://huggingface.co/Qwen/Qwen3.5-27B; https://huggingface.co/Qwen/Qwen3.8-27B; https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B; https://huggingface.co/zai-org/GLM-5.3-Flash; https://huggingface.co/models?author=charsiu&search=g2p_multilingual",
+          "project_page": null,
+          "other_links": [
+            "https://docs.qwencloud.com/models/qwen3-8-max",
+            "https://docs.z.ai/guides/vlm/glm-5.3-flash",
+            "https://developers.openai.com/api/docs/guides/batch",
+            "https://developers.openai.com/api/docs/models"
+          ]
+        }
+      },
+      "keyword_relevance_score": 5.0,
+      "keyword_reasoning": "论文核心是对大型语言模型（LLM）多语言语音学能力的评测与公平性分析，评测对象明确为9个LLM，并系统比较了几何等上下文示例（in-context/few-shot）、模型升级（model step）与推理努力度（reasoning effort，即一种思考/推理模式）等使用方式对跨语言性能差距的影响，因此与Large Language Model、LLM、Chain of Thought（推理努力度设置）等关键词有直接或间接关联。但论文并非提出新的训练方法或Agent框架：不涉及多智能体、Agentic工作流、ReAct、记忆、技能库、递归自我改进、强化学习（RL/PPO/DQN/SAC/Offline RL/Online RL）、RAG、混合专家、模型压缩/量化/蒸馏等主题，预训练与微调也只是作为背景变量提及而非方法贡献，故整体相关性中等。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Chain of Thought"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5.0"
+    },
+    "2612.22447": {
+      "arxiv_id": "2612.22447",
+      "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Tsubasa Takahashi",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Tsubasa Takahashi": "Acompany Co., Ltd.",
+        "Shumpei Shiina": "Acompany Co., Ltd.",
+        "Haruka Takahashi": "Acompany Co., Ltd.",
+        "Takuya Hayashi": "Acompany Co., Ltd."
+      },
+      "urls": {
+        "github": "https://github.com/elvischenv/sglang/tree/cc-fixes-rebased",
+        "huggingface": "https://huggingface.co/Qwen/Qwen3-8B",
+        "project_page": null,
+        "other": [
+          "https://build.nvidia.com/nvidia/llama-3_1-nemotron-nano-8b-v1"
+        ]
+      },
+      "one_sentence_summary": "BOLT-KV 针对机密计算（CC）场景下大模型推理中 KV cache 在 GPU–CPU 间搬移对前台解码的干扰问题，提出了通过显式非阻塞流隔离消除 legacy stream 依赖，并将 KV 搬移切分为受字节上限约束、按后端特定提交边界顺序下发的分块提交机制，并集成到 vLLM 与 SGLang 中；在 Qwen3-8B 与 Llama-3.1-Nemotron-Nano-8B 上，使 SGLang 的吞吐从无搬移基线的 78.5% 提升至 99.7%、p99 ITL 从 101 ms 降至 8 ms，vLLM KV-store 后端吞吐从 80.1% 提升至 88.5%、p99 延迟从 74 ms 降至 41 ms，并在 8K 前缀恢复场景中将恢复期前台进度翻倍以上、显著降低尾延迟。",
+      "metadata": {
+        "first_author": "Tsubasa Takahashi",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Tsubasa Takahashi": "Acompany Co., Ltd.",
+          "Shumpei Shiina": "Acompany Co., Ltd.",
+          "Haruka Takahashi": "Acompany Co., Ltd.",
+          "Takuya Hayashi": "Acompany Co., Ltd."
+        },
+        "resources": {
+          "github": "https://github.com/elvischenv/sglang/tree/cc-fixes-rebased",
+          "huggingface": "https://huggingface.co/Qwen/Qwen3-8B",
+          "project_page": null,
+          "other_links": [
+            "https://build.nvidia.com/nvidia/llama-3_1-nemotron-nano-8b-v1"
+          ]
+        }
+      },
+      "keyword_relevance_score": 5.0,
+      "keyword_reasoning": "该论文属于 LLM 推理系统与机密计算（Confidential Computing）方向的底层 GPU/CPU 数据传输调度优化，与关键词表中的 'Large Language Model'、'LLM' 直接相关，也涉及 KV cache 这类推理期显存/主机内存层级管理（可勉强对应 'Memory'，但并非智能体记忆机制）。论文完全不涉及多智能体、Agentic、ReAct、Agent RL、RAG、强化学习/RL、预训练、微调、蒸馏、量化、MoE、Chain of Thought、RSI 等算法与智能体范式内容，因此整体相关性为中等偏下：属于 LLM 基础设施/推理加速，而非智能体或模型训练/推理算法研究。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Memory"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5.0"
+    },
+    "2612.22423": {
+      "arxiv_id": "2612.22423",
+      "title": "Gradient-Guided Smoothing for LLM Safety Defense",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Yuxuan Gu",
+      "corresponding_author": "Xiaocheng Feng, Bing Qin",
+      "author_affiliations": {
+        "Yuxuan Gu": "Harbin Institute of Technology",
+        "Xiaocheng Feng": "Harbin Institute of Technology",
+        "Kun Zhu": "Harbin Institute of Technology",
+        "Lunjun Liu": "Harbin Institute of Technology",
+        "Zhihao Yao": "Harbin Institute of Technology",
+        "Lei Huang": "Harbin Institute of Technology",
+        "Weihong Zhong": "Harbin Institute of Technology",
+        "Bing Qin": "Harbin Institute of Technology"
+      },
+      "urls": {
+        "github": "https://github.com/HappyGu0524/GradientSmooth",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了 GradientSmooth 推理期防御框架，通过在嵌入空间中对输入施加高斯噪声并结合朝向 log 密度梯度的 Gauss–Southwell 稀疏迭代上升更新（含上下文感知的前向/后向损失分解）来将输入推向 LLM 高密度区域，在 GCG、AutoDAN、DeepInception、PAIR 四种越狱攻击和 AlpacaEval、MT-Bench、IFEval 三个指令遵循基准上（LLaMA3.1-8B、Qwen2.5-7B）将攻击成功率大幅降至最低（如 LLaMA3.1 上 GCG 2%/0%）且仅有极小的效用损失。",
+      "metadata": {
+        "first_author": "Yuxuan Gu",
+        "corresponding_author": "Xiaocheng Feng, Bing Qin",
+        "author_affiliations": {
+          "Yuxuan Gu": "Harbin Institute of Technology",
+          "Xiaocheng Feng": "Harbin Institute of Technology",
+          "Kun Zhu": "Harbin Institute of Technology",
+          "Lunjun Liu": "Harbin Institute of Technology",
+          "Zhihao Yao": "Harbin Institute of Technology",
+          "Lei Huang": "Harbin Institute of Technology",
+          "Weihong Zhong": "Harbin Institute of Technology",
+          "Bing Qin": "Harbin Institute of Technology"
+        },
+        "resources": {
+          "github": "https://github.com/HappyGu0524/GradientSmooth",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 5.0,
+      "keyword_reasoning": "该论文研究的是 LLM 越狱防御的推理期平滑方法，属于 LLM 安全与对齐领域。它直接涉及 Large Language Model / LLM（在 LLaMA3.1-8B、Qwen2.5-7B、Qwen2.5-14B、Qwen3-8B 等模型上做安全防御与效用评估），因此与 LLM 类关键词高度相关。方法中把词表分布蒸馏（KL 散度）作为前向损失分量，与 Distillation 有一定技术交集；附录还考察了推理模式（w/ think vs w/o think）对安全的影响，与 Chain of Thought 有弱关联。但论文不涉及 Multi-Agent、Agentic、ReAct、Agent RL、Memory、Skills、RSI、预训练/微调方法创新、MoE、模型压缩、量化、RAG、强化学习（RL/Deep RL/DQN/PPO/SAC/Offline/Online RL/OPD）等主题，因此整体相关性为中等偏上。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Distillation",
+        "Chain of Thought"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5.0"
     }
   },
   "Reinforcement Learning": {
@@ -123648,6 +125148,886 @@
       ],
       "blacklisted": false,
       "blacklist_reason": ""
+    },
+    "2612.22962": {
+      "arxiv_id": "2612.22962",
+      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": "https://supersafe-humanoid.github.io/",
+        "other": []
+      },
+      "one_sentence_summary": "提出了 SuperSafe 框架，将类人机器人全身运动跟踪建模为安全约束最优控制问题并求解其 epigraph 形式，通过可微世界模型执行 Epigraph-Form Backpropagation Through Time（EF-BPTT）做双层优化，联合学习预算条件跟踪策略与其候选前向不变安全证书，在 Unitree G1 上针对 LAFAN1 的 40 段动作及 Ball、Ground Stick 两类动态障碍场景，用单一策略取得约 88.8%–90.8% 的躲避率并实现零样本仿真到实物迁移。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": "https://supersafe-humanoid.github.io/",
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 6.0,
+      "keyword_reasoning": "论文属于机器人强化学习与安全约束最优控制领域，核心技术路线是约束强化学习（constrained RL）、epigraph 形式优化、可微世界模型上的反向传播（BPTT）以及类似 PPO 的策略优化（对比基线 EFPPO、RCRL、PAC-MAN），因此与 Reinforcement Learning、RL、Deep RL、PPO 有直接关联；其“budget 网络由教师预算蒸馏得到”也涉及 Distillation/Fine-tuning 的轻度使用。但论文主体面向类人机器人全身控制与安全证书（前向不变集），不涉及 Multi-Agent、Agentic、ReAct、Memory、RAG、LLM、MoE、量化压缩等 Agent/LLM 相关关键词，故整体为中等偏高的 RL 相关度。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO",
+        "Distillation",
+        "Fine-tuning"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22953": {
+      "arxiv_id": "2612.22953",
+      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Bihe Zhao",
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/sprintml/DreamPrint",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "本文提出首个用于追溯 Agent 训练来源世界模型的水印方法 DreamPrint，利用秘密密钥在世界模型中选取 anchor latents 与 anchor actions，并通过奖励偏置（reward-based embedding）或在客户自供奖励时的动力学偏置（把被激活的转移重定向到 key 派生的 beacon）将信号植入所服务的世界模型，使客户用标准想象式强化学习训练出的策略继承可检测的锚点动作偏好，随后用与嫌疑 Agent 自身匹配的 wrong-key 经验零假设做单侧检验；在 DRAMA、STORM、TWISTER、Horizon-Imagination、Dreamer 4 五种世界模型与六款 Atari 游戏加 Meta-World Button Press 共八个任务上，直接/观测/轨迹三种审计取得 150/150 检测、0 误报，同时被标记 Agent 的真实环境回报保持在 clean control 的 95.9%–110.9%。",
+      "metadata": {
+        "first_author": "Bihe Zhao",
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/sprintml/DreamPrint",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 6.0,
+      "keyword_reasoning": "论文属于深度强化学习与生成式世界模型方向：客户在世界模型中做想象式 actor-critic 训练（DreamerV3 风格），攻击/鲁棒性实验涉及 PPO 学习器替换、折扣与训练预算变化、策略蒸馏（policy distillation）、权重剪枝与 3-bit 量化、熵正则、奖励裁剪/缩放、干净奖励微调（fine-tuning）等 RL 训练配方与模型压缩手段，因此与 Reinforcement Learning、RL、Deep RL、PPO、Distillation、Quantization、Fine-tuning 等关键词明确相关；但其核心议题是“训练环境（世界模型）的溯源水印”，而不是 LLM/LLM-Agent 生态，因此不涉及 Multi-Agent、Agentic、ReAct、Chain of Thought、MoE、RAG、Memory、Skills、RSI 等关键词。观测审计与“Agent”相关但指的是 RL 策略而非 LLM Agent，故整体为中等偏上相关。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO",
+        "Distillation",
+        "Quantization",
+        "Fine-tuning"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22931": {
+      "arxiv_id": "2612.22931",
+      "title": "ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Yuemin Mao",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Yuemin Mao": "Carnegie Mellon University",
+        "Richard Xu": "Carnegie Mellon University; University of Illinois Urbana-Champaign",
+        "Uksang Yoo": "University of California, Berkeley",
+        "Romina Mir": "Carnegie Mellon University; Bosch Center for Artificial Intelligence",
+        "Kalie Ching": "Carnegie Mellon University; Bosch Center for Artificial Intelligence",
+        "Jonathan Francis": "Carnegie Mellon University; Bosch Center for Artificial Intelligence",
+        "Jeffrey Ichnowski": "Carnegie Mellon University; Bosch Center for Artificial Intelligence"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": "https://vr-impress.github.io/",
+        "other": [
+          "https://github.com/facebookresearch/spider",
+          "https://github.com/nvidia-isaac/video_to_data"
+        ]
+      },
+      "one_sentence_summary": "提出了 ImPress 框架，通过沉浸式 VR 在物理仿真中采集密集手-物与物-物接触压力场（构建包含 7,100 条演示、71 个任务的 ImPress 数据集），并用接触压力引导基于 MPPI 的接触空间重定向与基于 DPPO 的接触奖励强化学习微调扩散策略；在 8 个任务、3 种机器人末端执行器上重定向成功率达 72.4%（最强基线仅 32.0%），在未见物体配置上策略微调将平均成功率从行为克隆的 32.9% 提升至 55.7%（运动引导 RL 为 52.1%）。",
+      "metadata": {
+        "first_author": "Yuemin Mao",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Yuemin Mao": "Carnegie Mellon University",
+          "Richard Xu": "Carnegie Mellon University; University of Illinois Urbana-Champaign",
+          "Uksang Yoo": "University of California, Berkeley",
+          "Romina Mir": "Carnegie Mellon University; Bosch Center for Artificial Intelligence",
+          "Kalie Ching": "Carnegie Mellon University; Bosch Center for Artificial Intelligence",
+          "Jonathan Francis": "Carnegie Mellon University; Bosch Center for Artificial Intelligence",
+          "Jeffrey Ichnowski": "Carnegie Mellon University; Bosch Center for Artificial Intelligence"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": "https://vr-impress.github.io/",
+          "other_links": [
+            "https://github.com/facebookresearch/spider",
+            "https://github.com/nvidia-isaac/video_to_data"
+          ]
+        }
+      },
+      "keyword_relevance_score": 5.0,
+      "keyword_reasoning": "本文是机器人灵巧操作与模仿学习研究，核心为 VR 演示采集、接触压力引导的跨本体物理重定向以及扩散策略的强化学习微调，与 RL/Deep RL/PPO 直接相关（策略微调采用 Diffusion Policy Policy Optimization，使用裁剪 PPO 目标、GAE 的在线仿真训练），并涉及预训练-微调范式（先在重定向轨迹上做行为克隆，再用 RL 微调）。但论文不涉及 LLM、Agentic/ReAct、多智能体协作、记忆、工具调用、CoT、MoE、压缩量化蒸馏、RAG、离线 RL、DQN、SAC 等关键词，因此与给定关键词集合仅部分重合，属于中等相关。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO",
+        "Online RL",
+        "Fine-tuning",
+        "Pre-training"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5.0"
+    },
+    "2612.22921": {
+      "arxiv_id": "2612.22921",
+      "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Kisung Shin",
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "本文提出了 COMPASS（Component-wise Protection Assignment）方法，通过在训练中用函数空间锚点（actor 策略 KL、critic 价值误差、encoder 特征偏移）并结合传感器计算各组件偏离水平，在单一保护预算下动态分配正则化强度，在 FourRooms、Walker、MinAtar、MinAtar-Perm 四个持续强化学习任务序列上取得了与最佳手工指定保护（actor-only/BC-distill）相当的历史任务保持性能，同时新任务学习速度基本不受影响，并在任务训练步数受限且新目标与受保护目标冲突时超越仅保护 actor 的方法。",
+      "metadata": {
+        "first_author": "Kisung Shin",
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 8.5,
+      "keyword_reasoning": "论文围绕持续强化学习中的灾难性遗忘展开，核心是 actor-critic 架构下策略/价值/共享编码器三个组件的遗忘诊断与函数空间正则化保护（KL 锚点、价值回归锚点、特征距离锚点），使用 PPO 作为主要算法，并在附录中扩展到 SAC；属于深度强化学习（Deep RL）的方法与实证研究，涉及 on-policy 训练、经验存储与策略蒸馏类基线（BC-distill、R&D）。因此与 Reinforcement Learning、RL、Deep RL、PPO、SAC、Online RL 等关键词高度相关，与 Distillation 部分相关（将策略蒸馏作为对比/分析对象）。但论文与 LLM、Multi-Agent、Agentic、ReAct、Tool/Harness、Memory 智能体模块、RSI、MoE、量化压缩、RAG、Chain of Thought 等以大模型与智能体为中心的关键词基本无关；其“stored states”只是正则化用的有限存储，并非记忆机制或检索增强。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO",
+        "SAC",
+        "Online RL",
+        "Distillation"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22908": {
+      "arxiv_id": "2612.22908",
+      "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Finn Boyer",
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了一个基于动力学反馈的强化学习控制框架，使用PPO训练的神经网络控制器仅依据最近四个时间步的天球子位置、速度与已施加电流方向（48维观测）自适应选择八个离散电流方向，在Gaussian钉扎势场中的Thiele方程仿真（单缺陷、双缺陷、三缺陷及未见的缺陷强度/空间尺度）上实现了98.2%、92.5%、86.5%的到达成功率（远高于恒定方向驱动的59.8%、26.6%、5.4%），并借助课程学习将三缺陷成功率提升至89.6%，成功轨迹平均运输时间仅比全知的最小时间数值基准高约7.4%（均低于10%）。",
+      "metadata": {
+        "first_author": "Finn Boyer",
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 3.0,
+      "keyword_reasoning": "该论文属于计算物理/自旋电子学领域，核心是用强化学习（具体为PPO）训练一个根据局部动力学反馈选择电流方向的神经网络控制器，用于驱动磁天球子穿过无序钉扎势场。它确实涉及Reinforcement Learning/Deep RL/PPO/Online RL等算法关键词，但研究对象是Thiele方程的物理仿真而非智能体系统、语言模型或Agentic应用；与Multi-Agent、Agentic、ReAct、LLM、Memory、Skills、RAG、Chain of Thought、Mixture of Experts、Model Compression、Quantization、Distillation、预训练/微调等关键词基本无关，因此整体相关性较低。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO",
+        "Online RL"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 3.0"
+    },
+    "2612.22791": {
+      "arxiv_id": "2612.22791",
+      "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Xiaojun Wu",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Xiaojun Wu": "IDEA Research; The Hong Kong University of Science and Technology (Guangzhou)",
+        "Cehao Yang": "IDEA Research; The Hong Kong University of Science and Technology (Guangzhou)",
+        "Chengjin Xu": "DataArcTech Ltd.",
+        "Jia Li": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Jian Guo": "IDEA Research"
+      },
+      "urls": {
+        "github": "https://github.com/DataArcTech/Bayesian-RUA",
+        "huggingface": null,
+        "project_page": null,
+        "other": [
+          "https://arxiv.org/abs/2612.22791"
+        ]
+      },
+      "one_sentence_summary": "提出了 Bayesian-RUA 这一后验引导、模型无关的 Robot-Use Agent 认知控制层，结合零训练 Phase 1 的 Step-0 1D 混合深度校准、MDA 失败跟踪、failure-gated BED 主动验证、GP-UCB 抓取偏移搜索与 M-open 升级，以及可选 Phase 2 KL 锚定 B-AWR 后训练，在 LIBERO-PRO、RoboCasa 365 和 PyRUA-Lean 的 1,992 个配对仿真 episode 上，将 Fast-RUA-27B-RL Hard-Drift 成功率从 45.8% 提升至 79.2%，使 4B Phase 2 在干净任务匹配 27B-RL 且在退化 RGB-D 上超过基线 +11.1pp，并在 PyRUA-Lean 3D pick-and-place 上取得 +20.4pp 提升。",
+      "metadata": {
+        "first_author": "Xiaojun Wu",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Xiaojun Wu": "IDEA Research; The Hong Kong University of Science and Technology (Guangzhou)",
+          "Cehao Yang": "IDEA Research; The Hong Kong University of Science and Technology (Guangzhou)",
+          "Chengjin Xu": "DataArcTech Ltd.",
+          "Jia Li": "The Hong Kong University of Science and Technology (Guangzhou)",
+          "Jian Guo": "IDEA Research"
+        },
+        "resources": {
+          "github": "https://github.com/DataArcTech/Bayesian-RUA",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": [
+            "https://arxiv.org/abs/2612.22791"
+          ]
+        }
+      },
+      "keyword_relevance_score": 8.0,
+      "keyword_reasoning": "论文聚焦 LLM/VLM 驱动的 Robot-Use Agents 与工具/代码 harness，提出后验引导的 agentic 控制层，并涉及在线 RL 训练的 Fast-RUA-27B-RL 基线、离线 B-AWR 后训练、LoRA 微调及跨规模蒸馏；但不涉及多智能体协作、RAG、MoE、模型压缩/量化、RSI、PPO/SAC/DQN 或 OPD 等。整体与 Agentic、Harness、LLM、RL、Fine-tuning、Distillation 等关键词高度相关。",
+      "matching_keywords": [
+        "Agentic",
+        "Harness",
+        "Large Language Model",
+        "LLM",
+        "Agent RL",
+        "Fine-tuning",
+        "Distillation",
+        "Reinforcement Learning",
+        "RL",
+        "Online RL",
+        "Offline RL"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22753": {
+      "arxiv_id": "2612.22753",
+      "title": "Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Sarina Xi",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Sarina Xi": "University of Wisconsin--Madison",
+        "Tengyang Xie": "University of Wisconsin--Madison"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "针对函数逼近下离线强化学习样本复杂度中horizon依赖未决的差距问题，通过信息论下界与困难实例构造分析数据访问和FQI最后迭代策略的影响，证明了离线数据访问需要Ω(H^2 ln(1/δ)/ε^2)样本、FQI最后迭代策略需要Ω(H^4 ln(1/δ)/ε^2)样本，并给出生成式数据访问下线性H的上界。",
+      "metadata": {
+        "first_author": "Sarina Xi",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Sarina Xi": "University of Wisconsin--Madison",
+          "Tengyang Xie": "University of Wisconsin--Madison"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 8.0,
+      "keyword_reasoning": "论文核心研究函数逼近下离线强化学习的样本复杂度与horizon依赖问题，属于Offline RL、Reinforcement Learning与RL基础理论；不涉及大语言模型、多智能体、Agentic、记忆、技能或蒸馏等关键词。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Offline RL"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22677": {
+      "arxiv_id": "2612.22677",
+      "title": "Resource-Constrained Sampling for Long-Tailed Multi-Domain RLVR",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Xuan-Zheng An",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Xuan-Zheng An": "School of Computer Science and Engineering, Southeast University, Nanjing, China; Key Laboratory of Computer Network Information Integration (Southeast University)",
+        "Min-Ling Zhang": "School of Computer Science and Engineering, Southeast University, Nanjing, China; Key Laboratory of Computer Network Information Integration (Southeast University)",
+        "Tong Wei": "School of Computer Science and Engineering, Southeast University, Nanjing, China; Key Laboratory of Computer Network Information Integration (Southeast University)"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了Reinforcement Learning with Resource-constrained Sampling（RLRS）方法，结合在线域重加权与基于贝叶斯可靠性引导的prompt重采样，在MRCL五个多模态推理域构建的Longtail-1和Longtail-2两个长尾配置上以固定训练预算提升整体准确率，并优于Uniform、DBS、PAC和SEC等基线。",
+      "metadata": {
+        "first_author": "Xuan-Zheng An",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Xuan-Zheng An": "School of Computer Science and Engineering, Southeast University, Nanjing, China; Key Laboratory of Computer Network Information Integration (Southeast University)",
+          "Min-Ling Zhang": "School of Computer Science and Engineering, Southeast University, Nanjing, China; Key Laboratory of Computer Network Information Integration (Southeast University)",
+          "Tong Wei": "School of Computer Science and Engineering, Southeast University, Nanjing, China; Key Laboratory of Computer Network Information Integration (Southeast University)"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 8.0,
+      "keyword_reasoning": "论文核心是面向长尾多域视觉语言任务的RLVR训练资源分配，使用强化学习中的策略优化（GSPO）对多模态大模型进行全参数微调，并提出在线域采样与prompt重采样机制，因此与Reinforcement Learning、RL、Online RL、Large Language Model、LLM和Fine-tuning高度相关；但不涉及多智能体、Agentic工作流、Memory、RAG、模型压缩或蒸馏等主题。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Fine-tuning",
+        "Reinforcement Learning",
+        "RL",
+        "Online RL"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22440": {
+      "arxiv_id": "2612.22440",
+      "title": "Robustifying Neural Policies for Planetary Landing through Population-Based Adversarial Reinforcement Learning",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Miguel Leiva-Vélez",
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/RocketNeurons/adversarial-landing-league",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了面向六自由度行星着陆的非对称种群对抗强化学习联盟框架，使用PufferLib高速仿真、PPO与MinGRU策略网络，在扰动严重度分级和结构化随机扰动基准上训练着陆策略对抗不断增长的扰动智能体种群，使最高扰动级别下对全部对抗种群的平均着陆成功率从62%提升至98%，同时保持名义着陆精度与推进剂消耗。",
+      "metadata": {
+        "first_author": "Miguel Leiva-Vélez",
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/RocketNeurons/adversarial-landing-league",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 6.0,
+      "keyword_reasoning": "该论文核心是深度强化学习、PPO、在线/对抗式训练和微调，属于强化学习与Deep RL范畴，因此与Reinforcement Learning、RL、Deep RL、PPO、Online RL、Fine-tuning关键词明显相关。但论文面向航天器着陆控制，而非LLM智能体、工具调用、记忆、RAG、多智能体协作或递归自我改进，因此与Agentic、LLM、ReAct、Memory、Skills、RSI等关键词关联较弱；其“种群对抗”也不是典型多智能体协同场景。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO",
+        "Online RL",
+        "Fine-tuning"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22433": {
+      "arxiv_id": "2612.22433",
+      "title": "FreeRoll: An Overlooked Free Lunch for Accelerating Flow Matching Reinforcement Learning",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出FreeRoll框架（含自适应预算分配器ABA与性能驱动递归协同演化），通过基于prompt、latent和去噪趋势动态分配rollout采样步数且不改变原RL更新规则，在SD3.5-Medium（PickScore训练）及FLUX.3 Klein Distilled上集成Flow-GRPO-Fast、DiffusionNFT和AWM，平均降低训练成本49.2%并提升平均性能3.1%。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 7.0,
+      "keyword_reasoning": "论文直接研究生成模型强化学习中的rollout采样计算分配与训练效率优化，属于Reinforcement Learning、RL、Online RL和生成模型后训练/Fine-tuning范畴；但核心应用是flow matching扩散生成模型而非LLM或Agent系统，因此与Multi-Agent、Agentic、ReAct、Memory、Skills、RSI等关键词关联较弱，也未涉及PPO、DQN、SAC、Offline RL、RAG、MoE、量化或On-Policy Distillation等具体方向。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Online RL",
+        "Fine-tuning",
+        "Deep RL"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22428": {
+      "arxiv_id": "2612.22428",
+      "title": "DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": "https://huggingface.co/vllm-sr/d3-nano",
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出DiscVLN框架，将连续视觉语言导航（VLN-CE）表述为在121个四步动作块上的判别式多轨迹联合决策问题，基于2.21B的多模态决策模型d3-nano单次前向输出整条动作块联合分布，并结合层级前缀监督、前缀兼容缓存执行与在线强化学习算法CPPO（缓存组合策略优化），在R2R-CE与RxR-CE unseen验证集上分别取得55.8%和52.6%的成功率。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": "https://huggingface.co/vllm-sr/d3-nano",
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 7.0,
+      "keyword_reasoning": "该论文属于具身导航（VLN-CE）方向，但核心技术栈与关键词高度重叠：使用基于Qwen3.5-2B的多模态大语言/决策模型作为骨干网络，采用SFT + 在线DAgger微调（Fine-tuning），并提出CPPO这一带裁剪策略更新与KL正则的在线强化学习算法（与PPO同族，属Online RL/Agent RL范畴）；执行端通过候选缓存（cache portfolio）实现多轨迹保留与切换，与前缀概率聚合相结合，在功能上具有“记忆/备选方案”的意味。不过论文并非多智能体系统，也不涉及Agentic框架、ReAct、思维链、MoE、量化蒸馏、RAG、递归自我改进等关键词；其强化学习作用于具身导航策略而非LLM通用推理智能体，因此评为较高相关而非最高相关。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Reinforcement Learning",
+        "RL",
+        "Online RL",
+        "PPO",
+        "Agent RL",
+        "Fine-tuning",
+        "Memory"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22396": {
+      "arxiv_id": "2612.22396",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Hao Ai",
+      "corresponding_author": "Ting Yao, Tao Mei",
+      "author_affiliations": {
+        "Hao Ai": "HiDream.ai",
+        "Qi Cai": "HiDream.ai",
+        "Jingwen Chen": "HiDream.ai",
+        "Yang Chen": "HiDream.ai",
+        "Chengmin Gao": "HiDream.ai",
+        "Zijian Gong": "HiDream.ai",
+        "Dong Li": "HiDream.ai",
+        "Yehao Li": "HiDream.ai",
+        "Chang Liu": "HiDream.ai",
+        "Tao Mei": "HiDream.ai",
+        "Yingwei Pan": "HiDream.ai",
+        "Yi Peng": "HiDream.ai",
+        "Zhaofan Qiu": "HiDream.ai",
+        "Zhen Shen": "HiDream.ai",
+        "Leilei Shi": "HiDream.ai",
+        "Liwu Xu": "HiDream.ai",
+        "Jing Wang": "HiDream.ai",
+        "Shipeng Wang": "HiDream.ai",
+        "Yimeng Wang": "HiDream.ai",
+        "Ting Yao": "HiDream.ai",
+        "Kai Yu": "HiDream.ai",
+        "Yiheng Zhang": "HiDream.ai",
+        "Rui Zheng": "HiDream.ai"
+      },
+      "urls": {
+        "github": "https://github.com/HiDream-ai/API-World",
+        "huggingface": null,
+        "project_page": null,
+        "other": [
+          "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false"
+        ]
+      },
+      "one_sentence_summary": "提出了HiDream Video框架（包含HiDream-O1-Video与HiDream-A1），通过多层级因果绑定、同步音视频联合建模、多模态奖励强化学习以及编码智能体驱动的可执行世界建模、语义引导扩散渲染和World Memory，在VBench、Artificial Analysis、API World Bench和Physics-IQ Verified等基准上分别取得VBench总分89.74排名第一、API World Bench 62.4/82.7以及Physics-IQ Verified 56.09（BoN-8为57.29）等结果。",
+      "metadata": {
+        "first_author": "Hao Ai",
+        "corresponding_author": "Ting Yao, Tao Mei",
+        "author_affiliations": {
+          "Hao Ai": "HiDream.ai",
+          "Qi Cai": "HiDream.ai",
+          "Jingwen Chen": "HiDream.ai",
+          "Yang Chen": "HiDream.ai",
+          "Chengmin Gao": "HiDream.ai",
+          "Zijian Gong": "HiDream.ai",
+          "Dong Li": "HiDream.ai",
+          "Yehao Li": "HiDream.ai",
+          "Chang Liu": "HiDream.ai",
+          "Tao Mei": "HiDream.ai",
+          "Yingwei Pan": "HiDream.ai",
+          "Yi Peng": "HiDream.ai",
+          "Zhaofan Qiu": "HiDream.ai",
+          "Zhen Shen": "HiDream.ai",
+          "Leilei Shi": "HiDream.ai",
+          "Liwu Xu": "HiDream.ai",
+          "Jing Wang": "HiDream.ai",
+          "Shipeng Wang": "HiDream.ai",
+          "Yimeng Wang": "HiDream.ai",
+          "Ting Yao": "HiDream.ai",
+          "Kai Yu": "HiDream.ai",
+          "Yiheng Zhang": "HiDream.ai",
+          "Rui Zheng": "HiDream.ai"
+        },
+        "resources": {
+          "github": "https://github.com/HiDream-ai/API-World",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": [
+            "https://artificialanalysis.ai/video/leaderboard/image-to-video?audio-output=false"
+          ]
+        }
+      },
+      "keyword_relevance_score": 6.0,
+      "keyword_reasoning": "该论文的核心是视频生成与物理/因果世界建模，但明确提出agentic、programmable、interactive world modeling和World Memory，并在扩散模型后训练中使用多模态奖励强化学习；同时使用coding agent与Qwen3-VL-32B-Instruct等视觉语言/LLM组件。它不涉及Multi-Agent、ReAct、Agent RL、Skills、RSI、Chain of Thought、Mixture of Experts、模型压缩/量化/蒸馏、RAG或DQN/PPO/SAC等具体深度强化学习算法，因此属于部分相关而非LLM agent或RL方法的核心论文。",
+      "matching_keywords": [
+        "Agentic",
+        "Memory",
+        "Reinforcement Learning",
+        "RL",
+        "Fine-tuning",
+        "Large Language Model",
+        "LLM"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22347": {
+      "arxiv_id": "2612.22347",
+      "title": "Code-as-VAE: Executable Program Latents for Video Reconstruction",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/yhz5613813/Code-as-VAE",
+        "huggingface": "https://huggingface.co/hongzhuyi/CodeAsVAE-Qwen3.5-9B-GRPO",
+        "project_page": null,
+        "other": [
+          "https://github.com/yhz5613813/Code-as-VAE",
+          "https://huggingface.co/hongzhuyi/CodeAsVAE-Qwen3.5-9B-GRPO"
+        ]
+      },
+      "one_sentence_summary": "提出 Code-as-VAE 框架，以固定确定性 YUV 解释器执行的可读可执行程序作为视频潜变量，将高层符号规划与底层块搜索解耦，并用 SFT 与可验证执行奖励的 GRPO 强化学习训练开源视觉语言智能体 Qwen3.5-9B，在来自 UME-R1 与 MMEB-V2 八个真实视频数据集（ActivityNetQA、Breakfast、Charades-STA、HMDB51、Kinetics-700、QVHighlight、Something-Something v2、UCF101）的验证集上实现 100% 可执行合法率、平均 PSNR 38.38 dB（中位数 39.50 dB，较 SFT 提升 +1.01 dB）以及零外溢的严格局部时间编辑。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/yhz5613813/Code-as-VAE",
+          "huggingface": "https://huggingface.co/hongzhuyi/CodeAsVAE-Qwen3.5-9B-GRPO",
+          "project_page": null,
+          "other_links": [
+            "https://github.com/yhz5613813/Code-as-VAE",
+            "https://huggingface.co/hongzhuyi/CodeAsVAE-Qwen3.5-9B-GRPO"
+          ]
+        }
+      },
+      "keyword_relevance_score": 7.0,
+      "keyword_reasoning": "论文的核心创新在于视频表示（可执行代码潜变量）与视频重建/压缩任务，属于表示学习与编解码方向；但在训练范式上高度依赖当前 Agentic LLM 技术栈：使用开源视觉语言模型 Qwen3.5-9B 作为策略网络，通过监督微调（SFT）蒸馏符号规划与多轮 ReAct 工具调用轨迹，再以解释器提供的可验证执行奖励进行 GRPO 强化学习（组内优势归一化、KL 正则可视为类 PPO 的 on-policy 策略优化），并设置格式与“反思维链泄密”检查项。因此与 Agentic、ReAct、Agent RL、LLM、Fine-tuning、Reinforcement Learning/RL、Distillation 等关键词明显相关；而与多智能体协作、Memory、Harness、RSI、MoE、量化、RAG、离线 RL、OPD 等无直接关系，也未涉及 Agent 训练基础设施或技能库等主题。综合判断为部分到高度相关（7/10）。",
+      "matching_keywords": [
+        "Agentic",
+        "ReAct",
+        "Agent RL",
+        "Large Language Model",
+        "LLM",
+        "Fine-tuning",
+        "Reinforcement Learning",
+        "RL",
+        "Distillation"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22333": {
+      "arxiv_id": "2612.22333",
+      "title": "More Tasks, Less Signal: Generalizing Interaction Feedback for Success Tracking in Adaptive Curricula",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": "https://github.com/chao142857/GIST",
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出 GIST（Generalizing Interaction Feedback for Success Tracking）框架，用基于任务描述符的共享神经网络集成在线逼近成功率函数并配合 SGS 的 Beta 型采样核，在 Isaac Lab 的四足运动、灵巧手操作与螺母穿线三大机器人任务（任务池规模从 32K 扩展到 4M）上解决了逐任务统计的“空白/陈旧”问题，将四足运动 held-out 成功率从 63.3% 提升至 75.2%，4M 螺母穿线任务从 2.0%（SGS）提升至 54.6%。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": "https://github.com/chao142857/GIST",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 6.0,
+      "keyword_reasoning": "本文是一篇面向大规模机器人强化学习的自动课程学习方法论文：核心为在线成功率函数逼近、结合 SGS 采样核的闭环课程采样，训练使用 PPO 策略梯度并在 GPU 并行仿真中在线采集数据，明显属于 Deep RL / PPO / Online RL 范畴。但其研究对象是机器人控制任务配置池，不涉及 LLM、Agentic 工作流、ReAct、记忆机制、工具 harness、自改进（RSI）或多智能体协作，也不涉及量化、蒸馏、RAG、MoE、CoT 等 LLM 相关技术，因此对这些关键词仅为部分相关。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO",
+        "Online RL"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22272": {
+      "arxiv_id": "2612.22272",
+      "title": "Acceptance Bands for Evaluation and Reward Modeling in Legal Drafting",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Scott C. Worland",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Scott C. Worland": "Norm, New York, NY",
+        "Matt Neary": "Norm, New York, NY",
+        "Anthony Alers": "Norm, New York, NY"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "针对法律起草中“精确复刻单一律师修订”过于苛刻的问题，提出了“接受带（acceptance band）”评估框架，用分层贝叶斯 probit 模型从 Norm Law 的真实风险融资业务记录（20 次审查、14 个事项、1,462 个反复出现的位置、8,606 条决策）中估计律师持续决策模式及其可接受范围，在留一事项交叉验证下达到 AUC 0.85 且把 90% 的已交付修订（第一轮 100%）纳入估计接受带，并能将其与收到的对方来稿及随机修改对照区分开。",
+      "metadata": {
+        "first_author": "Scott C. Worland",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Scott C. Worland": "Norm, New York, NY",
+          "Matt Neary": "Norm, New York, NY",
+          "Anthony Alers": "Norm, New York, NY"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 3.0,
+      "keyword_reasoning": "论文核心是为法律起草任务构建“接受带”评估与奖励信号，方法主体是分层贝叶斯 probit 统计建模（Stan 采样、后验预测、接受度一致性检验），属于应用型评估与奖励建模研究，而非强化学习算法或 LLM 训练技术工作。文中仅在动机和展望部分提及可将该信号用于 Reinforcement Learning / RLHF 类奖励构造，明确说明“未用该信号训练任何起草策略”。因此与列出的关键词（Multi-Agent、Agentic、ReAct、Agent RL、Harness、Memory、Skills、RSI、LLM 训练、CoT、MoE、压缩量化、蒸馏、RAG、DQN/PPO/SAC/离线在线 RL/OPD 等）基本不交集，仅与 Reinforcement Learning / RL 存在较弱的“奖励信号”层面关联，故评为 3 分。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 3.0"
+    },
+    "2612.22248": {
+      "arxiv_id": "2612.22248",
+      "title": "Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning",
+      "publish_date": "2026-12-14",
+      "source_type": "pdf",
+      "first_author": "Mher Matevosyan",
+      "corresponding_author": "Hovakim Zakaryan",
+      "author_affiliations": {
+        "Mher Matevosyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+        "Vardan Harutyunyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+        "Narek Abelyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+        "Hamlet Khachatryan": "Denovo Sciences CJSC, Yerevan, Armenia",
+        "Irina Tirosyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+        "Yeva Gabrielyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+        "Valter Sahakyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+        "Smbat Gevorgyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+        "Vahram Arakelov": "Denovo Sciences CJSC, Yerevan, Armenia; Institute of Molecular Biology of National Academy of Sciences, Yerevan, Armenia",
+        "Grigor Arakelov": "Denovo Sciences CJSC, Yerevan, Armenia; Institute of Molecular Biology of National Academy of Sciences, Yerevan, Armenia",
+        "Hovakim Zakaryan": "Denovo Sciences CJSC, Yerevan, Armenia; Institute of Molecular Biology of National Academy of Sciences, Yerevan, Armenia"
+      },
+      "urls": {
+        "github": "https://github.com/sahakyanhk/iPBSA",
+        "huggingface": null,
+        "project_page": null,
+        "other": [
+          "https://doi.org/10.1080/07391102.2022.2158936",
+          "https://github.com/PatWalters/rd_filters"
+        ]
+      },
+      "one_sentence_summary": "本文提出一套基于深度强化学习（Double/Bootstrapped DQN + 图注意力策略网络，结合原子级与片段级动作空间）的从头分子生成流水线，以 AutoDock Vina 对接能、QED 与 SA 得分的加权奖励为优化目标，针对流感 A 病毒 H1N1 的野生型（6hp0）与 H275Y 奥司他韦耐药突变型（5nwe）神经氨酸酶生成了 66,211 个新化学实体，经规则过滤与逆合成可及性筛选得到 304 个分子，其中 18 个 MM/PBSA 打分优于奥司他韦，8 个在 100 ns 分子动力学模拟中与两种 NA 均形成稳定复合物，且多数对 group 2（N2/N3/N9）和流感 B 病毒 NA 的结合亲和力显著优于奥司他韦。",
+      "metadata": {
+        "first_author": "Mher Matevosyan",
+        "corresponding_author": "Hovakim Zakaryan",
+        "author_affiliations": {
+          "Mher Matevosyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+          "Vardan Harutyunyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+          "Narek Abelyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+          "Hamlet Khachatryan": "Denovo Sciences CJSC, Yerevan, Armenia",
+          "Irina Tirosyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+          "Yeva Gabrielyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+          "Valter Sahakyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+          "Smbat Gevorgyan": "Denovo Sciences CJSC, Yerevan, Armenia",
+          "Vahram Arakelov": "Denovo Sciences CJSC, Yerevan, Armenia; Institute of Molecular Biology of National Academy of Sciences, Yerevan, Armenia",
+          "Grigor Arakelov": "Denovo Sciences CJSC, Yerevan, Armenia; Institute of Molecular Biology of National Academy of Sciences, Yerevan, Armenia",
+          "Hovakim Zakaryan": "Denovo Sciences CJSC, Yerevan, Armenia; Institute of Molecular Biology of National Academy of Sciences, Yerevan, Armenia"
+        },
+        "resources": {
+          "github": "https://github.com/sahakyanhk/iPBSA",
+          "huggingface": null,
+          "project_page": null,
+          "other_links": [
+            "https://doi.org/10.1080/07391102.2022.2158936",
+            "https://github.com/PatWalters/rd_filters"
+          ]
+        }
+      },
+      "keyword_relevance_score": 5.0,
+      "keyword_reasoning": "该论文的核心技术是深度强化学习（在 DQN 基础上引入 Double Q Learning、Bootstrapped Q Learning、优先经验回放、Polyak 目标网络更新、epsilon 衰减与最大奖励公式），属于 Deep RL/DQN 在药物分子从头设计中的经典应用，因此与 Reinforcement Learning、RL、Deep RL、DQN 等关键词直接相关，且其在环境中不断采样-打分的训练方式属于在线 RL 范式。但论文完全不涉及大语言模型、LLM 智能体、多智能体协作、记忆/技能/工具编排、思维链、RAG、模型压缩或自改进等关键词，因此相对于该关键词列表整体只能算部分相关（中等分数）。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "DQN",
+        "Online RL"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5.0"
+    },
+    "2612.22238": {
+      "arxiv_id": "2612.22238",
+      "title": "Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": "Shengji Tang",
+      "corresponding_author": null,
+      "author_affiliations": {
+        "Shengji Tang": "Shanghai AI Laboratory",
+        "Haonan He": "Shanghai AI Laboratory",
+        "Yichen Jiang": "Shanghai AI Laboratory",
+        "Weihao Lin": "Shanghai AI Laboratory",
+        "Fangchen Yu": "Shanghai AI Laboratory",
+        "Wenlong Zhang": "Shanghai AI Laboratory",
+        "Shufei Zhang": "Shanghai AI Laboratory",
+        "Wanli Ouyang": "Shanghai AI Laboratory",
+        "Bo Zhang": "Shanghai AI Laboratory",
+        "Peng Ye": "Shanghai AI Laboratory"
+      },
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出了Sumeru-4B紧凑科学推理模型，采用proof-SFT、熵正则化在线策略蒸馏（ER-OPD）、领域强化学习与基于教师优势的多教师在线策略蒸馏（MOPD）构建4B稠密模型，在八个科学基准和六个通用推理基准上超越所有评测紧凑基线，并将FrontierScience-Olympiad准确率从42.0%提升至59.0%。",
+      "metadata": {
+        "first_author": "Shengji Tang",
+        "corresponding_author": null,
+        "author_affiliations": {
+          "Shengji Tang": "Shanghai AI Laboratory",
+          "Haonan He": "Shanghai AI Laboratory",
+          "Yichen Jiang": "Shanghai AI Laboratory",
+          "Weihao Lin": "Shanghai AI Laboratory",
+          "Fangchen Yu": "Shanghai AI Laboratory",
+          "Wenlong Zhang": "Shanghai AI Laboratory",
+          "Shufei Zhang": "Shanghai AI Laboratory",
+          "Wanli Ouyang": "Shanghai AI Laboratory",
+          "Bo Zhang": "Shanghai AI Laboratory",
+          "Peng Ye": "Shanghai AI Laboratory"
+        },
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 9.0,
+      "keyword_reasoning": "该论文核心聚焦于大语言模型后训练、强化学习与在线策略蒸馏，提出ER-OPD和MOPD来训练4B科学推理模型，直接涉及LLM、Fine-tuning、Chain of Thought、Distillation、RL、Online RL、OPD等关键词；与Multi-Agent、ReAct、Memory、RAG、Quantization、DQN、PPO、SAC等无关或仅间接提及。",
+      "matching_keywords": [
+        "Large Language Model",
+        "LLM",
+        "Fine-tuning",
+        "Chain of Thought",
+        "Distillation",
+        "Reinforcement Learning",
+        "RL",
+        "Online RL",
+        "On-Policy Distillation",
+        "OPD"
+      ],
+      "blacklisted": false,
+      "blacklist_reason": ""
+    },
+    "2612.22203": {
+      "arxiv_id": "2612.22203",
+      "title": "STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams",
+      "publish_date": "2026-12-14",
+      "source_type": "latex",
+      "first_author": null,
+      "corresponding_author": null,
+      "author_affiliations": {},
+      "urls": {
+        "github": null,
+        "huggingface": null,
+        "project_page": null,
+        "other": []
+      },
+      "one_sentence_summary": "提出 STREAM 框架，通过情感引导交叉注意力、用户级对比学习、因果与早期偏置掩码构建稳定的用户级多模态表征，并用 Group Relative Policy Optimization (GRPO) 学习动态停止策略，在 MUD3 数据集上相较最优基线将 F_latency 提升 6.85 点、准确率提升 5.75 点并获得最低的 ERDE 分数，实现了准确率与早期检测时延的最佳权衡。",
+      "metadata": {
+        "first_author": null,
+        "corresponding_author": null,
+        "author_affiliations": {},
+        "resources": {
+          "github": null,
+          "huggingface": null,
+          "project_page": null,
+          "other_links": []
+        }
+      },
+      "keyword_relevance_score": 5.0,
+      "keyword_reasoning": "本文核心是强化学习（GRPO）驱动的序列停止决策策略，用于多模态早期抑郁检测，属于强化学习与序列决策的应用研究，因此与 Reinforcement Learning、RL、Deep RL、PPO、Online RL 等关键词直接相关（附录中还将 GRPO 与 REINFORCE、PPO 做了对比）。但论文不涉及大语言模型、Agent、Agentic 工作流、ReAct、记忆/技能、多智能体、RAG、模型压缩/量化/蒸馏等主题，其 GRPO 使用方式是单模型 stopping policy 优化而非 LLM 推理 RL，故整体相关性为中等。方法中另有一个在 MAFW 上用多模态交叉注意力 Transformer 预训练情感编码器的步骤，与 Pre-training 有弱关联。",
+      "matching_keywords": [
+        "Reinforcement Learning",
+        "RL",
+        "Deep RL",
+        "PPO",
+        "Online RL",
+        "Pre-training"
+      ],
+      "blacklisted": true,
+      "blacklist_reason": "Low relevance score: 5.0"
     }
   }
 }
