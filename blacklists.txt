@@ -586,3 +586,14 @@ Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforc
 Acceptance Bands for Evaluation and Reward Modeling in Legal Drafting
 Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning
 STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams
+Estimating LLM Serving Latency Near and Beyond the Training Data
+Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs
+ENGRAM: Associative Recall for Prolonged Test-Time Adaptation
+Hidden Confidence: Certified LLM Judgment via Adaptive Representation Search
+How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences
+Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill
+DataAmbigBench: Benchmarking Ambiguity-Aware Reasoning in Data Analytics
+LLMs can discover symbolic features by looking at the weights of trained neural networks
+World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration
+Hierarchical Policy Learning for Dexterous Manipulation: Status and Future
+From Inference Accuracy to Closed-Loop Safety: Designing Learning-Enabled Edge/Cloud Cyber-Physical Systems
