@@ -597,3 +597,18 @@ LLMs can discover symbolic features by looking at the weights of trained neural 
 World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration
 Hierarchical Policy Learning for Dexterous Manipulation: Status and Future
 From Inference Accuracy to Closed-Loop Safety: Designing Learning-Enabled Edge/Cloud Cyber-Physical Systems
+PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking
+SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages
+Are we aligned yet?
+ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs
+Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage
+Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work
+Semantics over structure - on the importance of Grounding Concept Embeddings
+VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding
+Human brain maps shape psychological response profiles in LLMs
+A trapped-ion simulation stack driven by timing-accurate ARTIQ emulation
+LORE: Streaming 3D Reconstruction with Local Recurrent Memory
+Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations
+From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation
+Panova 1.0: A Foundation Model for Panoramic Image Generation
+Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning
