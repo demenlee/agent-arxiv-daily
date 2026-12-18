@@ -612,3 +612,12 @@ Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual
 From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation
 Panova 1.0: A Foundation Model for Panoramic Image Generation
 Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning
+Training Thermodynamic Language Models for Code by Semantic Mutational Learning
+Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026
+HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis
+Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets
+Gated Delta Hyper-Connections: Separating Residual Mixing from State Retention
+Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing
+Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms
+Muguet: Precise Audio Editing - Change What You Want, Preserve the Rest
+DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models
