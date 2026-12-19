@@ -3,7 +3,7 @@ layout: default
 ---
 
 # Agent Research Papers
-### Automatically Updated on 2026.12.18
+### Automatically Updated on 2026.12.19
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -5791,23 +5791,16 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
 |**2026-12-17**|**CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness**|Soroosh Tayebi Arasteh et.al.|[2612.29399](http://arxiv.org/abs/2612.29399)|null|
-|**2026-12-17**|**Training Thermodynamic Language Models for Code by Semantic Mutational Learning**|Sai T. Reddy et.al.|[2612.29391](http://arxiv.org/abs/2612.29391)|null|
 |**2026-12-17**|**To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges**|Adam Karvonen et.al.|[2612.29341](http://arxiv.org/abs/2612.29341)|null|
 |**2026-12-17**|**Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation**|Sambal Shikhar et.al.|[2612.29327](http://arxiv.org/abs/2612.29327)|null|
-|**2026-12-17**|**Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026**|Xavier A Velez et.al.|[2612.29308](http://arxiv.org/abs/2612.29308)|null|
-|**2026-12-17**|**HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis**|Zhe Li et.al.|[2612.29280](http://arxiv.org/abs/2612.29280)|null|
 |**2026-12-17**|**Large language models tailor political information to users' stated and inferred beliefs**|Mostafa Miandari Hossein et.al.|[2612.29217](http://arxiv.org/abs/2612.29217)|null|
 |**2026-12-17**|**Distribution-Based Synthetic Responses Support Psychometric Item Pretesting**|Joe Watson et.al.|[2612.29211](http://arxiv.org/abs/2612.29211)|null|
 |**2026-12-17**|**TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery**|Jiawei Wang et.al.|[2612.29210](http://arxiv.org/abs/2612.29210)|null|
-|**2026-12-17**|**Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets**|Alexis Fox et.al.|[2612.29203](http://arxiv.org/abs/2612.29203)|null|
 |**2026-12-17**|**EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production**|Hao Chen et.al.|[2612.29183](http://arxiv.org/abs/2612.29183)|null|
-|**2026-12-17**|**Gated Delta Hyper-Connections: Separating Residual Mixing from State Retention**|Junyuan Shang et.al.|[2612.29156](http://arxiv.org/abs/2612.29156)|null|
 |**2026-12-17**|**ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates**|Zhiwen You et.al.|[2612.29148](http://arxiv.org/abs/2612.29148)|null|
 |**2026-12-17**|**Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study**|Samuel Thio et.al.|[2612.29127](http://arxiv.org/abs/2612.29127)|null|
 |**2026-12-17**|**CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels**|Mahadi Hasan et.al.|[2612.29125](http://arxiv.org/abs/2612.29125)|null|
 |**2026-12-17**|**Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs**|Lorenzo Calisti et.al.|[2612.29121](http://arxiv.org/abs/2612.29121)|null|
-|**2026-12-17**|**Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing**|Mackenzie Jorgensen et.al.|[2612.29100](http://arxiv.org/abs/2612.29100)|null|
-|**2026-12-17**|**Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms**|Sagar Uprety et.al.|[2612.29082](http://arxiv.org/abs/2612.29082)|null|
 |**2026-12-17**|**From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents**|Hao Zhou et.al.|[2612.29081](http://arxiv.org/abs/2612.29081)|null|
 |**2026-12-16**|**Object-side Representation Engineering: Social Representations and their Function in Large Language Models**|Jiaxing Wu et.al.|[2612.27167](http://arxiv.org/abs/2612.27167)|null|
 |**2026-12-16**|**NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex**|Gabriel D{í}az Ramos et.al.|[2612.27110](http://arxiv.org/abs/2612.27110)|null|
@@ -11558,7 +11551,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-17**|**ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation**|Hao Shi et.al.|[2612.29305](http://arxiv.org/abs/2612.29305)|null|
 |**2026-12-17**|**MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models**|Chuye Hong et.al.|[2612.29267](http://arxiv.org/abs/2612.29267)|null|
 |**2026-12-17**|**Generative Verification of Evolving Code States for Early Feedback and RL Rewards**|Zihan Ma et.al.|[2612.29253](http://arxiv.org/abs/2612.29253)|null|
-|**2026-12-17**|**Muguet: Precise Audio Editing - Change What You Want, Preserve the Rest**|Hao Liang et.al.|[2612.29252](http://arxiv.org/abs/2612.29252)|null|
 |**2026-12-17**|**Learning to Bargain Through an Allocation-Sensitive Value Bridge**|Mazen Hamid et.al.|[2612.29219](http://arxiv.org/abs/2612.29219)|null|
 |**2026-12-17**|**EMCoP: Efficient Multi-Task Cooperative Perception**|Advait Gupta et.al.|[2612.29142](http://arxiv.org/abs/2612.29142)|null|
 |**2026-12-17**|**Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback**|Vicente Barros et.al.|[2612.29096](http://arxiv.org/abs/2612.29096)|null|
@@ -11570,7 +11562,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-17**|**Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies**|Xuefeng Wang et.al.|[2612.28806](http://arxiv.org/abs/2612.28806)|null|
 |**2026-12-17**|**Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective**|Yu Wang et.al.|[2612.28748](http://arxiv.org/abs/2612.28748)|null|
 |**2026-12-17**|**Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution**|Xuyuan Liu et.al.|[2612.28717](http://arxiv.org/abs/2612.28717)|null|
-|**2026-12-17**|**DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models**|Zihan Chang et.al.|[2612.28692](http://arxiv.org/abs/2612.28692)|null|
 |**2026-12-16**|**Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning**|Xinkun Wang et.al.|[2612.27115](http://arxiv.org/abs/2612.27115)|null|
 |**2026-12-16**|**Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**|Shihao Xu et.al.|[2612.27068](http://arxiv.org/abs/2612.27068)|null|
 |**2026-12-16**|**MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning**|Peter Sushko et.al.|[2612.27067](http://arxiv.org/abs/2612.27067)|null|
