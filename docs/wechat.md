@@ -1,5 +1,5 @@
 # Agent Research Papers
-> Updated on 2026.12.20
+> Updated on 2026.12.21
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -695,7 +695,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-06-04, **Thinking with Imagination: Agentic Visual Spatial Reasoning with World Simulators**, Chenming Zhu et.al., Paper: [http://arxiv.org/abs/2606.06476](http://arxiv.org/abs/2606.06476)
 - 2025-11-28, **Thinking by Doing: Building Efficient World Model Reasoning in LLMs via Multi-turn Interaction**, Bao Shu et.al., Paper: [http://arxiv.org/abs/2511.23476](http://arxiv.org/abs/2511.23476)
 - 2026-08-24, **Thinking Beyond Videos: Unifying Video Reasoning and Deep Research for Open-World Video Agents**, Wenqi Liu et.al., Paper: [http://arxiv.org/abs/2608.23329](http://arxiv.org/abs/2608.23329)
-- 2026-12-14, **Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**,  Thinker Team et.al., Paper: [http://arxiv.org/abs/2612.18668](http://arxiv.org/abs/2612.18668)
+- 2026-12-14, **Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**, Thinker Team et.al., Paper: [http://arxiv.org/abs/2612.18668](http://arxiv.org/abs/2612.18668)
 - 2026-03-05, **Think, Then Verify: A Hypothesis-Verification Multi-Agent Framework for Long Video Understanding**, Zheng Wang et.al., Paper: [http://arxiv.org/abs/2603.04977](http://arxiv.org/abs/2603.04977)
 - 2026-04-01, **Think, Act, Build: An Agentic Framework with Vision Language Models for Zero-Shot 3D Visual Grounding**, Haibo Wang et.al., Paper: [http://arxiv.org/abs/2604.00528](http://arxiv.org/abs/2604.00528)
 - 2026-02-12, **Think like a Scientist: Physics-guided LLM Agent for Equation Discovery**, Jianke Yang et.al., Paper: [http://arxiv.org/abs/2602.12259](http://arxiv.org/abs/2602.12259)
@@ -3347,7 +3347,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2025-10-31, **Glia: A Human-Inspired AI for Automated Systems Design and Optimization**, Pouya Hamadanian et.al., Paper: [http://arxiv.org/abs/2510.27176](http://arxiv.org/abs/2510.27176)
 - 2026-06-12, **GitOfThoughts: Version-Controlled Reasoning and Agent Memory You Can Replay, Diff, and Merge**, Pavan C Shekar et.al., Paper: [http://arxiv.org/abs/2606.14470](http://arxiv.org/abs/2606.14470)
 - 2025-10-30, **Gistify! Codebase-Level Understanding via Runtime Execution**, Hyunji Lee et.al., Paper: [http://arxiv.org/abs/2510.26790](http://arxiv.org/abs/2510.26790)
-- 2026-12-16, **GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**,  GigaBrain Team et.al., Paper: [http://arxiv.org/abs/2612.26856](http://arxiv.org/abs/2612.26856)
+- 2026-12-16, **GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**, GigaBrain Team et.al., Paper: [http://arxiv.org/abs/2612.26856](http://arxiv.org/abs/2612.26856)
 - 2025-10-23, **GhostEI-Bench: Do Mobile Agents Resilience to Environmental Injection in Dynamic On-Device Environments?**, Chiyu Chen et.al., Paper: [http://arxiv.org/abs/2510.20333](http://arxiv.org/abs/2510.20333)
 - 2025-09-09, **Getting In Contract with Large Language Models -- An Agency Theory Perspective On Large Language Model Alignment**, Sascha Kaltenpoth et.al., Paper: [http://arxiv.org/abs/2509.07642](http://arxiv.org/abs/2509.07642)
 - 2026-08-31, **Geometry of Divergence: Tracking Hidden-State Trajectories for Adaptive Multi-Turn Reasoning**, Jie Liang et.al., Paper: [http://arxiv.org/abs/2608.30650](http://arxiv.org/abs/2608.30650)
@@ -5788,7 +5788,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-03-28, **"Elementary, My Dear Watson." Detecting Malicious Skills via Neuro-Symbolic Reasoning across Heterogeneous Artifacts**, Shenao Wang et.al., Paper: [http://arxiv.org/abs/2603.27204](http://arxiv.org/abs/2603.27204)
 - 2026-02-24, **"Are You Sure?": An Empirical Study of Human Perception Vulnerability in LLM-Driven Agentic Systems**, Xinfeng Li et.al., Paper: [http://arxiv.org/abs/2602.21127](http://arxiv.org/abs/2602.21127)
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Large Language Models
 
@@ -11543,7 +11543,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-02-20, **"How Do I ...?": Procedural Questions Predominate Student-LLM Chatbot Conversations**, Alexandra Neagu et.al., Paper: [http://arxiv.org/abs/2602.18372](http://arxiv.org/abs/2602.18372)
 - 2026-02-24, **"Are You Sure?": An Empirical Study of Human Perception Vulnerability in LLM-Driven Agentic Systems**, Xinfeng Li et.al., Paper: [http://arxiv.org/abs/2602.21127](http://arxiv.org/abs/2602.21127)
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Reinforcement Learning
 
@@ -15242,7 +15242,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-01-20, **Glance-or-Gaze: Incentivizing LMMs to Adaptively Focus Search via Reinforcement Learning**, Hongbo Bai et.al., Paper: [http://arxiv.org/abs/2601.13942](http://arxiv.org/abs/2601.13942)
 - 2026-11-30, **GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs**, Zeyu Zhang et.al., Paper: [http://arxiv.org/abs/2611.40860](http://arxiv.org/abs/2611.40860)
 - 2025-11-19, **Gini Score under Ties and Case Weights**, Alexej Brauer et.al., Paper: [http://arxiv.org/abs/2511.15446](http://arxiv.org/abs/2511.15446)
-- 2026-12-16, **GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**,  GigaBrain Team et.al., Paper: [http://arxiv.org/abs/2612.26856](http://arxiv.org/abs/2612.26856)
+- 2026-12-16, **GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**, GigaBrain Team et.al., Paper: [http://arxiv.org/abs/2612.26856](http://arxiv.org/abs/2612.26856)
 - 2026-02-12, **GigaBrain-0.5M*: a VLA That Learns From World Model-Based Reinforcement Learning**, GigaBrain Team et.al., Paper: [http://arxiv.org/abs/2602.12099](http://arxiv.org/abs/2602.12099)
 - 2026-11-17, **Get Hint-Augmented GRPO Done Right Through Activation Steering**, Khiem Le et.al., Paper: [http://arxiv.org/abs/2611.23124](http://arxiv.org/abs/2611.23124)
 - 2025-12-04, **Geophysical intensity problems: the axisymmetric case**, Ralf Kaiser et.al., Paper: [http://arxiv.org/abs/2512.05010](http://arxiv.org/abs/2512.05010)
@@ -17456,7 +17456,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2025-11-25, **$MC^2$ Mixed Integer and Linear Programming**, Nick Polson et.al., Paper: [http://arxiv.org/abs/2511.20575](http://arxiv.org/abs/2511.20575)
 - 2026-04-17, **$G_2$ -structures as Octonion Algebras**, Isak Sundelius et.al., Paper: [http://arxiv.org/abs/2604.15966](http://arxiv.org/abs/2604.15966)
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 Notes: 
 
