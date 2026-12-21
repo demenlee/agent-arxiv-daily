@@ -621,3 +621,16 @@ Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based
 Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms
 Muguet: Precise Audio Editing - Change What You Want, Preserve the Rest
 DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models
+Virtual life from first principles and recursive self-improvement: eight virtual organs as case studies
+LARVAE: Lightweight Aligned Residual Variational Autoencoders
+Easy Scaling with Batched Transformers
+Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving
+Governed Generation Compared Against High-Quality Instructional Materials: An Expert Test of Grade 6 Mathematics Lessons
+Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning
+MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment
+A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach
+HOLA-DISAC: A Hybrid Optimization and Learning Approach for Distributed Integrated Sensing and Communication
+REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials
+PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose
+Decision making in cancer treatment: from optimal control to reinforcement learning
+When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques
