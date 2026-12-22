@@ -634,3 +634,12 @@ REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials
 PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose
 Decision making in cancer treatment: from optimal control to reinforcement learning
 When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques
+Signals and Limits of Black-Box Text Watermark Detection
+Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs
+The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation
+Local heights on non-split Cartan modular curves
+Meaning Changes: Creating French Corpora of Discourse Connectives and Relations across Genres
+Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment
+Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task
+From Data to Physics to Emergence: A Three-Tier Taxonomy of Artificial Intelligence
+RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies
