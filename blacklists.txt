@@ -643,3 +643,8 @@ Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thu
 Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task
 From Data to Physics to Emergence: A Three-Tier Taxonomy of Artificial Intelligence
 RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies
+About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents
+Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees
+Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding
+Learning Conditional and Joint Transmitter Placement from City Maps
+Learning Symbolic Control Barrier Functions for Efficient and Safe Navigation in Geometrically Irregular Environments
