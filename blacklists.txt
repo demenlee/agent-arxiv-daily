@@ -648,3 +648,17 @@ Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data
 Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding
 Learning Conditional and Joint Transmitter Placement from City Maps
 Learning Symbolic Control Barrier Functions for Efficient and Safe Navigation in Geometrically Irregular Environments
+Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution Metric and Its Validity Limits
+Positional Inference for Stronger Attacks on Language Models
+SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving
+The infinitesimal generator of the KPZ fixed point
+AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection
+Traffic consequences of human-referenced lane-changing by automated vehicles
+Evolvable Out-Of-Distribution Detection
+How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge Collapse in LLMs
+Taming the Wild Evolution: Aligning Multi-Modal Temporal Knowledge Graphs
+Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks
+FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation
+FPDou: Mastering DouDizhu with Fictitious Play
+Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model
+Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives

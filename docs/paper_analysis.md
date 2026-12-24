@@ -1,19 +1,19 @@
 # Agent ArXiv Daily - Paper Analysis
 
-## Updated on 2026.12.23
+## Updated on 2026.12.24
 
 This page contains AI-generated analysis of recent papers. The analysis is generated using Claude AI via OpenAI-compatible API.
 
 **Note**: The generated contents are not guaranteed to be 100% accurate.
 
-**Total Papers Analyzed**: 2896
+**Total Papers Analyzed**: 2938
 
 <details>
   <summary>Table of Contents</summary>
   <ol>
-    <li><a href="#agent">Agent</a> (877 papers)</li>
-    <li><a href="#large-language-models">Large Language Models</a> (1045 papers)</li>
-    <li><a href="#reinforcement-learning">Reinforcement Learning</a> (974 papers)</li>
+    <li><a href="#agent">Agent</a> (884 papers)</li>
+    <li><a href="#large-language-models">Large Language Models</a> (1064 papers)</li>
+    <li><a href="#reinforcement-learning">Reinforcement Learning</a> (990 papers)</li>
   </ol>
 </details>
 
@@ -27,6 +27,69 @@ Top 5 Research Trends in Agent-Based Systems<br><br>1. <strong>Reinforcement Lea
 </details>
 
 ---
+
+<details>
+<summary><b>2026-12-23</b> EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback (Unknown Author) <a href="http://arxiv.org/abs/2612.39703">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39703.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence (Unknown Author) <a href="http://arxiv.org/abs/2612.39625">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39625.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/inclusionAI/Agent-Venus">GitHub</a> | <a href="https://huggingface.co/collections/inclusionAI/agent-venus">HuggingFace</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness (Unknown Author) <a href="http://arxiv.org/abs/2612.39594">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39594.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate (Unknown Author) <a href="http://arxiv.org/abs/2612.39353">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39353.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/biuboomc/Multivac-RSI">GitHub</a> | <a href="https://biuboomc.github.io/multivac-rsi-site/">Project Page</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Model and Harness: Execution Repairs and Policy Adaptation in Pac-M (Unknown Author) <a href="http://arxiv.org/abs/2612.38505">arXiv</a> | <a href="http://arxiv.org/pdf/2612.38505.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Code of Conduct: Code-Only Policies for Embodied Urban Navigation (Unknown Author) <a href="http://arxiv.org/abs/2612.38342">arXiv</a> | <a href="http://arxiv.org/pdf/2612.38342.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation (Unknown Author) <a href="http://arxiv.org/abs/2612.38307">arXiv</a> | <a href="http://arxiv.org/pdf/2612.38307.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
 
 <details>
 <summary><b>2026-12-22</b> Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent (Unknown Author) <a href="http://arxiv.org/abs/2612.37610">arXiv</a> | <a href="http://arxiv.org/pdf/2612.37610.pdf">PDF</a></summary>
@@ -7922,7 +7985,7 @@ Top 5 Research Trends in Agent-Based Systems<br><br>1. <strong>Reinforcement Lea
 </details>
 
 
-<p align="right">(<a href="#updated-on-20261223">back to top</a>)</p>
+<p align="right">(<a href="#updated-on-20261224">back to top</a>)</p>
 
 ## Large Language Models
 
@@ -7934,6 +7997,177 @@ Top 5 Research Trends in Agent-Based Systems<br><br>1. <strong>Reinforcement Lea
 </details>
 
 ---
+
+<details>
+<summary><b>2026-12-23</b> A harness for evaluating coding agents that build surrogate models (Unknown Author) <a href="http://arxiv.org/abs/2612.39727">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39727.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/PredictiveScienceLab/surrogate-agent-harness">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Marlin: Recurrent KV Memory for Looped Language Models (Unknown Author) <a href="http://arxiv.org/abs/2612.39723">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39723.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Session Master Kit: Running a Long-Lived Autonomous Loop (Unknown Author) <a href="http://arxiv.org/abs/2612.39690">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39690.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/lsliwko/session-master-kit">GitHub</a> | <a href="https://huggingface.co/datasets/lsliwko/session-master-kit-metrics">HuggingFace</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Learning Efficient Linguistic Protocols for Agent Communication (Unknown Author) <a href="http://arxiv.org/abs/2612.39676">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39676.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution Metric and Its Validity Limits (Unknown Author) <a href="http://arxiv.org/abs/2612.39663">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39663.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models (Unknown Author) <a href="http://arxiv.org/abs/2612.39601">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39601.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/mountinyy/SIEVE">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling (Unknown Author) <a href="http://arxiv.org/abs/2612.39596">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39596.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/xianghao-ma/Euclid-DR1-Cluster-Strong-Lenses-Data">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Positional Inference for Stronger Attacks on Language Models (Unknown Author) <a href="http://arxiv.org/abs/2612.39591">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39591.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving (Unknown Author) <a href="http://arxiv.org/abs/2612.39579">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39579.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> The infinitesimal generator of the KPZ fixed point (Unknown Author) <a href="http://arxiv.org/abs/2612.39570">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39570.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/mgubi/math-well">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation (Unknown Author) <a href="http://arxiv.org/abs/2612.39464">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39464.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/script-Yang/SegScale">GitHub</a> | <a href="https://huggingface.co/yscript/SegScale">HuggingFace</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection (Unknown Author) <a href="http://arxiv.org/abs/2612.39426">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39426.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search (Unknown Author) <a href="http://arxiv.org/abs/2612.39417">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39417.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Traffic consequences of human-referenced lane-changing by automated vehicles (Unknown Author) <a href="http://arxiv.org/abs/2612.39391">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39391.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail (Unknown Author) <a href="http://arxiv.org/abs/2612.39352">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39352.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/ARAVIND281/babeltox">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Evolvable Out-Of-Distribution Detection (Unknown Author) <a href="http://arxiv.org/abs/2612.39268">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39268.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies (Unknown Author) <a href="http://arxiv.org/abs/2612.39241">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39241.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/uiuc-focal-lab/steergen">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge Collapse in LLMs (Unknown Author) <a href="http://arxiv.org/abs/2612.39187">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39187.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/kathisommer/Babelgaenger-How-Many-Lives-Does-Your-Cat-Have">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Taming the Wild Evolution: Aligning Multi-Modal Temporal Knowledge Graphs (Unknown Author) <a href="http://arxiv.org/abs/2612.39186">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39186.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
 
 <details>
 <summary><b>2026-12-22</b> Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE (Unknown Author) <a href="http://arxiv.org/abs/2612.37744">arXiv</a> | <a href="http://arxiv.org/pdf/2612.37744.pdf">PDF</a></summary>
@@ -17396,7 +17630,7 @@ Top 5 Research Trends in Agent-Based Systems<br><br>1. <strong>Reinforcement Lea
 </details>
 
 
-<p align="right">(<a href="#updated-on-20261223">back to top</a>)</p>
+<p align="right">(<a href="#updated-on-20261224">back to top</a>)</p>
 
 ## Reinforcement Learning
 
@@ -17408,6 +17642,150 @@ Top 5 Research Trends in Agent-Based Systems<br><br>1. <strong>Reinforcement Lea
 </details>
 
 ---
+
+<details>
+<summary><b>2026-12-23</b> Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses (Unknown Author) <a href="http://arxiv.org/abs/2612.39744">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39744.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://aidx-lab.org/belief-in-hand">Project Page</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts (Unknown Author) <a href="http://arxiv.org/abs/2612.39741">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39741.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/bjzhb666/DESA">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks (Unknown Author) <a href="http://arxiv.org/abs/2612.39582">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39582.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> From Observed Trade-Offs to Learned Behavior in Autonomous Driving (Unknown Author) <a href="http://arxiv.org/abs/2612.39539">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39539.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/mselayan/morl-sac-av-alignment">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning (Unknown Author) <a href="http://arxiv.org/abs/2612.39528">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39528.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/maxanisimov/provably-unforgettable-rl">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor (Unknown Author) <a href="http://arxiv.org/abs/2612.39510">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39510.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation (Unknown Author) <a href="http://arxiv.org/abs/2612.39492">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39492.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/JiajuYin/FastWhirl">GitHub</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> FPDou: Mastering DouDizhu with Fictitious Play (Unknown Author) <a href="http://arxiv.org/abs/2612.39450">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39450.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model (Unknown Author) <a href="http://arxiv.org/abs/2612.39360">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39360.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://huggingface.co/Mahasamut-Lab/inthanon-ocr-th">HuggingFace</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> DashFORL: Stabilizing and Accelerating Contact-Rich First-Order Reinforcement Learning (Unknown Author) <a href="http://arxiv.org/abs/2612.39249">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39249.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models (Unknown Author) <a href="http://arxiv.org/abs/2612.39173">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39173.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://github.com/robbyant-research/DreamTamer">GitHub</a> | <a href="https://robbyant-research.github.io/DreamTamer-projpage/">Project Page</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives (Unknown Author) <a href="http://arxiv.org/abs/2612.39146">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39146.pdf">PDF</a></summary>
+<p>
+
+<strong>Resources</strong>: <a href="https://tohoku-neurobotics.github.io/aimp">Project Page</a><br>
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Visual Coding: From Human Intent to Executable Visual Artifacts (Unknown Author) <a href="http://arxiv.org/abs/2612.39129">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39129.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Learning at the Frontier: Targeted Reinforcement Learning for Deep Research Agents (Unknown Author) <a href="http://arxiv.org/abs/2612.39101">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39101.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation (Unknown Author) <a href="http://arxiv.org/abs/2612.39037">arXiv</a> | <a href="http://arxiv.org/pdf/2612.39037.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary><b>2026-12-23</b> PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents (Unknown Author) <a href="http://arxiv.org/abs/2612.38940">arXiv</a> | <a href="http://arxiv.org/pdf/2612.38940.pdf">PDF</a></summary>
+<p>
+
+
+
+</p>
+</details>
 
 <details>
 <summary><b>2026-12-22</b> Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction (Unknown Author) <a href="http://arxiv.org/abs/2612.37736">arXiv</a> | <a href="http://arxiv.org/pdf/2612.37736.pdf">PDF</a></summary>
@@ -26176,5 +26554,5 @@ Top 5 Research Trends in Agent-Based Systems<br><br>1. <strong>Reinforcement Lea
 </details>
 
 
-<p align="right">(<a href="#updated-on-20261223">back to top</a>)</p>
+<p align="right">(<a href="#updated-on-20261224">back to top</a>)</p>
 
