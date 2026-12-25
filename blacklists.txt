@@ -662,3 +662,14 @@ FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation
 FPDou: Mastering DouDizhu with Fictitious Play
 Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model
 Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives
+World2Code: Rethinking the Role of Video Diffusion in Code World Models
+One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction
+Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning
+MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution
+DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support
+Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs
+MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms
+Text-assisted conformal causal inference for randomized trials with missing outcomes
+SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos
+Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention
+LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?
