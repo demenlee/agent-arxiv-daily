@@ -1,5 +1,5 @@
 # Agent Research Papers
-> Updated on 2026.12.25
+> Updated on 2026.12.26
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -79,7 +79,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-08-18, **Write, Execute, Refine: From Skill Followers to Skill Optimizers via Reinforcement Learning from Execution Feedback**, Kang Peng et.al., Paper: [http://arxiv.org/abs/2608.17587](http://arxiv.org/abs/2608.17587)
 - 2026-01-07, **Wow, wo, val! A Comprehensive Embodied World Model Evaluation Turing Test**, Chun-Kai Fan et.al., Paper: [http://arxiv.org/abs/2601.04137](http://arxiv.org/abs/2601.04137)
 - 2026-06-17, **WorldLines: Benchmarking and Modeling Long-Horizon Stateful Embodied Agents**, Yehang Zhang et.al., Paper: [http://arxiv.org/abs/2606.18847](http://arxiv.org/abs/2606.18847)
-- 2026-12-24, **World2Code: Rethinking the Role of Video Diffusion in Code World Models**, Xuechen Wang et.al., Paper: [http://arxiv.org/abs/2612.41084](http://arxiv.org/abs/2612.41084)
 - 2026-03-11, **World2Act: Latent Action Post-Training via Skill-Compositional World Models**, An Dinh Vuong et.al., Paper: [http://arxiv.org/abs/2603.10422](http://arxiv.org/abs/2603.10422)
 - 2025-10-20, **World-in-World: World Models in a Closed-Loop World**, Jiahan Zhang et.al., Paper: [http://arxiv.org/abs/2510.18135](http://arxiv.org/abs/2510.18135)
 - 2026-04-16, **World-Value-Action Model: Implicit Planning for Vision-Language-Action Systems**, Runze Li et.al., Paper: [http://arxiv.org/abs/2604.14732](http://arxiv.org/abs/2604.14732)
@@ -5836,7 +5835,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-03-28, **"Elementary, My Dear Watson." Detecting Malicious Skills via Neuro-Symbolic Reasoning across Heterogeneous Artifacts**, Shenao Wang et.al., Paper: [http://arxiv.org/abs/2603.27204](http://arxiv.org/abs/2603.27204)
 - 2026-02-24, **"Are You Sure?": An Empirical Study of Human Perception Vulnerability in LLM-Driven Agentic Systems**, Xinfeng Li et.al., Paper: [http://arxiv.org/abs/2602.21127](http://arxiv.org/abs/2602.21127)
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Large Language Models
 
@@ -6745,7 +6744,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-05-20, **TextReg: Mitigating Prompt Distributional Overfitting via Regularized Text-Space Optimization**, Lucheng Fu et.al., Paper: [http://arxiv.org/abs/2605.21318](http://arxiv.org/abs/2605.21318)
 - 2026-11-09, **Text2NGAC: a multi-LLM pipeline for NGAC policy extraction with mutation-based verification**, Ayesha Habib et.al., Paper: [http://arxiv.org/abs/2611.12572](http://arxiv.org/abs/2611.12572)
 - 2026-05-19, **Text-to-SPARQL Generation with Reinforcement Learning: A GRPO-based Approach on DBLP**, Jann Pfeifer et.al., Paper: [http://arxiv.org/abs/2605.20066](http://arxiv.org/abs/2605.20066)
-- 2026-12-24, **Text-assisted conformal causal inference for randomized trials with missing outcomes**, Liangbo Lyu et.al., Paper: [http://arxiv.org/abs/2612.41200](http://arxiv.org/abs/2612.41200)
 - 2026-07-02, **Text-Driven 3D Indoor Scene Synthesis in Non-Manhattan Environments**, Xianhui Meng et.al., Paper: [http://arxiv.org/abs/2607.02407](http://arxiv.org/abs/2607.02407)
 - 2025-10-21, **Text or Pixels? It Takes Half: On the Token Efficiency of Visual Text Inputs in Multimodal LLMs**, Yanhong Li et.al., Paper: [http://arxiv.org/abs/2510.18279](http://arxiv.org/abs/2510.18279)
 - 2026-02-16, **Text Style Transfer with Parameter-efficient LLM Finetuning and Round-trip Translation**, Ruoxi Liu et.al., Paper: [http://arxiv.org/abs/2602.15013](http://arxiv.org/abs/2602.15013)
@@ -7131,7 +7129,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2025-12-26, **Semiparametric Preference Optimization: Your Language Model is Secretly a Single-Index Model**, Nathan Kallus et.al., Paper: [http://arxiv.org/abs/2512.21917](http://arxiv.org/abs/2512.21917)
 - 2026-09-30, **Semifactual Credit-Augmented Policy Optimization**, Junshu Pan et.al., Paper: [http://arxiv.org/abs/2609.40360](http://arxiv.org/abs/2609.40360)
 - 2025-10-21, **SemiAdapt and SemiLoRA: Efficient Domain Adaptation for Transformer-based Low-Resource Language Translation with a Case Study on Irish**, Josh McGiff et.al., Paper: [http://arxiv.org/abs/2510.18725](http://arxiv.org/abs/2510.18725)
-- 2026-12-24, **Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs**, Guilong Li et.al., Paper: [http://arxiv.org/abs/2612.41272](http://arxiv.org/abs/2612.41272)
 - 2026-09-15, **Semantic-Spatial Agreement Verification for Mitigating Object Hallucination in Multimodal Large Language Models**, Ziheng Ren et.al., Paper: [http://arxiv.org/abs/2609.17269](http://arxiv.org/abs/2609.17269)
 - 2025-11-07, **Semantic-Guided Natural Language and Visual Fusion for Cross-Modal Interaction Based on Tiny Object Detection**, Xian-Hong Huang et.al., Paper: [http://arxiv.org/abs/2511.05474](http://arxiv.org/abs/2511.05474)
 - 2025-11-21, **Semantic and Semiotic Interplays in Text-to-Audio AI: Exploring Cognitive Dynamics and Musical Interactions**, Guilherme Coelho et.al., Paper: [http://arxiv.org/abs/2511.17429](http://arxiv.org/abs/2511.17429)
@@ -8163,7 +8160,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-04-15, **One Token per Highly Selective Frame: Towards Extreme Compression for Long Video Understanding**, Zheyu Zhang et.al., Paper: [http://arxiv.org/abs/2604.14149](http://arxiv.org/abs/2604.14149)
 - 2025-10-21, **One Size Fits All? A Modular Adaptive Sanitization Kit (MASK) for Customizable Privacy-Preserving Phone Scam Detection**, Kangzhong Wang et.al., Paper: [http://arxiv.org/abs/2510.18493](http://arxiv.org/abs/2510.18493)
 - 2026-08-02, **One Query, Many Scales: Sparse Mixture-of-Experts for Efficient Hierarchical Cross-View Geo-Localization**, Ruijie Fan et.al., Paper: [http://arxiv.org/abs/2608.01060](http://arxiv.org/abs/2608.01060)
-- 2026-12-24, **One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**, Yiran Guan et.al., Paper: [http://arxiv.org/abs/2612.41456](http://arxiv.org/abs/2612.41456)
 - 2026-08-27, **One Model, Many Minds: Unlocking Multi-Agent Synergy in a Single Agent via Mixture of Roles**, Zhichen Zeng et.al., Paper: [http://arxiv.org/abs/2608.27338](http://arxiv.org/abs/2608.27338)
 - 2026-08-12, **One Frozen Simulator Is Not Enough: Simulator Collapse in Multi-Agent RL**, Simon Yu et.al., Paper: [http://arxiv.org/abs/2608.12253](http://arxiv.org/abs/2608.12253)
 - 2025-11-05, **One Battle After Another: Probing LLMs' Limits on Multi-Turn Instruction Following with a Benchmark Evolving Framework**, Qi Jia et.al., Paper: [http://arxiv.org/abs/2511.03508](http://arxiv.org/abs/2511.03508)
@@ -8624,7 +8620,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2025-10-24, **MRO: Enhancing Reasoning in Diffusion Language Models via Multi-Reward Optimization**, Chenglong Wang et.al., Paper: [http://arxiv.org/abs/2510.21473](http://arxiv.org/abs/2510.21473)
 - 2026-07-31, **MOT-SR: Multi-Objective Tool-Augmented Scientific Equation Discovery with Large Language Models**, Boxiao Wang et.al., Paper: [http://arxiv.org/abs/2607.29561](http://arxiv.org/abs/2607.29561)
 - 2026-07-28, **MODUS: Decoder-Only Any-to-Any Modeling of Diverse Modalities**, Mingqiao Ye et.al., Paper: [http://arxiv.org/abs/2607.25948](http://arxiv.org/abs/2607.25948)
-- 2026-12-24, **MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution**, Shabnam Hassani et.al., Paper: [http://arxiv.org/abs/2612.41428](http://arxiv.org/abs/2612.41428)
 - 2025-12-15, **MMhops-R1: Multimodal Multi-hop Reasoning**, Tao Zhang et.al., Paper: [http://arxiv.org/abs/2512.13573](http://arxiv.org/abs/2512.13573)
 - 2025-11-21, **MMT-ARD: Multimodal Multi-Teacher Adversarial Distillation for Robust Vision-Language Models**, Yuqi Li et.al., Paper: [http://arxiv.org/abs/2511.17448](http://arxiv.org/abs/2511.17448)
 - 2025-12-11, **MMSI-Video-Bench: A Holistic Benchmark for Video-Based Spatial Intelligence**, Jingli Lin et.al., Paper: [http://arxiv.org/abs/2512.10863](http://arxiv.org/abs/2512.10863)
@@ -8644,7 +8639,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-07-23, **MIRROR: Learning from the Other View for Multi-Modal Reasoning**, Wen Ye et.al., Paper: [http://arxiv.org/abs/2607.21552](http://arxiv.org/abs/2607.21552)
 - 2026-05-13, **MILM: Large Language Models for Multimodal Irregular Time Series with Informative Sampling**, Hsing-Huan Chung et.al., Paper: [http://arxiv.org/abs/2605.13711](http://arxiv.org/abs/2605.13711)
 - 2026-09-21, **MIGU: Multimodal Instruction Grounding under Uncertainty for Manipulation Planning**, Mingke Lu et.al., Paper: [http://arxiv.org/abs/2609.24995](http://arxiv.org/abs/2609.24995)
-- 2026-12-24, **MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms**, Xuewei Chen et.al., Paper: [http://arxiv.org/abs/2612.41219](http://arxiv.org/abs/2612.41219)
 - 2026-03-03, **MIBURI: Towards Expressive Interactive Gesture Synthesis**, M. Hamza Mughal et.al., Paper: [http://arxiv.org/abs/2603.03282](http://arxiv.org/abs/2603.03282)
 - 2026-12-10, **MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**, Kartik Narayan et.al., Paper: [http://arxiv.org/abs/2612.17347](http://arxiv.org/abs/2612.17347)
 - 2026-01-16, **MHA2MLA-VLM: Enabling DeepSeek's Economical Multi-Head Latent Attention across Vision-Language Models**, Xiaoran Fan et.al., Paper: [http://arxiv.org/abs/2601.11464](http://arxiv.org/abs/2601.11464)
@@ -8699,7 +8693,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-04-21, **Lost in Translation: Do LVLM Judges Generalize Across Languages?**, Md Tahmid Rahman Laskar et.al., Paper: [http://arxiv.org/abs/2604.19405](http://arxiv.org/abs/2604.19405)
 - 2026-06-05, **Lost in Migration: Exposing Android Framework Vulnerabilities in Parallel Java-Kotlin Implementations**, Rui Li et.al., Paper: [http://arxiv.org/abs/2606.07420](http://arxiv.org/abs/2606.07420)
 - 2026-04-12, **Lost in Diffusion: Uncovering Hallucination Patterns and Failure Modes in Diffusion Large Language Models**, Zhengnan Guo et.al., Paper: [http://arxiv.org/abs/2604.10556](http://arxiv.org/abs/2604.10556)
-- 2026-12-24, **Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning**, Abdelrahman Elsayed et.al., Paper: [http://arxiv.org/abs/2612.41432](http://arxiv.org/abs/2612.41432)
 - 2026-05-25, **Looped Diffusion Language Models**, Sanghyun Lee et.al., Paper: [http://arxiv.org/abs/2605.26106](http://arxiv.org/abs/2605.26106)
 - 2026-11-03, **LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers**, Minsoo Cheong et.al., Paper: [http://arxiv.org/abs/2611.05304](http://arxiv.org/abs/2611.05304)
 - 2026-11-25, **LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?**, Zichen Tian et.al., Paper: [http://arxiv.org/abs/2611.34821](http://arxiv.org/abs/2611.34821)
@@ -10329,7 +10322,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-03-26, **Demographic Fairness in Multimodal LLMs: A Benchmark of Gender and Ethnicity Bias in Face Verification**, Ünsal Öztürk et.al., Paper: [http://arxiv.org/abs/2603.25613](http://arxiv.org/abs/2603.25613)
 - 2026-05-18, **Democratizing Large-Scale Re-Optimization with LLM-Guided Model Patches**, Tinghan Ye et.al., Paper: [http://arxiv.org/abs/2605.18692](http://arxiv.org/abs/2605.18692)
 - 2026-07-02, **DemoPSD: Disagreement-Modulated Policy Self-Distillation**, Yunhe Li et.al., Paper: [http://arxiv.org/abs/2607.02502](http://arxiv.org/abs/2607.02502)
-- 2026-12-24, **DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**, Tyler Morris et.al., Paper: [http://arxiv.org/abs/2612.41344](http://arxiv.org/abs/2612.41344)
 - 2026-04-15, **Demanding peer review is associated with higher impact in published science**, Huihuang Jiang et.al., Paper: [http://arxiv.org/abs/2604.14047](http://arxiv.org/abs/2604.14047)
 - 2026-03-14, **Demand-Driven Context: A Methodology for Building Enterprise Knowledge Bases Through Agent Failure**, Raj Navakoti et.al., Paper: [http://arxiv.org/abs/2603.14057](http://arxiv.org/abs/2603.14057)
 - 2025-10-21, **DelvePO: Direction-Guided Self-Evolving Framework for Flexible Prompt Optimization**, Tao Tao et.al., Paper: [http://arxiv.org/abs/2510.18257](http://arxiv.org/abs/2510.18257)
@@ -11666,7 +11658,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-02-20, **"How Do I ...?": Procedural Questions Predominate Student-LLM Chatbot Conversations**, Alexandra Neagu et.al., Paper: [http://arxiv.org/abs/2602.18372](http://arxiv.org/abs/2602.18372)
 - 2026-02-24, **"Are You Sure?": An Empirical Study of Human Perception Vulnerability in LLM-Driven Agentic Systems**, Xinfeng Li et.al., Paper: [http://arxiv.org/abs/2602.21127](http://arxiv.org/abs/2602.21127)
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Reinforcement Learning
 
@@ -13021,7 +13013,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-04-02, **SKILL0: In-Context Agentic Reinforcement Learning for Skill Internalization**, Zhengxi Lu et.al., Paper: [http://arxiv.org/abs/2604.02268](http://arxiv.org/abs/2604.02268)
 - 2026-07-15, **SIVA-RL: Sensitivity-Invariance Visual Alignment for Multimodal Reinforcement Learning**, Cheng Tang et.al., Paper: [http://arxiv.org/abs/2607.13931](http://arxiv.org/abs/2607.13931)
 - 2026-10-06, **SIGMA: Self-Improving Alignment Generalization from a Model Spec**, Jingyu Zhang et.al., Paper: [http://arxiv.org/abs/2610.07935](http://arxiv.org/abs/2610.07935)
-- 2026-12-24, **SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**, Xunzhi Zheng et.al., Paper: [http://arxiv.org/abs/2612.40950](http://arxiv.org/abs/2612.40950)
 - 2026-07-07, **SIEVE: Structure-Aware Data Selection for Imitation Learning with VLA Models**, Changti Wu et.al., Paper: [http://arxiv.org/abs/2607.06442](http://arxiv.org/abs/2607.06442)
 - 2026-12-23, **SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models**, San Kim et.al., Paper: [http://arxiv.org/abs/2612.39601](http://arxiv.org/abs/2612.39601)
 - 2026-01-29, **SIA: Symbolic Interpretability for Anticipatory Deep Reinforcement Learning in Network Control**, MohammadErfan Jabbari et.al., Paper: [http://arxiv.org/abs/2601.22044](http://arxiv.org/abs/2601.22044)
@@ -14864,7 +14855,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-03-19, **Learn for Variation: Variationally Guided AAV Trajectory Learning in Differentiable Environments**, Xiucheng Wang et.al., Paper: [http://arxiv.org/abs/2603.18853](http://arxiv.org/abs/2603.18853)
 - 2026-04-23, **Learn Weightlessness: Imitate Non-Self-Stabilizing Motions on Humanoid Robot**, Yucheng Xin et.al., Paper: [http://arxiv.org/abs/2604.21351](http://arxiv.org/abs/2604.21351)
 - 2026-12-16, **Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**, Zhonghao Yan et.al., Paper: [http://arxiv.org/abs/2612.26675](http://arxiv.org/abs/2612.26675)
-- 2026-12-24, **LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?**, Mingrui Yu et.al., Paper: [http://arxiv.org/abs/2612.40583](http://arxiv.org/abs/2612.40583)
 - 2025-12-22, **LeLaR: The First In-Orbit Demonstration of an AI-Based Satellite Attitude Controller**, Kirill Djebko et.al., Paper: [http://arxiv.org/abs/2512.19576](http://arxiv.org/abs/2512.19576)
 - 2026-06-30, **LeCropFollow: Latent Space Planning for Navigation in Unstructured Crop Fields**, Felipe Tommaselli et.al., Paper: [http://arxiv.org/abs/2606.31941](http://arxiv.org/abs/2606.31941)
 - 2026-08-17, **Le Critique: Privileged Value Functions for LLM Reinforcement Learning**, Siddarth Venkatraman et.al., Paper: [http://arxiv.org/abs/2608.16739](http://arxiv.org/abs/2608.16739)
@@ -17323,7 +17313,6 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2025-12-31, **Adaptive Clutter Suppression via Convex Optimization**, Yifan He et.al., Paper: [http://arxiv.org/abs/2512.24889](http://arxiv.org/abs/2512.24889)
 - 2026-05-11, **Adaptive Action Chunking via Multi-Chunk Q Value Estimation**, Yongjae Shin et.al., Paper: [http://arxiv.org/abs/2605.10044](http://arxiv.org/abs/2605.10044)
 - 2026-01-28, **Adapting the Behavior of Reinforcement Learning Agents to Changing Action Spaces and Reward Functions**, Raul de la Rosa et.al., Paper: [http://arxiv.org/abs/2601.20714](http://arxiv.org/abs/2601.20714)
-- 2026-12-24, **Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention**, Yumu Wang et.al., Paper: [http://arxiv.org/abs/2612.40820](http://arxiv.org/abs/2612.40820)
 - 2026-06-30, **Adapting Generalist Robot Policies with Semantic Reinforcement Learning**, Jagdeep Singh Bhatia et.al., Paper: [http://arxiv.org/abs/2606.31958](http://arxiv.org/abs/2606.31958)
 - 2026-02-19, **Adapting Actively on the Fly: Relevance-Guided Online Meta-Learning with Latent Concepts for Geospatial Discovery**, Jowaria Khan et.al., Paper: [http://arxiv.org/abs/2602.17605](http://arxiv.org/abs/2602.17605)
 - 2025-11-05, **Adaptable Hindsight Experience Replay for Search-Based Learning**, Alexandros Vazaios et.al., Paper: [http://arxiv.org/abs/2511.03405](http://arxiv.org/abs/2511.03405)
@@ -17664,7 +17653,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2025-11-25, **$MC^2$ Mixed Integer and Linear Programming**, Nick Polson et.al., Paper: [http://arxiv.org/abs/2511.20575](http://arxiv.org/abs/2511.20575)
 - 2026-04-17, **$G_2$ -structures as Octonion Algebras**, Isak Sundelius et.al., Paper: [http://arxiv.org/abs/2604.15966](http://arxiv.org/abs/2604.15966)
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 Notes: 
 
