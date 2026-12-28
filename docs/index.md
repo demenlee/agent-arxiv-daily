@@ -3,7 +3,7 @@ layout: default
 ---
 
 # Agent Research Papers
-### Automatically Updated on 2026.12.27
+### Automatically Updated on 2026.12.28
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -28,7 +28,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-24**|**STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model**|Chang Liu et.al.|[2612.40330](http://arxiv.org/abs/2612.40330)|null|
 |**2026-12-23**|**Can a Discovery Improve the Next Improver?**|William Xu et.al.|[2612.40618](http://arxiv.org/abs/2612.40618)|null|
 |**2026-12-23**|**EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback**|Vijayaraghavan Murali et.al.|[2612.39703](http://arxiv.org/abs/2612.39703)|null|
-|**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**| Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
+|**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**|Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
 |**2026-12-23**|**Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness**|Kazuki Fujii et.al.|[2612.39594](http://arxiv.org/abs/2612.39594)|null|
 |**2026-12-23**|**Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate**|Guanxu Chen et.al.|[2612.39353](http://arxiv.org/abs/2612.39353)|null|
 |**2026-12-23**|**Model and Harness: Execution Repairs and Policy Adaptation in Pac-M**|Edward Wang et.al.|[2612.38505](http://arxiv.org/abs/2612.38505)|null|
@@ -39,7 +39,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-22**|**EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents**|Kuofei Fang et.al.|[2612.36417](http://arxiv.org/abs/2612.36417)|null|
 |**2026-12-22**|**$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver**|Shenxi Wu et.al.|[2612.35479](http://arxiv.org/abs/2612.35479)|null|
 |**2026-12-22**|**CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents**|Ziyang Zhou et.al.|[2612.35114](http://arxiv.org/abs/2612.35114)|null|
-|**2026-12-21**|**Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge**| Huawei Noah EAI Team et.al.|[2612.35965](http://arxiv.org/abs/2612.35965)|null|
+|**2026-12-21**|**Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge**|Huawei Noah EAI Team et.al.|[2612.35965](http://arxiv.org/abs/2612.35965)|null|
 |**2026-12-21**|**Do LLMs Have Research Taste? An Analysis Using BoLeBench**|Minglai Yang et.al.|[2612.35887](http://arxiv.org/abs/2612.35887)|null|
 |**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514](http://arxiv.org/abs/2612.35514)|null|
 |**2026-12-21**|**LLM Agents Can Beat Commercial EDA Tool from Scratch**|Ming Chen et.al.|[2612.35488](http://arxiv.org/abs/2612.35488)|null|
@@ -69,7 +69,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-17**|**Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development**|Mantas Mazeika et.al.|[2612.27214](http://arxiv.org/abs/2612.27214)|null|
 |**2026-12-17**|**KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU**|Yuheng Si et.al.|[2612.24105](http://arxiv.org/abs/2612.24105)|null|
 |**2026-12-16**|**EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement**|Daili Hua et.al.|[2612.27311](http://arxiv.org/abs/2612.27311)|null|
-|**2026-12-16**|**GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**| GigaBrain Team et.al.|[2612.26856](http://arxiv.org/abs/2612.26856)|null|
+|**2026-12-16**|**GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**|GigaBrain Team et.al.|[2612.26856](http://arxiv.org/abs/2612.26856)|null|
 |**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Feng Jiang et.al.|[2612.25745](http://arxiv.org/abs/2612.25745)|null|
 |**2026-12-16**|**NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses**|Chengzhi Liu et.al.|[2612.25663](http://arxiv.org/abs/2612.25663)|null|
 |**2026-12-15**|**RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams**|Hui Liu et.al.|[2612.25282](http://arxiv.org/abs/2612.25282)|null|
@@ -5853,7 +5853,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-23**|**Marlin: Recurrent KV Memory for Looped Language Models**|Konstantinos Sarantinos et.al.|[2612.39723](http://arxiv.org/abs/2612.39723)|null|
 |**2026-12-23**|**Session Master Kit: Running a Long-Lived Autonomous Loop**|Leszek Sliwko et.al.|[2612.39690](http://arxiv.org/abs/2612.39690)|null|
 |**2026-12-23**|**Learning Efficient Linguistic Protocols for Agent Communication**|Zheng Wei Lim et.al.|[2612.39676](http://arxiv.org/abs/2612.39676)|null|
-|**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**| Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
+|**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**|Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
 |**2026-12-23**|**SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models**|San Kim et.al.|[2612.39601](http://arxiv.org/abs/2612.39601)|null|
 |**2026-12-23**|**Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling**|Xianghao Ma et.al.|[2612.39596](http://arxiv.org/abs/2612.39596)|null|
 |**2026-12-23**|**SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation**|Sicheng Yang et.al.|[2612.39464](http://arxiv.org/abs/2612.39464)|null|
@@ -5881,7 +5881,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-21**|**Agentic Nanoindentation**|Vivek Chawla et.al.|[2612.35516](http://arxiv.org/abs/2612.35516)|null|
 |**2026-12-21**|**LLM Agents Can Beat Commercial EDA Tool from Scratch**|Ming Chen et.al.|[2612.35488](http://arxiv.org/abs/2612.35488)|null|
 |**2026-12-21**|**Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs**|Yanru Jiang et.al.|[2612.35473](http://arxiv.org/abs/2612.35473)|null|
-|**2026-12-21**|**Intellect-4**| Prime Intellect Team et.al.|[2612.35428](http://arxiv.org/abs/2612.35428)|null|
+|**2026-12-21**|**Intellect-4**|Prime Intellect Team et.al.|[2612.35428](http://arxiv.org/abs/2612.35428)|null|
 |**2026-12-21**|**Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks**|Jingwu Tang et.al.|[2612.35406](http://arxiv.org/abs/2612.35406)|null|
 |**2026-12-21**|**Agentic AI in System Identification: An Extensive Benchmark Study**|Matteo Rufolo et.al.|[2612.35346](http://arxiv.org/abs/2612.35346)|null|
 |**2026-12-21**|**Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View**|Alexander Kvalvaag et.al.|[2612.35294](http://arxiv.org/abs/2612.35294)|null|
@@ -11711,13 +11711,13 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-22**|**CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards**|Alexander Weers et.al.|[2612.36549](http://arxiv.org/abs/2612.36549)|null|
 |**2026-12-21**|**When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space**|Baiyang Dai et.al.|[2612.35476](http://arxiv.org/abs/2612.35476)|null|
 |**2026-12-21**|**SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy**|Kevin Zhang et.al.|[2612.35441](http://arxiv.org/abs/2612.35441)|null|
-|**2026-12-21**|**Intellect-4**| Prime Intellect Team et.al.|[2612.35428](http://arxiv.org/abs/2612.35428)|null|
+|**2026-12-21**|**Intellect-4**|Prime Intellect Team et.al.|[2612.35428](http://arxiv.org/abs/2612.35428)|null|
 |**2026-12-21**|**Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks**|Jingwu Tang et.al.|[2612.35406](http://arxiv.org/abs/2612.35406)|null|
 |**2026-12-21**|**Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents**|Congsheng Xu et.al.|[2612.35350](http://arxiv.org/abs/2612.35350)|null|
 |**2026-12-21**|**Reinforcement Learning for Multitype Epidemic Control**|Giacomo Iannucci et.al.|[2612.35298](http://arxiv.org/abs/2612.35298)|null|
 |**2026-12-21**|**Federated QoS Forecasting for QoS-Critical Offline RAN Slice Scheduling**|Peyman Eftekhari et.al.|[2612.35280](http://arxiv.org/abs/2612.35280)|null|
 |**2026-12-21**|**Monitoring Reward Hacking in Preference Training and Coding RL**|Eric Ye et.al.|[2612.35224](http://arxiv.org/abs/2612.35224)|null|
-|**2026-12-21**|**UniRL: A Unified Framework for Generative Reinforcement Learning**| UniRL Team et.al.|[2612.35213](http://arxiv.org/abs/2612.35213)|null|
+|**2026-12-21**|**UniRL: A Unified Framework for Generative Reinforcement Learning**|UniRL Team et.al.|[2612.35213](http://arxiv.org/abs/2612.35213)|null|
 |**2026-12-21**|**TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation**|Jiarui Zhang et.al.|[2612.35191](http://arxiv.org/abs/2612.35191)|null|
 |**2026-12-21**|**Hydra: Scaling Multi-Agent Reinforcement Learning for Research**|Arnav Gudibande et.al.|[2612.35149](http://arxiv.org/abs/2612.35149)|null|
 |**2026-12-21**|**Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents**|Chubin Zhang et.al.|[2612.35146](http://arxiv.org/abs/2612.35146)|null|
