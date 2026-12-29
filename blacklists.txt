@@ -673,3 +673,16 @@ Text-assisted conformal causal inference for randomized trials with missing outc
 SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos
 Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention
 LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?
+ReFlex: Real-Time Failure Monitoring and Pose-Adaptive Recovery Across Tasks
+SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs
+SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala
+Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models
+Consciousness in the Light of a Theory of Brain Function
+LoL-GPT: A Knowledge-Driven MLLM Framework for Teamfight Detection and Tactical Analysis in League of Legends
+Accuracy Is Not Validity: Construct Validity Auditing for LLM Essay Graders
+SimProgrammer: Simulating Human Behaviors with LLM-generated Programs
+CoDiet: What went wrong? A methodological retrospective
+In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training and Ground Testing
+PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition
+Learning to Orchestrate ISAC Robots for Spatial Digital-Twin Freshness in Smart Factories
+The Price of Joint Differential Privacy in Bandits
