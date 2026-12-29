@@ -3,7 +3,7 @@ layout: default
 ---
 
 # Agent Research Papers
-### Automatically Updated on 2026.12.28
+### Automatically Updated on 2026.12.29
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -28,7 +28,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-24**|**STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model**|Chang Liu et.al.|[2612.40330](http://arxiv.org/abs/2612.40330)|null|
 |**2026-12-23**|**Can a Discovery Improve the Next Improver?**|William Xu et.al.|[2612.40618](http://arxiv.org/abs/2612.40618)|null|
 |**2026-12-23**|**EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback**|Vijayaraghavan Murali et.al.|[2612.39703](http://arxiv.org/abs/2612.39703)|null|
-|**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**|Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
+|**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**| Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
 |**2026-12-23**|**Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness**|Kazuki Fujii et.al.|[2612.39594](http://arxiv.org/abs/2612.39594)|null|
 |**2026-12-23**|**Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate**|Guanxu Chen et.al.|[2612.39353](http://arxiv.org/abs/2612.39353)|null|
 |**2026-12-23**|**Model and Harness: Execution Repairs and Policy Adaptation in Pac-M**|Edward Wang et.al.|[2612.38505](http://arxiv.org/abs/2612.38505)|null|
