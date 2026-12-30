@@ -686,3 +686,14 @@ In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training a
 PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition
 Learning to Orchestrate ISAC Robots for Spatial Digital-Twin Freshness in Smart Factories
 The Price of Joint Differential Privacy in Bandits
+Trojan Workers in Decentralized LLM Inference
+Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding
+Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
+Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations
+Stochastic control without dynamic programming: direct optimization over combinations of path features
+Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles
+Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization
+Graph Reinforcement Learning for New Physics Model-Building with Precision Constraints
+Interpretable and Efficient Equivariant State Representations for Locomotion Policies
+ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization
+No free lunch: what Willow's error-correction data teach about scaling
