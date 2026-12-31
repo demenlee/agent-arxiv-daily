@@ -697,3 +697,14 @@ Graph Reinforcement Learning for New Physics Model-Building with Precision Const
 Interpretable and Efficient Equivariant State Representations for Locomotion Policies
 ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization
 No free lunch: what Willow's error-correction data teach about scaling
+Steering and certified editing with nearest prototypes
+Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation
+Video-as-Code: Compressing Videos into Executable Scene Programs
+Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks
+SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala
+NL2QConfig: Translating Non-Functional Requirements into Quantum Settings
+Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil
+AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads
+UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling
+More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion
+Model and Algorithm for a Class of Stochastic Function Learning from Distribution-Driven Data
