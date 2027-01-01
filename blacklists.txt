@@ -708,3 +708,15 @@ AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Lea
 UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling
 More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion
 Model and Algorithm for a Class of Stochastic Function Learning from Distribution-Driven Data
+Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning
+TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations
+Sharp energy estimates for the elastic confinement problem
+On-the-go Personalization in Low-Vision AR Headsets with AI Agents
+Mentioned Is Not Requested: An Action Gate for the JARVIS Desktop Assistant
+Which Research Ideas Get Tested? Evidence from 98 NLP Proposals and 43 Project Reports
+CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation
+CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs
+GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections
+Direct generation of stable catalyst surfaces from target reaction energetics
+EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers
+Residual Actuator-Target Reinforcement Learning for Flapping-wing Vehicle
